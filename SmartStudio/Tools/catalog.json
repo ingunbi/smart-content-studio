@@ -1,0 +1,8592 @@
+[
+  {
+    "key": "home",
+    "project": "스마트 콘텐츠 제작실",
+    "title": "어떤 작품을 열까요?",
+    "body": "강가의 기록을 판독하고, 멈춘 로봇을 정비하고, 전시의 밤을 편집합니다. 응용 제작실에서는 색과 운행 순서와 물의 흐름을 직접 바꿔 보세요.",
+    "visual": "shared/assets/studio-home.png",
+    "actions": [
+      [
+        "물길 기록관",
+        "archive/desk"
+      ],
+      [
+        "운반 로봇 정비소",
+        "robot/dispatch"
+      ],
+      [
+        "야간 개관 연출실",
+        "show/foyer"
+      ],
+      [
+        "응용 제작실",
+        "applied"
+      ]
+    ]
+  },
+  {
+    "key": "applied",
+    "project": "응용 제작실",
+    "title": "무엇을 설계할까요?",
+    "body": "세 작품에서 배운 제작 도구로 빛과 물류와 정원을 설계합니다. 한 가지 조건을 바꾸고 전과 다른 결과물을 만들어 보세요.",
+    "visual": "shared/assets/studio-applied.png",
+    "actions": [
+      [
+        "빛 혼합 공방",
+        "light/desk"
+      ],
+      [
+        "이동 전시 배차실",
+        "dispatch/desk"
+      ],
+      [
+        "빗물 정원 설계대",
+        "garden/arrival"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "archive/desk",
+    "project": "물길 기록관",
+    "title": "빈 표찰 한 장",
+    "body": "여울천 기록관에 한 줄짜리 의뢰가 왔다. “1938년 큰물 때 사람들은 어디서 배를 탔나요?” 두 지점 중 하나에 표찰을 걸 수도, 특정하기 어려운 까닭을 남길 수도 있다. 이 방의 지명과 자료는 창작한 모의 기록이다.",
+    "visual": "archive/assets/archive-desk.png",
+    "actions": [
+      [
+        "의뢰서 읽기",
+        "archive/brief"
+      ],
+      [
+        "자료 서랍 열기",
+        "archive/sources"
+      ],
+      [
+        "표찰 편집대로",
+        "archive/pairs"
+      ]
+    ]
+  },
+  {
+    "key": "archive/brief",
+    "project": "물길 기록관",
+    "title": "의뢰의 범위",
+    "body": "대상은 여울천 북안의 버들굽과 돌턱이다. 질문은 큰물이 났을 때 배에 닿던 곳에 관한 것이다. 상설 나루의 이전까지 주장하려면 운영이 바뀌었다는 별도의 증거가 필요하다.",
+    "visual": "archive/assets/archive-bank.png",
+    "actions": [
+      [
+        "두 지점 보기",
+        "archive/bank"
+      ],
+      [
+        "자료를 열기",
+        "archive/sources"
+      ],
+      [
+        "작업대로",
+        "archive/desk"
+      ]
+    ]
+  },
+  {
+    "key": "archive/bank",
+    "project": "물길 기록관",
+    "title": "240m 떨어진 두 후보",
+    "body": "상류에서 하류를 볼 때 버들굽은 서쪽, 돌턱은 동쪽에 놓인다. 표찰에 실을 수 있는 것은 지점 이름과 그곳에서 무슨 일이 있었는지다. 정확한 계류 말뚝 좌표는 어느 기록에도 없다.",
+    "visual": "archive/assets/archive-bank.png",
+    "actions": [
+      [
+        "지도 펼치기",
+        "archive/map"
+      ],
+      [
+        "사진 꺼내기",
+        "archive/photo"
+      ],
+      [
+        "구술 읽기",
+        "archive/voice"
+      ],
+      [
+        "의뢰로",
+        "archive/brief"
+      ]
+    ]
+  },
+  {
+    "key": "archive/sources",
+    "project": "물길 기록관",
+    "title": "열람 서랍",
+    "body": "M-12는 갈수기의 도면, P-07은 물이 불어난 강가의 인화, O-03은 훗날 진행한 면담이다. 표제에 붙은 연도와 실제로 자료를 만들거나 덧쓴 연도를 나누어 읽어 보자.",
+    "visual": "archive/assets/archive-desk.png",
+    "actions": [
+      [
+        "M-12 지도",
+        "archive/map"
+      ],
+      [
+        "P-07 사진",
+        "archive/photo"
+      ],
+      [
+        "O-03 구술",
+        "archive/voice"
+      ],
+      [
+        "두 근거 고르기",
+        "archive/pairs"
+      ]
+    ]
+  },
+  {
+    "key": "archive/map",
+    "project": "물길 기록관",
+    "title": "M-12 · 1928년 5월 원도",
+    "body": "북쪽 화살표를 세우고 북안의 배 모양 표식 옆을 읽는다. ‘버들굽 나루’라는 글씨와 ‘갈수 답사’라는 여백 메모가 같은 원도에 있다. 돌턱의 네모는 나루가 아니라 창고의 범례다.",
+    "visual": "archive/assets/archive-map.png",
+    "actions": [
+      [
+        "1984년 덧표 비교",
+        "archive/map_sheet"
+      ],
+      [
+        "사진과 포개기",
+        "archive/overlay"
+      ],
+      [
+        "다른 서랍",
+        "archive/sources"
+      ],
+      [
+        "M-12를 첫 근거로",
+        "archive/pick_m"
+      ]
+    ]
+  },
+  {
+    "key": "archive/map_sheet",
+    "project": "물길 기록관",
+    "title": "같은 종이가 아니다",
+    "body": "1984년 전시 준비자는 원도를 복사하고 붉은 점과 ‘돌턱?’을 그렸다. 복사본의 점을 1928년의 현장 관찰로 세면 하나의 도면에서 서로 다른 시대의 진술을 꺼내 쓰게 된다.",
+    "visual": "archive/assets/archive-copy.png",
+    "actions": [
+      [
+        "원도 다시 보기",
+        "archive/map"
+      ],
+      [
+        "두 후보 살피기",
+        "archive/bank"
+      ],
+      [
+        "M-12를 첫 근거로",
+        "archive/pick_m"
+      ]
+    ]
+  },
+  {
+    "key": "archive/photo",
+    "project": "물길 기록관",
+    "title": "P-07 · 인화 앞면",
+    "body": "배에서 나온 줄이 높은 목책 쪽으로 뻗고 두 사람이 비탈을 오른다. 눈금기둥의 아랫칸은 물속에 있다. 이 면에는 지명과 촬영 연도가 적혀 있지 않다.",
+    "visual": "archive/assets/archive-print.png",
+    "actions": [
+      [
+        "인화 뒤집기",
+        "archive/reverse"
+      ],
+      [
+        "북안 지형과 비교",
+        "archive/overlay"
+      ],
+      [
+        "다른 서랍",
+        "archive/sources"
+      ],
+      [
+        "P-07을 첫 근거로",
+        "archive/pick_p"
+      ]
+    ]
+  },
+  {
+    "key": "archive/reverse",
+    "project": "물길 기록관",
+    "title": "P-07 뒷면 · 기입 1961년",
+    "body": "‘큰물 때 돌턱이라고 들음’은 기증받으며 적은 문구다. 기입자도 촬영자도 특정되지 않는다. 뒷면을 앞면의 일부로 묶되, 훗날 들은 지명을 셔터를 누른 날의 목격으로 바꾸지는 말자.",
+    "visual": "archive/assets/archive-reverse.png",
+    "actions": [
+      [
+        "앞면으로",
+        "archive/photo"
+      ],
+      [
+        "면담과 맞춰 보기",
+        "archive/compare_pv"
+      ],
+      [
+        "P-07을 첫 근거로",
+        "archive/pick_p"
+      ]
+    ]
+  },
+  {
+    "key": "archive/voice",
+    "project": "물길 기록관",
+    "title": "O-03 · 1972년 면담",
+    "body": "윤도하는 아홉 살이던 1938년 큰물을 떠올린다. “어머니 손잡고 돌턱 비탈로 내려가 배를 탔어요.” 자신의 승선 경험은 말하지만, 나루 일을 누가 어디에서 맡았는지는 기억하지 못한다.",
+    "visual": "archive/assets/archive-voice.png",
+    "actions": [
+      [
+        "질문 전후 읽기",
+        "archive/voice_context"
+      ],
+      [
+        "사진과 나란히",
+        "archive/compare_pv"
+      ],
+      [
+        "다른 서랍",
+        "archive/sources"
+      ],
+      [
+        "O-03을 첫 근거로",
+        "archive/pick_v"
+      ]
+    ]
+  },
+  {
+    "key": "archive/voice_context",
+    "project": "물길 기록관",
+    "title": "면담자는 무엇을 물었나",
+    "body": "면담자는 먼저 ‘그날 어디에서 배를 탔습니까?’라고 물었다. ‘나루가 그해 옮겨왔습니까?’라는 뒤의 질문에는 ‘그건 몰라요’가 돌아왔다. 두 대답을 이어 쓰면 증언의 범위가 보인다.",
+    "visual": "archive/assets/archive-transcript.png",
+    "actions": [
+      [
+        "면담 카드",
+        "archive/voice"
+      ],
+      [
+        "지도와 나란히",
+        "archive/compare_mv"
+      ],
+      [
+        "O-03을 첫 근거로",
+        "archive/pick_v"
+      ]
+    ]
+  },
+  {
+    "key": "archive/overlay",
+    "project": "물길 기록관",
+    "title": "겹쳐도 정해지지 않는 점",
+    "body": "사진의 목책과 눈금기둥만으로는 후보 한 곳을 지울 수 없다. 지도는 계류물을 모두 조사한 도면이 아니며 사진에도 정북 방향이 없다. 두 도형을 맞췄다는 이유로 사진의 장소가 결정되지는 않는다.",
+    "visual": "archive/assets/archive-overlay.png",
+    "actions": [
+      [
+        "원도 표식 재확인",
+        "archive/map"
+      ],
+      [
+        "인화 뒤집기",
+        "archive/reverse"
+      ],
+      [
+        "M-12와 P-07 채택",
+        "archive/pair_mp"
+      ]
+    ]
+  },
+  {
+    "key": "archive/compare_pv",
+    "project": "물길 기록관",
+    "title": "같은 사건을 가리킬까",
+    "body": "사진 앞면은 불어난 강과 비탈의 사람을 보여 준다. 구술자는 1938년 돌턱에서 배를 탄 사람이다. 둘이 같은 날 만들어졌다는 증거는 없으므로 사진은 물가 환경의 참고로만 쓴다.",
+    "visual": "archive/assets/archive-pv.png",
+    "actions": [
+      [
+        "사진 기입 확인",
+        "archive/reverse"
+      ],
+      [
+        "구술 문답 확인",
+        "archive/voice_context"
+      ],
+      [
+        "P-07과 O-03 채택",
+        "archive/pair_pv"
+      ]
+    ]
+  },
+  {
+    "key": "archive/compare_mv",
+    "project": "물길 기록관",
+    "title": "서로 다른 두 물때",
+    "body": "원도에는 1928년 갈수기의 버들굽 나루 표식이 있다. 면담에는 1938년 큰물 때 돌턱에서 탄 한 사람의 경험이 있다. 장소가 달라도 시기와 활동이 다르면 두 진술은 함께 성립한다.",
+    "visual": "archive/assets/archive-mv.png",
+    "actions": [
+      [
+        "지도 보기",
+        "archive/map"
+      ],
+      [
+        "구술 보기",
+        "archive/voice"
+      ],
+      [
+        "M-12와 O-03 채택",
+        "archive/pair_mv"
+      ]
+    ]
+  },
+  {
+    "key": "archive/pairs",
+    "project": "물길 기록관",
+    "title": "표찰에 붙일 두 근거",
+    "body": "두 자료를 골라 같은 문장에 무엇을 실을 수 있는지 시험한다. 두 자료의 수가 충분한지보다, 첫 자료가 못 보는 것을 둘째 자료가 실제로 보았는지가 중요하다. 제출 전후에 조합을 바꿀 수 있다.",
+    "visual": "archive/assets/archive-pairs.png",
+    "actions": [
+      [
+        "지도부터",
+        "archive/pick_m"
+      ],
+      [
+        "사진부터",
+        "archive/pick_p"
+      ],
+      [
+        "구술부터",
+        "archive/pick_v"
+      ],
+      [
+        "열람 서랍",
+        "archive/sources"
+      ]
+    ]
+  },
+  {
+    "key": "archive/pick_m",
+    "project": "물길 기록관",
+    "title": "첫 근거 · M-12 원도",
+    "body": "1928년의 지도 표식은 확보했다. 둘째 자료로 인화를 고르면 보이는 장면의 위치를 물을 수 있고, 면담을 고르면 다른 시기에 그곳에서 한 행동을 비교할 수 있다.",
+    "visual": "archive/assets/archive-map.png",
+    "actions": [
+      [
+        "사진을 곁들임",
+        "archive/pair_mp"
+      ],
+      [
+        "구술을 곁들임",
+        "archive/pair_mv"
+      ],
+      [
+        "첫 근거 교체",
+        "archive/pairs"
+      ]
+    ]
+  },
+  {
+    "key": "archive/pick_p",
+    "project": "물길 기록관",
+    "title": "첫 근거 · P-07 인화",
+    "body": "앞면의 물과 배, 뒷면의 늦은 기입이 함께 묶여 있다. 지도와 비교해 특정하기 어려운 위치를 기록할까, 구술과 함께 큰물 때의 승선 경험을 설명할까?",
+    "visual": "archive/assets/archive-print.png",
+    "actions": [
+      [
+        "지도를 곁들임",
+        "archive/pair_mp"
+      ],
+      [
+        "구술을 곁들임",
+        "archive/pair_pv"
+      ],
+      [
+        "첫 근거 교체",
+        "archive/pairs"
+      ]
+    ]
+  },
+  {
+    "key": "archive/pick_v",
+    "project": "물길 기록관",
+    "title": "첫 근거 · O-03 면담",
+    "body": "돌턱에서 배를 탔다는 진술을 확보했다. 원도와 비교하면 평상시와 큰물 때를 구분할 수 있다. 인화와 비교할 때는 촬영일을 먼저 비워 둔다.",
+    "visual": "archive/assets/archive-transcript.png",
+    "actions": [
+      [
+        "지도를 곁들임",
+        "archive/pair_mv"
+      ],
+      [
+        "사진을 곁들임",
+        "archive/pair_pv"
+      ],
+      [
+        "첫 근거 교체",
+        "archive/pairs"
+      ]
+    ]
+  },
+  {
+    "key": "archive/pair_mp",
+    "project": "물길 기록관",
+    "title": "초안 · 지도와 사진",
+    "body": "1928년 원도에는 버들굽이 표시되고, 인화 앞면에는 지명이 없다. 이 두 장을 근거로 1938년 승선 장소를 확정할 수 있을까? 표찰에 남길 문장의 범위를 정한다.",
+    "visual": "archive/assets/archive-overlay.png",
+    "actions": [
+      [
+        "촬영 위치 미확정",
+        "archive/draft_mp"
+      ],
+      [
+        "돌턱으로 영구 이전",
+        "archive/error_move_mp"
+      ],
+      [
+        "원도와 덧표 비교",
+        "archive/map_sheet"
+      ],
+      [
+        "근거 교체",
+        "archive/pairs"
+      ]
+    ]
+  },
+  {
+    "key": "archive/pair_pv",
+    "project": "물길 기록관",
+    "title": "초안 · 사진과 구술",
+    "body": "승선자가 말한 장소와 사진의 장소를 따로 쓰면 한쪽의 공백을 가릴 필요가 없다. 여기서 인화는 물가에 무엇이 보이는지를, 구술은 누가 어디서 탔는지를 각각 맡는다.",
+    "visual": "archive/assets/archive-pv.png",
+    "actions": [
+      [
+        "큰물 때 돌턱 승선",
+        "archive/draft_pv"
+      ],
+      [
+        "사진도 1938년 돌턱",
+        "archive/error_photo"
+      ],
+      [
+        "구술의 한계 보기",
+        "archive/voice_context"
+      ],
+      [
+        "근거 교체",
+        "archive/pairs"
+      ]
+    ]
+  },
+  {
+    "key": "archive/pair_mv",
+    "project": "물길 기록관",
+    "title": "초안 · 지도와 구술",
+    "body": "갈수기의 원도와 큰물 때 승선 기억을 각각의 시점에 놓아 보았다. 두 기록의 지명이 다르다는 사실만으로 나루 전체가 이전한 사건을 새로 만들 필요는 없다.",
+    "visual": "archive/assets/archive-mv.png",
+    "actions": [
+      [
+        "두 물때를 병기",
+        "archive/draft_mv"
+      ],
+      [
+        "상설 나루가 이전",
+        "archive/error_move_mv"
+      ],
+      [
+        "면담 질문 확인",
+        "archive/voice_context"
+      ],
+      [
+        "근거 교체",
+        "archive/pairs"
+      ]
+    ]
+  },
+  {
+    "key": "archive/draft_mp",
+    "project": "물길 기록관",
+    "title": "제출 전 · 보류 표찰",
+    "body": "“1928년 갈수기 원도에는 버들굽이 표시된다. 이 인화가 1938년 어디에서 촬영됐는지는 지도와 사진만으로 특정하기 어렵다.” 보류할 대상은 사진의 위치이며 원도의 기록까지 지우지는 않는다.",
+    "visual": "archive/assets/archive-label-mp.png",
+    "actions": [
+      [
+        "이 문장 제출",
+        "archive/end_mp"
+      ],
+      [
+        "큰물 증언도 검토",
+        "archive/pair_mv"
+      ],
+      [
+        "한 단계 뒤로",
+        "archive/pair_mp"
+      ]
+    ]
+  },
+  {
+    "key": "archive/draft_pv",
+    "project": "물길 기록관",
+    "title": "제출 전 · 승선자 표찰",
+    "body": "“1938년 큰물 때 윤도하는 돌턱에서 배를 탔다고 회상한다. 인화에는 높은 물가의 배와 사람이 보이나 촬영 연도와 지점은 확인되지 않았다.” 한 사람의 진술과 한 장의 사진을 같은 날의 증거로 묶지 않았다.",
+    "visual": "archive/assets/archive-label-pv.png",
+    "actions": [
+      [
+        "이 문장 제출",
+        "archive/end_pv"
+      ],
+      [
+        "지도와 재구성",
+        "archive/pair_mv"
+      ],
+      [
+        "한 단계 뒤로",
+        "archive/pair_pv"
+      ]
+    ]
+  },
+  {
+    "key": "archive/draft_mv",
+    "project": "물길 기록관",
+    "title": "제출 전 · 두 시점 표찰",
+    "body": "“1928년 갈수기 원도에는 버들굽 나루가 표시된다. 1938년 큰물 때 윤도하는 돌턱에서 승선했다고 회상한다.” 상설 나루 운영의 이전 여부는 이 두 기록에 남아 있지 않다.",
+    "visual": "archive/assets/archive-label-mv.png",
+    "actions": [
+      [
+        "이 문장 제출",
+        "archive/end_mv"
+      ],
+      [
+        "사진 보류안도 보기",
+        "archive/pair_mp"
+      ],
+      [
+        "한 단계 뒤로",
+        "archive/pair_mv"
+      ]
+    ]
+  },
+  {
+    "key": "archive/error_move_mp",
+    "project": "물길 기록관",
+    "title": "교정지 · 덧표의 연도",
+    "body": "돌턱의 붉은 점은 1984년에 물음표와 함께 적은 조사 메모다. 나루의 업무를 옮겼다는 기록도 없다. 원도 표식과 사진 위치를 각각 서술하면 확인된 내용부터 살릴 수 있다.",
+    "visual": "archive/assets/archive-copy.png",
+    "actions": [
+      [
+        "같은 자료로 고치기",
+        "archive/pair_mp"
+      ],
+      [
+        "기입 연도 다시 읽기",
+        "archive/map_sheet"
+      ],
+      [
+        "구술로 바꾸기",
+        "archive/pair_mv"
+      ]
+    ]
+  },
+  {
+    "key": "archive/error_move_mv",
+    "project": "물길 기록관",
+    "title": "교정지 · 승선과 운영",
+    "body": "구술자는 그날 자신이 탄 곳은 기억하지만 운영 장소를 옮겼는지는 모른다고 답했다. 한 번의 승선과 상설 운영은 규모가 다른 주장이다. 두 관찰을 날짜별로 돌려놓아 보자.",
+    "visual": "archive/assets/archive-transcript.png",
+    "actions": [
+      [
+        "같은 자료로 고치기",
+        "archive/pair_mv"
+      ],
+      [
+        "면담 끝까지 읽기",
+        "archive/voice_context"
+      ],
+      [
+        "사진으로 바꾸기",
+        "archive/pair_pv"
+      ]
+    ]
+  },
+  {
+    "key": "archive/error_photo",
+    "project": "물길 기록관",
+    "title": "교정지 · 사진에 없는 날짜",
+    "body": "1938년은 구술자가 특정한 해다. 인화 뒷면의 1961년은 자료를 기입한 해이고, 돌턱이라는 말도 전해 들었다고 쓰였다. 사진과 증언의 주어를 나누면 과한 주장을 고칠 수 있다.",
+    "visual": "archive/assets/archive-reverse.png",
+    "actions": [
+      [
+        "같은 자료로 고치기",
+        "archive/pair_pv"
+      ],
+      [
+        "기입 다시 보기",
+        "archive/reverse"
+      ],
+      [
+        "지도로 바꾸기",
+        "archive/pair_mp"
+      ]
+    ]
+  },
+  {
+    "key": "archive/end_mp",
+    "project": "물길 기록관",
+    "title": "게시됨 · 보류 표찰",
+    "body": "사진 곁에 촬영 위치 미확정 표찰을 걸었다. 관람객은 원도의 버들굽 표식과 사진의 빈 촬영지를 동시에 읽는다. 추가 자료가 도착하면 보류한 부분만 고쳐 쓸 수 있다.",
+    "visual": "archive/assets/archive-label-mp.png",
+    "actions": [
+      [
+        "내 표찰 다시 편집",
+        "archive/pair_mp"
+      ],
+      [
+        "다른 조합으로",
+        "archive/pairs"
+      ],
+      [
+        "기록관 처음으로",
+        "archive/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "archive/end_pv",
+    "project": "물길 기록관",
+    "title": "게시됨 · 승선자 표찰",
+    "body": "돌턱에 윤도하의 경험을 소개하는 표찰을 걸었다. 사진의 장소는 빈칸으로 두고 사진에서 보이는 장면만 함께 소개한다. 이 표찰은 배를 탄 사람의 동선을 되찾은 결과다.",
+    "visual": "archive/assets/archive-label-pv.png",
+    "actions": [
+      [
+        "내 표찰 다시 편집",
+        "archive/pair_pv"
+      ],
+      [
+        "다른 조합으로",
+        "archive/pairs"
+      ],
+      [
+        "기록관 처음으로",
+        "archive/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "archive/end_mv",
+    "project": "물길 기록관",
+    "title": "게시됨 · 두 시점 표찰",
+    "body": "버들굽과 돌턱을 각각 다른 시점의 기록으로 소개했다. 두 지점 사이에 이전 화살표를 그리는 대신 각 문장에 근거와 조건을 붙였다. 관람객이 후속 질문을 남길 자리가 생겼다.",
+    "visual": "archive/assets/archive-label-mv.png",
+    "actions": [
+      [
+        "내 표찰 다시 편집",
+        "archive/pair_mv"
+      ],
+      [
+        "다른 조합으로",
+        "archive/pairs"
+      ],
+      [
+        "기록관 처음으로",
+        "archive/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "robot/dispatch",
+    "project": "운반 로봇 정비소",
+    "title": "운반 로봇 정비소",
+    "body": "동측 장전대 E에서 서측 접수대 W로 시료를 운반한다. 두 일감 모두 출발하지 않는 R7로 시작한다. 시험 중에는 시료를 선반에 두고, 빈 차가 양쪽 도킹선을 통과한 뒤 적재한다.",
+    "visual": "robot/assets/dispatch.png",
+    "actions": [
+      [
+        "청색 시료 17",
+        "robot/a_start"
+      ],
+      [
+        "황색 시료 24",
+        "robot/b_start"
+      ],
+      [
+        "프로젝트 선택",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "robot/a_start",
+    "project": "운반 로봇 정비소",
+    "title": "17번 시료 · 출발 대기",
+    "body": "봉인된 청색 시료는 아직 E 선반에 있다. R7의 운행 요청등은 한 번 켜졌지만 바퀴와 위치 표식은 그대로다. 대기 원인을 좁힐 검사를 고른다.",
+    "visual": "robot/assets/a_start.png",
+    "actions": [
+      [
+        "점검선에서 구동 시험",
+        "robot/a_drive"
+      ],
+      [
+        "전방 감지구역 확인",
+        "robot/a_clear"
+      ],
+      [
+        "운행 다시 요청",
+        "robot/a_repeat"
+      ]
+    ]
+  },
+  {
+    "key": "robot/a_repeat",
+    "project": "운반 로봇 정비소",
+    "title": "같은 요청, 같은 자리",
+    "body": "출발 요청을 한 번 더 보냈다. R7은 E 도킹선에 있고, 접수대에는 도착 기록이 없다. 반복 입력은 원인을 구분할 측정값을 주지 못했다.",
+    "visual": "robot/assets/a_start.png",
+    "actions": [
+      [
+        "구동 시험",
+        "robot/a_drive"
+      ],
+      [
+        "감지구역 확인",
+        "robot/a_clear"
+      ]
+    ]
+  },
+  {
+    "key": "robot/a_drive",
+    "project": "운반 로봇 정비소",
+    "title": "국소 왕복 · 20cm",
+    "body": "점검 모드에서 R7이 표시선을 따라 20cm 전진한 뒤 E 기준선으로 돌아왔다. 바퀴 표식과 차체 표식이 함께 움직였고 시료는 선반에 있다. 이제 출발 구역이 비었는지 확인한다.",
+    "visual": "robot/assets/a_drive.png",
+    "actions": [
+      [
+        "감지구역 확인",
+        "robot/a_both"
+      ],
+      [
+        "모터 교체 시도",
+        "robot/a_motor"
+      ]
+    ]
+  },
+  {
+    "key": "robot/a_motor",
+    "project": "운반 로봇 정비소",
+    "title": "모터 교체 보류",
+    "body": "정비표에 방금 확인한 왕복 이동 기록이 있다. 모터 교체 근거가 없어 교체를 보류했고 새 부품은 소모되지 않았다. 통로와 작업표를 이어서 살핀다.",
+    "visual": "robot/assets/a_drive.png",
+    "actions": [
+      [
+        "감지구역 확인",
+        "robot/a_both"
+      ]
+    ]
+  },
+  {
+    "key": "robot/a_clear",
+    "project": "운반 로봇 정비소",
+    "title": "전방 구역 · 비어 있음",
+    "body": "출발 감지구역에는 물체가 없고 전방 입력도 OFF다. 여기서 아는 것은 출발 지점 주변의 상태뿐이다. 바퀴와 차체가 함께 움직이는지 점검선에서 확인한다.",
+    "visual": "robot/assets/a_clear.png",
+    "actions": [
+      [
+        "구동 왕복 시험",
+        "robot/a_both"
+      ],
+      [
+        "운행 다시 요청",
+        "robot/a_clear_retry"
+      ]
+    ]
+  },
+  {
+    "key": "robot/a_clear_retry",
+    "project": "운반 로봇 정비소",
+    "title": "출발 재요청 · 감지 OFF 유지",
+    "body": "출발 신호를 한 번 더 주었지만 R7은 E에 그대로 있다. 출발 구역이 비었다는 관찰은 유지된다. 아직 확인하지 않은 구동 왕복을 시험한다.",
+    "visual": "robot/assets/a_clear.png",
+    "actions": [
+      [
+        "구동 왕복 시험",
+        "robot/a_both"
+      ]
+    ]
+  },
+  {
+    "key": "robot/a_both",
+    "project": "운반 로봇 정비소",
+    "title": "두 측정값 대조",
+    "body": "점검 왕복 20cm가 성립했고, 출발 감지구역은 비어 있다. 정상 운행을 시작하려면 이 일감에 도착지가 지정돼 있어야 한다. 장전대의 작업표와 시료 꼬리표를 맞춰 본다.",
+    "visual": "robot/assets/a_both.png",
+    "actions": [
+      [
+        "작업표와 꼬리표 대조",
+        "robot/a_manifest"
+      ]
+    ]
+  },
+  {
+    "key": "robot/a_manifest",
+    "project": "운반 로봇 정비소",
+    "title": "작업표의 빈칸",
+    "body": "17번 시료 꼬리표에는 ‘서측 W’가 찍혀 있다. 작업표에는 출발지 E와 시료 번호만 있고 복귀 목적지 칸이 비어 있다. 꼬리표와 일치하는 목적지를 기입한다.",
+    "visual": "robot/assets/a_manifest.png",
+    "actions": [
+      [
+        "서측 W 지정",
+        "robot/a_fixed"
+      ],
+      [
+        "동측 E 지정",
+        "robot/a_wrong"
+      ]
+    ]
+  },
+  {
+    "key": "robot/a_wrong",
+    "project": "운반 로봇 정비소",
+    "title": "자기 도킹선 지정 거절",
+    "body": "E는 현재 차가 서 있는 장전대다. 이 표를 승인하면 17번 시료가 같은 자리를 목적지로 삼으므로 검표기가 수정을 거절했다. 아직 목적지는 비어 있다.",
+    "visual": "robot/assets/a_wrong.png",
+    "actions": [
+      [
+        "꼬리표 다시 읽기",
+        "robot/a_manifest"
+      ]
+    ]
+  },
+  {
+    "key": "robot/a_fixed",
+    "project": "운반 로봇 정비소",
+    "title": "복귀표 E → W 기록",
+    "body": "시료 17의 반환 목적지를 서측 W로 기록했다. 지금 바뀐 것은 출발 허가의 한 조건이다. 시료는 선반에 두고 빈 차를 보내 도킹과 귀환을 확인한다.",
+    "visual": "robot/assets/a_fixed.png",
+    "actions": [
+      [
+        "빈 차 출발",
+        "robot/a_test_mid"
+      ],
+      [
+        "먼저 시료 적재",
+        "robot/a_load_denied"
+      ]
+    ]
+  },
+  {
+    "key": "robot/a_load_denied",
+    "project": "운반 로봇 정비소",
+    "title": "빈 차 검증 대기",
+    "body": "적재함은 비어 있고 17번 봉인은 선반에 있다. W 도킹과 E 귀환이 아직 확인되지 않아 적재를 보류했다. 같은 조건에서 빈 차를 먼저 보낸다.",
+    "visual": "robot/assets/a_fixed.png",
+    "actions": [
+      [
+        "빈 차 출발",
+        "robot/a_test_mid"
+      ]
+    ]
+  },
+  {
+    "key": "robot/a_test_mid",
+    "project": "운반 로봇 정비소",
+    "title": "빈 차 · 중앙 표식 통과",
+    "body": "R7이 동측 출발선을 떠나 중앙 기준선 M을 지났다. 적재함은 비어 있다. 다음 장면에서 서측 도킹선과 정지 위치를 확인한다.",
+    "visual": "robot/assets/a_test_mid.png",
+    "actions": [
+      [
+        "도착 장면 보기",
+        "robot/a_test_w"
+      ]
+    ],
+    "auto": [
+      1.8,
+      "robot/a_test_w"
+    ]
+  },
+  {
+    "key": "robot/a_test_w",
+    "project": "운반 로봇 정비소",
+    "title": "빈 차 · W 도킹",
+    "body": "차체 기준선이 W의 흰색 도킹선과 맞는다. 접수함은 비어 있고 시료는 여전히 E에 있다. 점검 운행의 마지막 단계로 빈 차를 E에 돌려보낸다.",
+    "visual": "robot/assets/a_test_w.png",
+    "actions": [
+      [
+        "빈 차 E로 귀환",
+        "robot/a_ready"
+      ]
+    ]
+  },
+  {
+    "key": "robot/a_ready",
+    "project": "운반 로봇 정비소",
+    "title": "E 복귀 · 적재 가능",
+    "body": "R7이 E 도킹선에 돌아왔다. E → M → W → E의 빈 차 기록이 닫혔다. 선반의 17번 시료를 차체에 옮긴다.",
+    "visual": "robot/assets/a_ready.png",
+    "actions": [
+      [
+        "17번 시료 적재",
+        "robot/a_loaded"
+      ]
+    ]
+  },
+  {
+    "key": "robot/a_loaded",
+    "project": "운반 로봇 정비소",
+    "title": "시료 17 · 차체에 고정",
+    "body": "E 선반이 비고 청색 시료가 R7 적재함에 하나 있다. 작업표의 목적지는 W다. 실제 운반을 요청한다.",
+    "visual": "robot/assets/a_loaded.png",
+    "actions": [
+      [
+        "서측 접수대로 운반",
+        "robot/a_carry"
+      ]
+    ]
+  },
+  {
+    "key": "robot/a_carry",
+    "project": "운반 로봇 정비소",
+    "title": "17번 운반 · M 통과",
+    "body": "청색 시료와 R7이 함께 중앙 표식을 지났다. W 접수함은 아직 비어 있다. 도착한 뒤에만 인계를 시도할 수 있다.",
+    "visual": "robot/assets/a_carry.png",
+    "actions": [
+      [
+        "도착 장면 보기",
+        "robot/a_at_w"
+      ]
+    ],
+    "auto": [
+      1.8,
+      "robot/a_at_w"
+    ]
+  },
+  {
+    "key": "robot/a_at_w",
+    "project": "운반 로봇 정비소",
+    "title": "W 도착 · 인계 대기",
+    "body": "R7이 W 도킹선에 섰고 시료 17은 차체에 남아 있다. 수령표의 번호를 맞춰 시료를 접수함으로 옮기고 서명한다.",
+    "visual": "robot/assets/a_at_w.png",
+    "actions": [
+      [
+        "17번 대조 후 인계",
+        "robot/a_done"
+      ]
+    ]
+  },
+  {
+    "key": "robot/a_done",
+    "project": "운반 로봇 정비소",
+    "title": "시료 17 접수 완료",
+    "body": "청색 시료는 W 접수함에 있고 차체는 비었다. 수령표에 17과 접수 1건이 남았다. 다른 일감을 열면 그 일감의 초기 배치에서 시작한다.",
+    "visual": "robot/assets/a_done.png",
+    "actions": [
+      [
+        "황색 시료 24 열기",
+        "robot/b_start"
+      ],
+      [
+        "정비소 일감 목록",
+        "robot/dispatch"
+      ],
+      [
+        "프로젝트 선택",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "robot/b_start",
+    "project": "운반 로봇 정비소",
+    "title": "24번 시료 · 출발 대기",
+    "body": "황색 시료는 E 선반에 있고 R7은 같은 도킹선에서 멈췄다. 이번에도 정지 화면 하나로는 원인을 정할 수 없다. 목적지와 전방 정지 입력을 따로 점검한다.",
+    "visual": "robot/assets/b_start.png",
+    "actions": [
+      [
+        "작업표 검사",
+        "robot/b_ticket"
+      ],
+      [
+        "전방 입력 검사",
+        "robot/b_sensor"
+      ]
+    ]
+  },
+  {
+    "key": "robot/b_ticket",
+    "project": "운반 로봇 정비소",
+    "title": "24번 작업표 · 목적지 W",
+    "body": "시료 24의 작업표와 꼬리표가 모두 서측 W를 가리킨다. 출발지와 목적지가 동일한지도 확인했다. 변경할 칸이 없으므로 정지 입력을 확인한다.",
+    "visual": "robot/assets/b_ticket.png",
+    "actions": [
+      [
+        "전방 정지 입력 읽기",
+        "robot/b_compare"
+      ],
+      [
+        "복귀표 덮어쓰기",
+        "robot/b_overwrite"
+      ]
+    ]
+  },
+  {
+    "key": "robot/b_overwrite",
+    "project": "운반 로봇 정비소",
+    "title": "같은 목적지 재기입 보류",
+    "body": "기존 목적지와 새로 쓰려는 목적지가 모두 W다. 작업표는 바뀌지 않았고 전방 정지 입력도 해제되지 않았다. 이번에는 감지구역에서 근거를 찾는다.",
+    "visual": "robot/assets/b_ticket.png",
+    "actions": [
+      [
+        "전방 입력 읽기",
+        "robot/b_compare"
+      ]
+    ]
+  },
+  {
+    "key": "robot/b_sensor",
+    "project": "운반 로봇 정비소",
+    "title": "감지 입력 · ON",
+    "body": "계기에는 전방 물체까지 55cm, 정지 입력 ON이 표시된다. 센서 표시만으로 물체의 정체나 센서 고장을 확정할 수는 없다. 먼저 작업표가 유효한지 대조한다.",
+    "visual": "robot/assets/b_sensor.png",
+    "actions": [
+      [
+        "작업표 대조",
+        "robot/b_compare"
+      ]
+    ]
+  },
+  {
+    "key": "robot/b_compare",
+    "project": "운반 로봇 정비소",
+    "title": "작업표 정상 · 감지 ON",
+    "body": "복귀 목적지는 W이고 정지 입력은 ON이다. 현장 눈금에서 측정한 앞쪽 물체의 위치와 계기 값을 비교한다. 센서 입력을 우회하는 명령은 제공하지 않는다.",
+    "visual": "robot/assets/b_compare.png",
+    "actions": [
+      [
+        "출발 구역 확대",
+        "robot/b_object"
+      ],
+      [
+        "경보만 확인 처리",
+        "robot/b_ack"
+      ]
+    ]
+  },
+  {
+    "key": "robot/b_ack",
+    "project": "운반 로봇 정비소",
+    "title": "경보 확인 · 점유 유지",
+    "body": "경보 확인 표시는 접수됐지만 빈 운반함은 제자리에 있고 전방 입력은 여전히 ON이다. 차체는 출발하지 않았다. 구역 안 물체와 표시를 맞춰 본다.",
+    "visual": "robot/assets/b_ack.png",
+    "actions": [
+      [
+        "출발 구역 확대",
+        "robot/b_object"
+      ]
+    ]
+  },
+  {
+    "key": "robot/b_object",
+    "project": "운반 로봇 정비소",
+    "title": "빈 운반함이 정지구역 점유",
+    "body": "E 앞의 큰 회색 물체는 시료가 아니라 회수용 빈 운반함이다. 앞면이 55cm 눈금에 있고, 정지구역의 경계는 80cm다. 통로 밖 점선 보관칸으로 운반함을 옮긴다.",
+    "visual": "robot/assets/b_object.png",
+    "actions": [
+      [
+        "빈 함을 보관칸으로",
+        "robot/b_cleared"
+      ],
+      [
+        "경보 확인만 하기",
+        "robot/b_ack"
+      ]
+    ]
+  },
+  {
+    "key": "robot/b_cleared",
+    "project": "운반 로봇 정비소",
+    "title": "통로 회복 · 입력 OFF",
+    "body": "회색 운반함이 보관칸에 들어갔고 전방 구역이 비면서 정지 입력이 OFF로 바뀌었다. 감지가 계속 살아 있는지 시험판을 같은 구역에 한 번 넣었다가 뺀다.",
+    "visual": "robot/assets/b_cleared.png",
+    "actions": [
+      [
+        "시험판 넣기",
+        "robot/b_plate"
+      ],
+      [
+        "바로 적재 요청",
+        "robot/b_skip"
+      ]
+    ]
+  },
+  {
+    "key": "robot/b_skip",
+    "project": "운반 로봇 정비소",
+    "title": "정지 입력 재시험 대기",
+    "body": "입력 OFF 한 번만으로는 구역이 다시 막혔을 때 멈출지 알 수 없다. 황색 시료는 선반에 두고, 빈 차를 세운 상태로 감지 변화를 먼저 읽는다.",
+    "visual": "robot/assets/b_cleared.png",
+    "actions": [
+      [
+        "시험판 넣기",
+        "robot/b_plate"
+      ]
+    ]
+  },
+  {
+    "key": "robot/b_plate",
+    "project": "운반 로봇 정비소",
+    "title": "시험판 진입 · ON",
+    "body": "점검용 흰 판을 40cm 눈금에 놓자 정지 입력이 다시 ON이 됐다. R7은 E에 정지해 있다. 판을 뺀 뒤 입력이 되돌아오는지 확인한다.",
+    "visual": "robot/assets/b_plate.png",
+    "actions": [
+      [
+        "시험판 빼기",
+        "robot/b_rearmed"
+      ]
+    ]
+  },
+  {
+    "key": "robot/b_rearmed",
+    "project": "운반 로봇 정비소",
+    "title": "시험판 제거 · OFF",
+    "body": "시험판을 치워 입력이 OFF로 돌아왔다. 55cm 운반함 점유와 제거, 40cm 시험판의 진입과 제거가 각각 표시와 맞았다. 빈 차를 보내 실제 통로를 확인한다.",
+    "visual": "robot/assets/b_rearmed.png",
+    "actions": [
+      [
+        "빈 차 출발",
+        "robot/b_test_mid"
+      ]
+    ]
+  },
+  {
+    "key": "robot/b_test_mid",
+    "project": "운반 로봇 정비소",
+    "title": "빈 차 · 중앙 표식 통과",
+    "body": "빈 차가 보관칸 옆을 지나 중앙 M에 닿았다. 운반함은 통로 밖에 남아 있다. 서측 끝의 도킹선을 확인한다.",
+    "visual": "robot/assets/b_test_mid.png",
+    "actions": [
+      [
+        "도착 장면 보기",
+        "robot/b_test_w"
+      ]
+    ],
+    "auto": [
+      1.8,
+      "robot/b_test_w"
+    ]
+  },
+  {
+    "key": "robot/b_test_w",
+    "project": "운반 로봇 정비소",
+    "title": "빈 차 · W 도킹",
+    "body": "빈 R7이 W에 정지했다. 시험판과 빈 운반함이 통로로 돌아오지 않았고 접수 기록도 생기지 않았다. 빈 차를 E에 돌려보내 황색 시료를 준비한다.",
+    "visual": "robot/assets/b_test_w.png",
+    "actions": [
+      [
+        "빈 차 E로 귀환",
+        "robot/b_ready"
+      ]
+    ]
+  },
+  {
+    "key": "robot/b_ready",
+    "project": "운반 로봇 정비소",
+    "title": "E 복귀 · 적재 가능",
+    "body": "빈 차가 E 도킹선으로 돌아왔다. 24번 황색 시료는 선반에 하나, W 접수함은 비어 있다. 번호를 맞춰 적재한다.",
+    "visual": "robot/assets/b_ready.png",
+    "actions": [
+      [
+        "24번 시료 적재",
+        "robot/b_loaded"
+      ]
+    ]
+  },
+  {
+    "key": "robot/b_loaded",
+    "project": "운반 로봇 정비소",
+    "title": "시료 24 · 차체에 고정",
+    "body": "E 선반에서 꺼낸 황색 시료가 R7 적재함에 있다. 서측 W 작업표와 빈 통로를 확인했다. 실제 운반을 요청한다.",
+    "visual": "robot/assets/b_loaded.png",
+    "actions": [
+      [
+        "서측 접수대로 운반",
+        "robot/b_carry"
+      ]
+    ]
+  },
+  {
+    "key": "robot/b_carry",
+    "project": "운반 로봇 정비소",
+    "title": "24번 운반 · M 통과",
+    "body": "차체의 황색 시료가 중앙 기준선을 지났다. 시료 봉인의 번호는 24 그대로다. 도착 후 수령표와 대조한다.",
+    "visual": "robot/assets/b_carry.png",
+    "actions": [
+      [
+        "도착 장면 보기",
+        "robot/b_at_w"
+      ]
+    ],
+    "auto": [
+      1.8,
+      "robot/b_at_w"
+    ]
+  },
+  {
+    "key": "robot/b_at_w",
+    "project": "운반 로봇 정비소",
+    "title": "W 도착 · 인계 대기",
+    "body": "R7은 W에 섰지만 황색 시료는 아직 차에 있고 접수함은 비어 있다. 일감의 마지막 행동은 운반 완료 보고에 필요한 수령이다.",
+    "visual": "robot/assets/b_at_w.png",
+    "actions": [
+      [
+        "24번 대조 후 인계",
+        "robot/b_done"
+      ]
+    ]
+  },
+  {
+    "key": "robot/b_done",
+    "project": "운반 로봇 정비소",
+    "title": "시료 24 접수 완료",
+    "body": "W 접수함의 황색 시료, 빈 차체, 번호 24 수령표가 같은 인계를 가리킨다. 점유가 풀린 뒤에도 센서가 ON과 OFF로 다시 바뀌는 것을 확인하고 마친 일감이다.",
+    "visual": "robot/assets/b_done.png",
+    "actions": [
+      [
+        "청색 시료 17 열기",
+        "robot/a_start"
+      ],
+      [
+        "정비소 일감 목록",
+        "robot/dispatch"
+      ],
+      [
+        "프로젝트 선택",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "show/foyer",
+    "project": "야간 개관 연출실",
+    "title": "야간 개관 연출실",
+    "body": "폐관 뒤 세 장면을 이어, 마지막 관객에게 건넬 12초 상영을 만드세요. 컷 순서와 조명, 효과음 자막의 시점을 편집합니다.",
+    "visual": "show/assets/foyer.png",
+    "actions": [
+      [
+        "편집대로",
+        "show/edit_fas"
+      ],
+      [
+        "소재 살펴보기",
+        "show/crate"
+      ]
+    ]
+  },
+  {
+    "key": "show/crate",
+    "project": "야간 개관 연출실",
+    "title": "세 개의 원본 컷",
+    "body": "문턱·부조·청색 창에는 각기 다른 효과음이 있습니다. 같은 그림을 두 조명으로 비추고, 같은 음원에 다른 시각의 자막을 올릴 수 있습니다.",
+    "visual": "show/assets/crate.png",
+    "actions": [
+      [
+        "편집대로",
+        "show/edit_fas"
+      ],
+      [
+        "입구로",
+        "show/foyer"
+      ]
+    ]
+  },
+  {
+    "key": "show/edit_fas",
+    "project": "야간 개관 연출실",
+    "title": "편집대",
+    "body": "문턱 → 부조 → 청색 창 · 작품 강조 · 효과음 자막 소리와 함께. 한 트랙씩 고치거나 이 상태로 상영하세요.",
+    "visual": "show/assets/timeline_fas.png",
+    "actions": [
+      [
+        "컷 순서",
+        "show/order_fas"
+      ],
+      [
+        "조명",
+        "show/light_fas"
+      ],
+      [
+        "자막 시점",
+        "show/caption_fas"
+      ],
+      [
+        "12초 상영",
+        "show/p_fas_00"
+      ]
+    ]
+  },
+  {
+    "key": "show/order_fas",
+    "project": "야간 개관 연출실",
+    "title": "컷 순서",
+    "body": "문턱에서 만나 창가에서 헤어질까요? 창을 먼저 보고 입구의 발자국으로 돌아갈까요? 부조는 두 편집 모두 가운데에 남습니다.",
+    "visual": "show/assets/order.png",
+    "actions": [
+      [
+        "문턱부터",
+        "show/edit_fas"
+      ],
+      [
+        "창부터",
+        "show/edit_ras"
+      ],
+      [
+        "선택 유지",
+        "show/edit_fas"
+      ]
+    ]
+  },
+  {
+    "key": "show/light_fas",
+    "project": "야간 개관 연출실",
+    "title": "조명",
+    "body": "같은 부조의 옆 벽과 받침대를 비교하세요. 세 컷의 형태와 위치는 같고, 주변부에 남는 빛이 달라집니다.",
+    "visual": "show/assets/light_compare.png",
+    "actions": [
+      [
+        "작품 강조",
+        "show/edit_fas"
+      ],
+      [
+        "주변광 유지",
+        "show/edit_fbs"
+      ],
+      [
+        "선택 유지",
+        "show/edit_fas"
+      ]
+    ]
+  },
+  {
+    "key": "show/caption_fas",
+    "project": "야간 개관 연출실",
+    "title": "자막 시점",
+    "body": "각 컷에서 효과음이 시작될 때 자막을 보이거나 1.25초 뒤에 보입니다. 한 번 나타난 자막은 그 컷이 끝날 때까지 남습니다.",
+    "visual": "show/assets/caption_compare.png",
+    "actions": [
+      [
+        "소리와 함께",
+        "show/edit_fas"
+      ],
+      [
+        "1.25초 뒤",
+        "show/edit_fal"
+      ],
+      [
+        "선택 유지",
+        "show/edit_fas"
+      ]
+    ]
+  },
+  {
+    "key": "show/p_fas_00",
+    "project": "야간 개관 연출실",
+    "title": "상영  1 / 3   ·   문턱",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_door_a_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_fas"
+      ]
+    ],
+    "auto": [
+      1.25,
+      "show/p_fas_01"
+    ],
+    "sound": "show/assets/door.wav"
+  },
+  {
+    "key": "show/p_fas_01",
+    "project": "야간 개관 연출실",
+    "title": "상영  1 / 3   ·   문턱",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_door_a_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_fas"
+      ]
+    ],
+    "auto": [
+      2.75,
+      "show/p_fas_10"
+    ]
+  },
+  {
+    "key": "show/p_fas_10",
+    "project": "야간 개관 연출실",
+    "title": "상영  2 / 3   ·   부조",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_relief_a_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_fas"
+      ]
+    ],
+    "auto": [
+      1.25,
+      "show/p_fas_11"
+    ],
+    "sound": "show/assets/relief.wav"
+  },
+  {
+    "key": "show/p_fas_11",
+    "project": "야간 개관 연출실",
+    "title": "상영  2 / 3   ·   부조",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_relief_a_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_fas"
+      ]
+    ],
+    "auto": [
+      2.75,
+      "show/p_fas_20"
+    ]
+  },
+  {
+    "key": "show/p_fas_20",
+    "project": "야간 개관 연출실",
+    "title": "상영  3 / 3   ·   청색 창",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_window_a_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_fas"
+      ]
+    ],
+    "auto": [
+      1.25,
+      "show/p_fas_21"
+    ],
+    "sound": "show/assets/window.wav"
+  },
+  {
+    "key": "show/p_fas_21",
+    "project": "야간 개관 연출실",
+    "title": "상영  3 / 3   ·   청색 창",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_window_a_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_fas"
+      ]
+    ],
+    "auto": [
+      2.75,
+      "show/review_fas"
+    ]
+  },
+  {
+    "key": "show/review_fas",
+    "project": "야간 개관 연출실",
+    "title": "상영을 마쳤습니다",
+    "body": "첫 컷은 문턱, 마지막 컷은 청색 창입니다. 한 조건만 바꿔 다시 보거나, 지금 본 편집의 큐시트를 인계하세요.",
+    "visual": "show/assets/timeline_fas.png",
+    "actions": [
+      [
+        "큐시트 인계",
+        "show/hand_fas"
+      ],
+      [
+        "다시 편집",
+        "show/edit_fas"
+      ],
+      [
+        "조명 바꿔 상영",
+        "show/p_fbs_00"
+      ],
+      [
+        "자막 바꿔 상영",
+        "show/p_fal_00"
+      ]
+    ]
+  },
+  {
+    "key": "show/hand_fas",
+    "project": "야간 개관 연출실",
+    "title": "야간 개관 · 상영 큐시트",
+    "body": "문턱 → 부조 → 청색 창. 조명은 작품 강조, 효과음 자막은 소리와 함께. 화면의 초 단위 큐시트를 운영자에게 전달합니다.",
+    "visual": "show/assets/sheet_fas.png",
+    "actions": [
+      [
+        "이 편집 재상영",
+        "show/p_fas_00"
+      ],
+      [
+        "편집대로",
+        "show/edit_fas"
+      ],
+      [
+        "프로젝트 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "show/edit_fal",
+    "project": "야간 개관 연출실",
+    "title": "편집대",
+    "body": "문턱 → 부조 → 청색 창 · 작품 강조 · 효과음 자막 1.25초 뒤. 한 트랙씩 고치거나 이 상태로 상영하세요.",
+    "visual": "show/assets/timeline_fal.png",
+    "actions": [
+      [
+        "컷 순서",
+        "show/order_fal"
+      ],
+      [
+        "조명",
+        "show/light_fal"
+      ],
+      [
+        "자막 시점",
+        "show/caption_fal"
+      ],
+      [
+        "12초 상영",
+        "show/p_fal_00"
+      ]
+    ]
+  },
+  {
+    "key": "show/order_fal",
+    "project": "야간 개관 연출실",
+    "title": "컷 순서",
+    "body": "문턱에서 만나 창가에서 헤어질까요? 창을 먼저 보고 입구의 발자국으로 돌아갈까요? 부조는 두 편집 모두 가운데에 남습니다.",
+    "visual": "show/assets/order.png",
+    "actions": [
+      [
+        "문턱부터",
+        "show/edit_fal"
+      ],
+      [
+        "창부터",
+        "show/edit_ral"
+      ],
+      [
+        "선택 유지",
+        "show/edit_fal"
+      ]
+    ]
+  },
+  {
+    "key": "show/light_fal",
+    "project": "야간 개관 연출실",
+    "title": "조명",
+    "body": "같은 부조의 옆 벽과 받침대를 비교하세요. 세 컷의 형태와 위치는 같고, 주변부에 남는 빛이 달라집니다.",
+    "visual": "show/assets/light_compare.png",
+    "actions": [
+      [
+        "작품 강조",
+        "show/edit_fal"
+      ],
+      [
+        "주변광 유지",
+        "show/edit_fbl"
+      ],
+      [
+        "선택 유지",
+        "show/edit_fal"
+      ]
+    ]
+  },
+  {
+    "key": "show/caption_fal",
+    "project": "야간 개관 연출실",
+    "title": "자막 시점",
+    "body": "각 컷에서 효과음이 시작될 때 자막을 보이거나 1.25초 뒤에 보입니다. 한 번 나타난 자막은 그 컷이 끝날 때까지 남습니다.",
+    "visual": "show/assets/caption_compare.png",
+    "actions": [
+      [
+        "소리와 함께",
+        "show/edit_fas"
+      ],
+      [
+        "1.25초 뒤",
+        "show/edit_fal"
+      ],
+      [
+        "선택 유지",
+        "show/edit_fal"
+      ]
+    ]
+  },
+  {
+    "key": "show/p_fal_00",
+    "project": "야간 개관 연출실",
+    "title": "상영  1 / 3   ·   문턱",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_door_a_bare.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_fal"
+      ]
+    ],
+    "auto": [
+      1.25,
+      "show/p_fal_01"
+    ],
+    "sound": "show/assets/door.wav"
+  },
+  {
+    "key": "show/p_fal_01",
+    "project": "야간 개관 연출실",
+    "title": "상영  1 / 3   ·   문턱",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_door_a_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_fal"
+      ]
+    ],
+    "auto": [
+      2.75,
+      "show/p_fal_10"
+    ]
+  },
+  {
+    "key": "show/p_fal_10",
+    "project": "야간 개관 연출실",
+    "title": "상영  2 / 3   ·   부조",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_relief_a_bare.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_fal"
+      ]
+    ],
+    "auto": [
+      1.25,
+      "show/p_fal_11"
+    ],
+    "sound": "show/assets/relief.wav"
+  },
+  {
+    "key": "show/p_fal_11",
+    "project": "야간 개관 연출실",
+    "title": "상영  2 / 3   ·   부조",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_relief_a_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_fal"
+      ]
+    ],
+    "auto": [
+      2.75,
+      "show/p_fal_20"
+    ]
+  },
+  {
+    "key": "show/p_fal_20",
+    "project": "야간 개관 연출실",
+    "title": "상영  3 / 3   ·   청색 창",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_window_a_bare.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_fal"
+      ]
+    ],
+    "auto": [
+      1.25,
+      "show/p_fal_21"
+    ],
+    "sound": "show/assets/window.wav"
+  },
+  {
+    "key": "show/p_fal_21",
+    "project": "야간 개관 연출실",
+    "title": "상영  3 / 3   ·   청색 창",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_window_a_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_fal"
+      ]
+    ],
+    "auto": [
+      2.75,
+      "show/review_fal"
+    ]
+  },
+  {
+    "key": "show/review_fal",
+    "project": "야간 개관 연출실",
+    "title": "상영을 마쳤습니다",
+    "body": "첫 컷은 문턱, 마지막 컷은 청색 창입니다. 한 조건만 바꿔 다시 보거나, 지금 본 편집의 큐시트를 인계하세요.",
+    "visual": "show/assets/timeline_fal.png",
+    "actions": [
+      [
+        "큐시트 인계",
+        "show/hand_fal"
+      ],
+      [
+        "다시 편집",
+        "show/edit_fal"
+      ],
+      [
+        "조명 바꿔 상영",
+        "show/p_fbl_00"
+      ],
+      [
+        "자막 바꿔 상영",
+        "show/p_fas_00"
+      ]
+    ]
+  },
+  {
+    "key": "show/hand_fal",
+    "project": "야간 개관 연출실",
+    "title": "야간 개관 · 상영 큐시트",
+    "body": "문턱 → 부조 → 청색 창. 조명은 작품 강조, 효과음 자막은 1.25초 뒤. 화면의 초 단위 큐시트를 운영자에게 전달합니다.",
+    "visual": "show/assets/sheet_fal.png",
+    "actions": [
+      [
+        "이 편집 재상영",
+        "show/p_fal_00"
+      ],
+      [
+        "편집대로",
+        "show/edit_fal"
+      ],
+      [
+        "프로젝트 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "show/edit_fbs",
+    "project": "야간 개관 연출실",
+    "title": "편집대",
+    "body": "문턱 → 부조 → 청색 창 · 주변광 유지 · 효과음 자막 소리와 함께. 한 트랙씩 고치거나 이 상태로 상영하세요.",
+    "visual": "show/assets/timeline_fbs.png",
+    "actions": [
+      [
+        "컷 순서",
+        "show/order_fbs"
+      ],
+      [
+        "조명",
+        "show/light_fbs"
+      ],
+      [
+        "자막 시점",
+        "show/caption_fbs"
+      ],
+      [
+        "12초 상영",
+        "show/p_fbs_00"
+      ]
+    ]
+  },
+  {
+    "key": "show/order_fbs",
+    "project": "야간 개관 연출실",
+    "title": "컷 순서",
+    "body": "문턱에서 만나 창가에서 헤어질까요? 창을 먼저 보고 입구의 발자국으로 돌아갈까요? 부조는 두 편집 모두 가운데에 남습니다.",
+    "visual": "show/assets/order.png",
+    "actions": [
+      [
+        "문턱부터",
+        "show/edit_fbs"
+      ],
+      [
+        "창부터",
+        "show/edit_rbs"
+      ],
+      [
+        "선택 유지",
+        "show/edit_fbs"
+      ]
+    ]
+  },
+  {
+    "key": "show/light_fbs",
+    "project": "야간 개관 연출실",
+    "title": "조명",
+    "body": "같은 부조의 옆 벽과 받침대를 비교하세요. 세 컷의 형태와 위치는 같고, 주변부에 남는 빛이 달라집니다.",
+    "visual": "show/assets/light_compare.png",
+    "actions": [
+      [
+        "작품 강조",
+        "show/edit_fas"
+      ],
+      [
+        "주변광 유지",
+        "show/edit_fbs"
+      ],
+      [
+        "선택 유지",
+        "show/edit_fbs"
+      ]
+    ]
+  },
+  {
+    "key": "show/caption_fbs",
+    "project": "야간 개관 연출실",
+    "title": "자막 시점",
+    "body": "각 컷에서 효과음이 시작될 때 자막을 보이거나 1.25초 뒤에 보입니다. 한 번 나타난 자막은 그 컷이 끝날 때까지 남습니다.",
+    "visual": "show/assets/caption_compare.png",
+    "actions": [
+      [
+        "소리와 함께",
+        "show/edit_fbs"
+      ],
+      [
+        "1.25초 뒤",
+        "show/edit_fbl"
+      ],
+      [
+        "선택 유지",
+        "show/edit_fbs"
+      ]
+    ]
+  },
+  {
+    "key": "show/p_fbs_00",
+    "project": "야간 개관 연출실",
+    "title": "상영  1 / 3   ·   문턱",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_door_b_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_fbs"
+      ]
+    ],
+    "auto": [
+      1.25,
+      "show/p_fbs_01"
+    ],
+    "sound": "show/assets/door.wav"
+  },
+  {
+    "key": "show/p_fbs_01",
+    "project": "야간 개관 연출실",
+    "title": "상영  1 / 3   ·   문턱",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_door_b_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_fbs"
+      ]
+    ],
+    "auto": [
+      2.75,
+      "show/p_fbs_10"
+    ]
+  },
+  {
+    "key": "show/p_fbs_10",
+    "project": "야간 개관 연출실",
+    "title": "상영  2 / 3   ·   부조",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_relief_b_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_fbs"
+      ]
+    ],
+    "auto": [
+      1.25,
+      "show/p_fbs_11"
+    ],
+    "sound": "show/assets/relief.wav"
+  },
+  {
+    "key": "show/p_fbs_11",
+    "project": "야간 개관 연출실",
+    "title": "상영  2 / 3   ·   부조",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_relief_b_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_fbs"
+      ]
+    ],
+    "auto": [
+      2.75,
+      "show/p_fbs_20"
+    ]
+  },
+  {
+    "key": "show/p_fbs_20",
+    "project": "야간 개관 연출실",
+    "title": "상영  3 / 3   ·   청색 창",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_window_b_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_fbs"
+      ]
+    ],
+    "auto": [
+      1.25,
+      "show/p_fbs_21"
+    ],
+    "sound": "show/assets/window.wav"
+  },
+  {
+    "key": "show/p_fbs_21",
+    "project": "야간 개관 연출실",
+    "title": "상영  3 / 3   ·   청색 창",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_window_b_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_fbs"
+      ]
+    ],
+    "auto": [
+      2.75,
+      "show/review_fbs"
+    ]
+  },
+  {
+    "key": "show/review_fbs",
+    "project": "야간 개관 연출실",
+    "title": "상영을 마쳤습니다",
+    "body": "첫 컷은 문턱, 마지막 컷은 청색 창입니다. 한 조건만 바꿔 다시 보거나, 지금 본 편집의 큐시트를 인계하세요.",
+    "visual": "show/assets/timeline_fbs.png",
+    "actions": [
+      [
+        "큐시트 인계",
+        "show/hand_fbs"
+      ],
+      [
+        "다시 편집",
+        "show/edit_fbs"
+      ],
+      [
+        "조명 바꿔 상영",
+        "show/p_fas_00"
+      ],
+      [
+        "자막 바꿔 상영",
+        "show/p_fbl_00"
+      ]
+    ]
+  },
+  {
+    "key": "show/hand_fbs",
+    "project": "야간 개관 연출실",
+    "title": "야간 개관 · 상영 큐시트",
+    "body": "문턱 → 부조 → 청색 창. 조명은 주변광 유지, 효과음 자막은 소리와 함께. 화면의 초 단위 큐시트를 운영자에게 전달합니다.",
+    "visual": "show/assets/sheet_fbs.png",
+    "actions": [
+      [
+        "이 편집 재상영",
+        "show/p_fbs_00"
+      ],
+      [
+        "편집대로",
+        "show/edit_fbs"
+      ],
+      [
+        "프로젝트 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "show/edit_fbl",
+    "project": "야간 개관 연출실",
+    "title": "편집대",
+    "body": "문턱 → 부조 → 청색 창 · 주변광 유지 · 효과음 자막 1.25초 뒤. 한 트랙씩 고치거나 이 상태로 상영하세요.",
+    "visual": "show/assets/timeline_fbl.png",
+    "actions": [
+      [
+        "컷 순서",
+        "show/order_fbl"
+      ],
+      [
+        "조명",
+        "show/light_fbl"
+      ],
+      [
+        "자막 시점",
+        "show/caption_fbl"
+      ],
+      [
+        "12초 상영",
+        "show/p_fbl_00"
+      ]
+    ]
+  },
+  {
+    "key": "show/order_fbl",
+    "project": "야간 개관 연출실",
+    "title": "컷 순서",
+    "body": "문턱에서 만나 창가에서 헤어질까요? 창을 먼저 보고 입구의 발자국으로 돌아갈까요? 부조는 두 편집 모두 가운데에 남습니다.",
+    "visual": "show/assets/order.png",
+    "actions": [
+      [
+        "문턱부터",
+        "show/edit_fbl"
+      ],
+      [
+        "창부터",
+        "show/edit_rbl"
+      ],
+      [
+        "선택 유지",
+        "show/edit_fbl"
+      ]
+    ]
+  },
+  {
+    "key": "show/light_fbl",
+    "project": "야간 개관 연출실",
+    "title": "조명",
+    "body": "같은 부조의 옆 벽과 받침대를 비교하세요. 세 컷의 형태와 위치는 같고, 주변부에 남는 빛이 달라집니다.",
+    "visual": "show/assets/light_compare.png",
+    "actions": [
+      [
+        "작품 강조",
+        "show/edit_fal"
+      ],
+      [
+        "주변광 유지",
+        "show/edit_fbl"
+      ],
+      [
+        "선택 유지",
+        "show/edit_fbl"
+      ]
+    ]
+  },
+  {
+    "key": "show/caption_fbl",
+    "project": "야간 개관 연출실",
+    "title": "자막 시점",
+    "body": "각 컷에서 효과음이 시작될 때 자막을 보이거나 1.25초 뒤에 보입니다. 한 번 나타난 자막은 그 컷이 끝날 때까지 남습니다.",
+    "visual": "show/assets/caption_compare.png",
+    "actions": [
+      [
+        "소리와 함께",
+        "show/edit_fbs"
+      ],
+      [
+        "1.25초 뒤",
+        "show/edit_fbl"
+      ],
+      [
+        "선택 유지",
+        "show/edit_fbl"
+      ]
+    ]
+  },
+  {
+    "key": "show/p_fbl_00",
+    "project": "야간 개관 연출실",
+    "title": "상영  1 / 3   ·   문턱",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_door_b_bare.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_fbl"
+      ]
+    ],
+    "auto": [
+      1.25,
+      "show/p_fbl_01"
+    ],
+    "sound": "show/assets/door.wav"
+  },
+  {
+    "key": "show/p_fbl_01",
+    "project": "야간 개관 연출실",
+    "title": "상영  1 / 3   ·   문턱",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_door_b_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_fbl"
+      ]
+    ],
+    "auto": [
+      2.75,
+      "show/p_fbl_10"
+    ]
+  },
+  {
+    "key": "show/p_fbl_10",
+    "project": "야간 개관 연출실",
+    "title": "상영  2 / 3   ·   부조",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_relief_b_bare.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_fbl"
+      ]
+    ],
+    "auto": [
+      1.25,
+      "show/p_fbl_11"
+    ],
+    "sound": "show/assets/relief.wav"
+  },
+  {
+    "key": "show/p_fbl_11",
+    "project": "야간 개관 연출실",
+    "title": "상영  2 / 3   ·   부조",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_relief_b_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_fbl"
+      ]
+    ],
+    "auto": [
+      2.75,
+      "show/p_fbl_20"
+    ]
+  },
+  {
+    "key": "show/p_fbl_20",
+    "project": "야간 개관 연출실",
+    "title": "상영  3 / 3   ·   청색 창",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_window_b_bare.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_fbl"
+      ]
+    ],
+    "auto": [
+      1.25,
+      "show/p_fbl_21"
+    ],
+    "sound": "show/assets/window.wav"
+  },
+  {
+    "key": "show/p_fbl_21",
+    "project": "야간 개관 연출실",
+    "title": "상영  3 / 3   ·   청색 창",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_window_b_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_fbl"
+      ]
+    ],
+    "auto": [
+      2.75,
+      "show/review_fbl"
+    ]
+  },
+  {
+    "key": "show/review_fbl",
+    "project": "야간 개관 연출실",
+    "title": "상영을 마쳤습니다",
+    "body": "첫 컷은 문턱, 마지막 컷은 청색 창입니다. 한 조건만 바꿔 다시 보거나, 지금 본 편집의 큐시트를 인계하세요.",
+    "visual": "show/assets/timeline_fbl.png",
+    "actions": [
+      [
+        "큐시트 인계",
+        "show/hand_fbl"
+      ],
+      [
+        "다시 편집",
+        "show/edit_fbl"
+      ],
+      [
+        "조명 바꿔 상영",
+        "show/p_fal_00"
+      ],
+      [
+        "자막 바꿔 상영",
+        "show/p_fbs_00"
+      ]
+    ]
+  },
+  {
+    "key": "show/hand_fbl",
+    "project": "야간 개관 연출실",
+    "title": "야간 개관 · 상영 큐시트",
+    "body": "문턱 → 부조 → 청색 창. 조명은 주변광 유지, 효과음 자막은 1.25초 뒤. 화면의 초 단위 큐시트를 운영자에게 전달합니다.",
+    "visual": "show/assets/sheet_fbl.png",
+    "actions": [
+      [
+        "이 편집 재상영",
+        "show/p_fbl_00"
+      ],
+      [
+        "편집대로",
+        "show/edit_fbl"
+      ],
+      [
+        "프로젝트 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "show/edit_ras",
+    "project": "야간 개관 연출실",
+    "title": "편집대",
+    "body": "청색 창 → 부조 → 문턱 · 작품 강조 · 효과음 자막 소리와 함께. 한 트랙씩 고치거나 이 상태로 상영하세요.",
+    "visual": "show/assets/timeline_ras.png",
+    "actions": [
+      [
+        "컷 순서",
+        "show/order_ras"
+      ],
+      [
+        "조명",
+        "show/light_ras"
+      ],
+      [
+        "자막 시점",
+        "show/caption_ras"
+      ],
+      [
+        "12초 상영",
+        "show/p_ras_00"
+      ]
+    ]
+  },
+  {
+    "key": "show/order_ras",
+    "project": "야간 개관 연출실",
+    "title": "컷 순서",
+    "body": "문턱에서 만나 창가에서 헤어질까요? 창을 먼저 보고 입구의 발자국으로 돌아갈까요? 부조는 두 편집 모두 가운데에 남습니다.",
+    "visual": "show/assets/order.png",
+    "actions": [
+      [
+        "문턱부터",
+        "show/edit_fas"
+      ],
+      [
+        "창부터",
+        "show/edit_ras"
+      ],
+      [
+        "선택 유지",
+        "show/edit_ras"
+      ]
+    ]
+  },
+  {
+    "key": "show/light_ras",
+    "project": "야간 개관 연출실",
+    "title": "조명",
+    "body": "같은 부조의 옆 벽과 받침대를 비교하세요. 세 컷의 형태와 위치는 같고, 주변부에 남는 빛이 달라집니다.",
+    "visual": "show/assets/light_compare.png",
+    "actions": [
+      [
+        "작품 강조",
+        "show/edit_ras"
+      ],
+      [
+        "주변광 유지",
+        "show/edit_rbs"
+      ],
+      [
+        "선택 유지",
+        "show/edit_ras"
+      ]
+    ]
+  },
+  {
+    "key": "show/caption_ras",
+    "project": "야간 개관 연출실",
+    "title": "자막 시점",
+    "body": "각 컷에서 효과음이 시작될 때 자막을 보이거나 1.25초 뒤에 보입니다. 한 번 나타난 자막은 그 컷이 끝날 때까지 남습니다.",
+    "visual": "show/assets/caption_compare.png",
+    "actions": [
+      [
+        "소리와 함께",
+        "show/edit_ras"
+      ],
+      [
+        "1.25초 뒤",
+        "show/edit_ral"
+      ],
+      [
+        "선택 유지",
+        "show/edit_ras"
+      ]
+    ]
+  },
+  {
+    "key": "show/p_ras_00",
+    "project": "야간 개관 연출실",
+    "title": "상영  1 / 3   ·   청색 창",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_window_a_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_ras"
+      ]
+    ],
+    "auto": [
+      1.25,
+      "show/p_ras_01"
+    ],
+    "sound": "show/assets/window.wav"
+  },
+  {
+    "key": "show/p_ras_01",
+    "project": "야간 개관 연출실",
+    "title": "상영  1 / 3   ·   청색 창",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_window_a_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_ras"
+      ]
+    ],
+    "auto": [
+      2.75,
+      "show/p_ras_10"
+    ]
+  },
+  {
+    "key": "show/p_ras_10",
+    "project": "야간 개관 연출실",
+    "title": "상영  2 / 3   ·   부조",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_relief_a_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_ras"
+      ]
+    ],
+    "auto": [
+      1.25,
+      "show/p_ras_11"
+    ],
+    "sound": "show/assets/relief.wav"
+  },
+  {
+    "key": "show/p_ras_11",
+    "project": "야간 개관 연출실",
+    "title": "상영  2 / 3   ·   부조",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_relief_a_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_ras"
+      ]
+    ],
+    "auto": [
+      2.75,
+      "show/p_ras_20"
+    ]
+  },
+  {
+    "key": "show/p_ras_20",
+    "project": "야간 개관 연출실",
+    "title": "상영  3 / 3   ·   문턱",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_door_a_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_ras"
+      ]
+    ],
+    "auto": [
+      1.25,
+      "show/p_ras_21"
+    ],
+    "sound": "show/assets/door.wav"
+  },
+  {
+    "key": "show/p_ras_21",
+    "project": "야간 개관 연출실",
+    "title": "상영  3 / 3   ·   문턱",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_door_a_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_ras"
+      ]
+    ],
+    "auto": [
+      2.75,
+      "show/review_ras"
+    ]
+  },
+  {
+    "key": "show/review_ras",
+    "project": "야간 개관 연출실",
+    "title": "상영을 마쳤습니다",
+    "body": "첫 컷은 청색 창, 마지막 컷은 문턱입니다. 한 조건만 바꿔 다시 보거나, 지금 본 편집의 큐시트를 인계하세요.",
+    "visual": "show/assets/timeline_ras.png",
+    "actions": [
+      [
+        "큐시트 인계",
+        "show/hand_ras"
+      ],
+      [
+        "다시 편집",
+        "show/edit_ras"
+      ],
+      [
+        "조명 바꿔 상영",
+        "show/p_rbs_00"
+      ],
+      [
+        "자막 바꿔 상영",
+        "show/p_ral_00"
+      ]
+    ]
+  },
+  {
+    "key": "show/hand_ras",
+    "project": "야간 개관 연출실",
+    "title": "야간 개관 · 상영 큐시트",
+    "body": "청색 창 → 부조 → 문턱. 조명은 작품 강조, 효과음 자막은 소리와 함께. 화면의 초 단위 큐시트를 운영자에게 전달합니다.",
+    "visual": "show/assets/sheet_ras.png",
+    "actions": [
+      [
+        "이 편집 재상영",
+        "show/p_ras_00"
+      ],
+      [
+        "편집대로",
+        "show/edit_ras"
+      ],
+      [
+        "프로젝트 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "show/edit_ral",
+    "project": "야간 개관 연출실",
+    "title": "편집대",
+    "body": "청색 창 → 부조 → 문턱 · 작품 강조 · 효과음 자막 1.25초 뒤. 한 트랙씩 고치거나 이 상태로 상영하세요.",
+    "visual": "show/assets/timeline_ral.png",
+    "actions": [
+      [
+        "컷 순서",
+        "show/order_ral"
+      ],
+      [
+        "조명",
+        "show/light_ral"
+      ],
+      [
+        "자막 시점",
+        "show/caption_ral"
+      ],
+      [
+        "12초 상영",
+        "show/p_ral_00"
+      ]
+    ]
+  },
+  {
+    "key": "show/order_ral",
+    "project": "야간 개관 연출실",
+    "title": "컷 순서",
+    "body": "문턱에서 만나 창가에서 헤어질까요? 창을 먼저 보고 입구의 발자국으로 돌아갈까요? 부조는 두 편집 모두 가운데에 남습니다.",
+    "visual": "show/assets/order.png",
+    "actions": [
+      [
+        "문턱부터",
+        "show/edit_fal"
+      ],
+      [
+        "창부터",
+        "show/edit_ral"
+      ],
+      [
+        "선택 유지",
+        "show/edit_ral"
+      ]
+    ]
+  },
+  {
+    "key": "show/light_ral",
+    "project": "야간 개관 연출실",
+    "title": "조명",
+    "body": "같은 부조의 옆 벽과 받침대를 비교하세요. 세 컷의 형태와 위치는 같고, 주변부에 남는 빛이 달라집니다.",
+    "visual": "show/assets/light_compare.png",
+    "actions": [
+      [
+        "작품 강조",
+        "show/edit_ral"
+      ],
+      [
+        "주변광 유지",
+        "show/edit_rbl"
+      ],
+      [
+        "선택 유지",
+        "show/edit_ral"
+      ]
+    ]
+  },
+  {
+    "key": "show/caption_ral",
+    "project": "야간 개관 연출실",
+    "title": "자막 시점",
+    "body": "각 컷에서 효과음이 시작될 때 자막을 보이거나 1.25초 뒤에 보입니다. 한 번 나타난 자막은 그 컷이 끝날 때까지 남습니다.",
+    "visual": "show/assets/caption_compare.png",
+    "actions": [
+      [
+        "소리와 함께",
+        "show/edit_ras"
+      ],
+      [
+        "1.25초 뒤",
+        "show/edit_ral"
+      ],
+      [
+        "선택 유지",
+        "show/edit_ral"
+      ]
+    ]
+  },
+  {
+    "key": "show/p_ral_00",
+    "project": "야간 개관 연출실",
+    "title": "상영  1 / 3   ·   청색 창",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_window_a_bare.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_ral"
+      ]
+    ],
+    "auto": [
+      1.25,
+      "show/p_ral_01"
+    ],
+    "sound": "show/assets/window.wav"
+  },
+  {
+    "key": "show/p_ral_01",
+    "project": "야간 개관 연출실",
+    "title": "상영  1 / 3   ·   청색 창",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_window_a_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_ral"
+      ]
+    ],
+    "auto": [
+      2.75,
+      "show/p_ral_10"
+    ]
+  },
+  {
+    "key": "show/p_ral_10",
+    "project": "야간 개관 연출실",
+    "title": "상영  2 / 3   ·   부조",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_relief_a_bare.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_ral"
+      ]
+    ],
+    "auto": [
+      1.25,
+      "show/p_ral_11"
+    ],
+    "sound": "show/assets/relief.wav"
+  },
+  {
+    "key": "show/p_ral_11",
+    "project": "야간 개관 연출실",
+    "title": "상영  2 / 3   ·   부조",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_relief_a_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_ral"
+      ]
+    ],
+    "auto": [
+      2.75,
+      "show/p_ral_20"
+    ]
+  },
+  {
+    "key": "show/p_ral_20",
+    "project": "야간 개관 연출실",
+    "title": "상영  3 / 3   ·   문턱",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_door_a_bare.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_ral"
+      ]
+    ],
+    "auto": [
+      1.25,
+      "show/p_ral_21"
+    ],
+    "sound": "show/assets/door.wav"
+  },
+  {
+    "key": "show/p_ral_21",
+    "project": "야간 개관 연출실",
+    "title": "상영  3 / 3   ·   문턱",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_door_a_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_ral"
+      ]
+    ],
+    "auto": [
+      2.75,
+      "show/review_ral"
+    ]
+  },
+  {
+    "key": "show/review_ral",
+    "project": "야간 개관 연출실",
+    "title": "상영을 마쳤습니다",
+    "body": "첫 컷은 청색 창, 마지막 컷은 문턱입니다. 한 조건만 바꿔 다시 보거나, 지금 본 편집의 큐시트를 인계하세요.",
+    "visual": "show/assets/timeline_ral.png",
+    "actions": [
+      [
+        "큐시트 인계",
+        "show/hand_ral"
+      ],
+      [
+        "다시 편집",
+        "show/edit_ral"
+      ],
+      [
+        "조명 바꿔 상영",
+        "show/p_rbl_00"
+      ],
+      [
+        "자막 바꿔 상영",
+        "show/p_ras_00"
+      ]
+    ]
+  },
+  {
+    "key": "show/hand_ral",
+    "project": "야간 개관 연출실",
+    "title": "야간 개관 · 상영 큐시트",
+    "body": "청색 창 → 부조 → 문턱. 조명은 작품 강조, 효과음 자막은 1.25초 뒤. 화면의 초 단위 큐시트를 운영자에게 전달합니다.",
+    "visual": "show/assets/sheet_ral.png",
+    "actions": [
+      [
+        "이 편집 재상영",
+        "show/p_ral_00"
+      ],
+      [
+        "편집대로",
+        "show/edit_ral"
+      ],
+      [
+        "프로젝트 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "show/edit_rbs",
+    "project": "야간 개관 연출실",
+    "title": "편집대",
+    "body": "청색 창 → 부조 → 문턱 · 주변광 유지 · 효과음 자막 소리와 함께. 한 트랙씩 고치거나 이 상태로 상영하세요.",
+    "visual": "show/assets/timeline_rbs.png",
+    "actions": [
+      [
+        "컷 순서",
+        "show/order_rbs"
+      ],
+      [
+        "조명",
+        "show/light_rbs"
+      ],
+      [
+        "자막 시점",
+        "show/caption_rbs"
+      ],
+      [
+        "12초 상영",
+        "show/p_rbs_00"
+      ]
+    ]
+  },
+  {
+    "key": "show/order_rbs",
+    "project": "야간 개관 연출실",
+    "title": "컷 순서",
+    "body": "문턱에서 만나 창가에서 헤어질까요? 창을 먼저 보고 입구의 발자국으로 돌아갈까요? 부조는 두 편집 모두 가운데에 남습니다.",
+    "visual": "show/assets/order.png",
+    "actions": [
+      [
+        "문턱부터",
+        "show/edit_fbs"
+      ],
+      [
+        "창부터",
+        "show/edit_rbs"
+      ],
+      [
+        "선택 유지",
+        "show/edit_rbs"
+      ]
+    ]
+  },
+  {
+    "key": "show/light_rbs",
+    "project": "야간 개관 연출실",
+    "title": "조명",
+    "body": "같은 부조의 옆 벽과 받침대를 비교하세요. 세 컷의 형태와 위치는 같고, 주변부에 남는 빛이 달라집니다.",
+    "visual": "show/assets/light_compare.png",
+    "actions": [
+      [
+        "작품 강조",
+        "show/edit_ras"
+      ],
+      [
+        "주변광 유지",
+        "show/edit_rbs"
+      ],
+      [
+        "선택 유지",
+        "show/edit_rbs"
+      ]
+    ]
+  },
+  {
+    "key": "show/caption_rbs",
+    "project": "야간 개관 연출실",
+    "title": "자막 시점",
+    "body": "각 컷에서 효과음이 시작될 때 자막을 보이거나 1.25초 뒤에 보입니다. 한 번 나타난 자막은 그 컷이 끝날 때까지 남습니다.",
+    "visual": "show/assets/caption_compare.png",
+    "actions": [
+      [
+        "소리와 함께",
+        "show/edit_rbs"
+      ],
+      [
+        "1.25초 뒤",
+        "show/edit_rbl"
+      ],
+      [
+        "선택 유지",
+        "show/edit_rbs"
+      ]
+    ]
+  },
+  {
+    "key": "show/p_rbs_00",
+    "project": "야간 개관 연출실",
+    "title": "상영  1 / 3   ·   청색 창",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_window_b_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_rbs"
+      ]
+    ],
+    "auto": [
+      1.25,
+      "show/p_rbs_01"
+    ],
+    "sound": "show/assets/window.wav"
+  },
+  {
+    "key": "show/p_rbs_01",
+    "project": "야간 개관 연출실",
+    "title": "상영  1 / 3   ·   청색 창",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_window_b_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_rbs"
+      ]
+    ],
+    "auto": [
+      2.75,
+      "show/p_rbs_10"
+    ]
+  },
+  {
+    "key": "show/p_rbs_10",
+    "project": "야간 개관 연출실",
+    "title": "상영  2 / 3   ·   부조",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_relief_b_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_rbs"
+      ]
+    ],
+    "auto": [
+      1.25,
+      "show/p_rbs_11"
+    ],
+    "sound": "show/assets/relief.wav"
+  },
+  {
+    "key": "show/p_rbs_11",
+    "project": "야간 개관 연출실",
+    "title": "상영  2 / 3   ·   부조",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_relief_b_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_rbs"
+      ]
+    ],
+    "auto": [
+      2.75,
+      "show/p_rbs_20"
+    ]
+  },
+  {
+    "key": "show/p_rbs_20",
+    "project": "야간 개관 연출실",
+    "title": "상영  3 / 3   ·   문턱",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_door_b_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_rbs"
+      ]
+    ],
+    "auto": [
+      1.25,
+      "show/p_rbs_21"
+    ],
+    "sound": "show/assets/door.wav"
+  },
+  {
+    "key": "show/p_rbs_21",
+    "project": "야간 개관 연출실",
+    "title": "상영  3 / 3   ·   문턱",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_door_b_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_rbs"
+      ]
+    ],
+    "auto": [
+      2.75,
+      "show/review_rbs"
+    ]
+  },
+  {
+    "key": "show/review_rbs",
+    "project": "야간 개관 연출실",
+    "title": "상영을 마쳤습니다",
+    "body": "첫 컷은 청색 창, 마지막 컷은 문턱입니다. 한 조건만 바꿔 다시 보거나, 지금 본 편집의 큐시트를 인계하세요.",
+    "visual": "show/assets/timeline_rbs.png",
+    "actions": [
+      [
+        "큐시트 인계",
+        "show/hand_rbs"
+      ],
+      [
+        "다시 편집",
+        "show/edit_rbs"
+      ],
+      [
+        "조명 바꿔 상영",
+        "show/p_ras_00"
+      ],
+      [
+        "자막 바꿔 상영",
+        "show/p_rbl_00"
+      ]
+    ]
+  },
+  {
+    "key": "show/hand_rbs",
+    "project": "야간 개관 연출실",
+    "title": "야간 개관 · 상영 큐시트",
+    "body": "청색 창 → 부조 → 문턱. 조명은 주변광 유지, 효과음 자막은 소리와 함께. 화면의 초 단위 큐시트를 운영자에게 전달합니다.",
+    "visual": "show/assets/sheet_rbs.png",
+    "actions": [
+      [
+        "이 편집 재상영",
+        "show/p_rbs_00"
+      ],
+      [
+        "편집대로",
+        "show/edit_rbs"
+      ],
+      [
+        "프로젝트 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "show/edit_rbl",
+    "project": "야간 개관 연출실",
+    "title": "편집대",
+    "body": "청색 창 → 부조 → 문턱 · 주변광 유지 · 효과음 자막 1.25초 뒤. 한 트랙씩 고치거나 이 상태로 상영하세요.",
+    "visual": "show/assets/timeline_rbl.png",
+    "actions": [
+      [
+        "컷 순서",
+        "show/order_rbl"
+      ],
+      [
+        "조명",
+        "show/light_rbl"
+      ],
+      [
+        "자막 시점",
+        "show/caption_rbl"
+      ],
+      [
+        "12초 상영",
+        "show/p_rbl_00"
+      ]
+    ]
+  },
+  {
+    "key": "show/order_rbl",
+    "project": "야간 개관 연출실",
+    "title": "컷 순서",
+    "body": "문턱에서 만나 창가에서 헤어질까요? 창을 먼저 보고 입구의 발자국으로 돌아갈까요? 부조는 두 편집 모두 가운데에 남습니다.",
+    "visual": "show/assets/order.png",
+    "actions": [
+      [
+        "문턱부터",
+        "show/edit_fbl"
+      ],
+      [
+        "창부터",
+        "show/edit_rbl"
+      ],
+      [
+        "선택 유지",
+        "show/edit_rbl"
+      ]
+    ]
+  },
+  {
+    "key": "show/light_rbl",
+    "project": "야간 개관 연출실",
+    "title": "조명",
+    "body": "같은 부조의 옆 벽과 받침대를 비교하세요. 세 컷의 형태와 위치는 같고, 주변부에 남는 빛이 달라집니다.",
+    "visual": "show/assets/light_compare.png",
+    "actions": [
+      [
+        "작품 강조",
+        "show/edit_ral"
+      ],
+      [
+        "주변광 유지",
+        "show/edit_rbl"
+      ],
+      [
+        "선택 유지",
+        "show/edit_rbl"
+      ]
+    ]
+  },
+  {
+    "key": "show/caption_rbl",
+    "project": "야간 개관 연출실",
+    "title": "자막 시점",
+    "body": "각 컷에서 효과음이 시작될 때 자막을 보이거나 1.25초 뒤에 보입니다. 한 번 나타난 자막은 그 컷이 끝날 때까지 남습니다.",
+    "visual": "show/assets/caption_compare.png",
+    "actions": [
+      [
+        "소리와 함께",
+        "show/edit_rbs"
+      ],
+      [
+        "1.25초 뒤",
+        "show/edit_rbl"
+      ],
+      [
+        "선택 유지",
+        "show/edit_rbl"
+      ]
+    ]
+  },
+  {
+    "key": "show/p_rbl_00",
+    "project": "야간 개관 연출실",
+    "title": "상영  1 / 3   ·   청색 창",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_window_b_bare.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_rbl"
+      ]
+    ],
+    "auto": [
+      1.25,
+      "show/p_rbl_01"
+    ],
+    "sound": "show/assets/window.wav"
+  },
+  {
+    "key": "show/p_rbl_01",
+    "project": "야간 개관 연출실",
+    "title": "상영  1 / 3   ·   청색 창",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_window_b_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_rbl"
+      ]
+    ],
+    "auto": [
+      2.75,
+      "show/p_rbl_10"
+    ]
+  },
+  {
+    "key": "show/p_rbl_10",
+    "project": "야간 개관 연출실",
+    "title": "상영  2 / 3   ·   부조",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_relief_b_bare.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_rbl"
+      ]
+    ],
+    "auto": [
+      1.25,
+      "show/p_rbl_11"
+    ],
+    "sound": "show/assets/relief.wav"
+  },
+  {
+    "key": "show/p_rbl_11",
+    "project": "야간 개관 연출실",
+    "title": "상영  2 / 3   ·   부조",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_relief_b_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_rbl"
+      ]
+    ],
+    "auto": [
+      2.75,
+      "show/p_rbl_20"
+    ]
+  },
+  {
+    "key": "show/p_rbl_20",
+    "project": "야간 개관 연출실",
+    "title": "상영  3 / 3   ·   문턱",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_door_b_bare.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_rbl"
+      ]
+    ],
+    "auto": [
+      1.25,
+      "show/p_rbl_21"
+    ],
+    "sound": "show/assets/door.wav"
+  },
+  {
+    "key": "show/p_rbl_21",
+    "project": "야간 개관 연출실",
+    "title": "상영  3 / 3   ·   문턱",
+    "body": "상영을 멈추면 선택한 편집을 보관한 채 편집대로 돌아갑니다.",
+    "visual": "show/assets/frame_door_b_cap.png",
+    "actions": [
+      [
+        "상영 취소",
+        "show/edit_rbl"
+      ]
+    ],
+    "auto": [
+      2.75,
+      "show/review_rbl"
+    ]
+  },
+  {
+    "key": "show/review_rbl",
+    "project": "야간 개관 연출실",
+    "title": "상영을 마쳤습니다",
+    "body": "첫 컷은 청색 창, 마지막 컷은 문턱입니다. 한 조건만 바꿔 다시 보거나, 지금 본 편집의 큐시트를 인계하세요.",
+    "visual": "show/assets/timeline_rbl.png",
+    "actions": [
+      [
+        "큐시트 인계",
+        "show/hand_rbl"
+      ],
+      [
+        "다시 편집",
+        "show/edit_rbl"
+      ],
+      [
+        "조명 바꿔 상영",
+        "show/p_ral_00"
+      ],
+      [
+        "자막 바꿔 상영",
+        "show/p_rbs_00"
+      ]
+    ]
+  },
+  {
+    "key": "show/hand_rbl",
+    "project": "야간 개관 연출실",
+    "title": "야간 개관 · 상영 큐시트",
+    "body": "청색 창 → 부조 → 문턱. 조명은 주변광 유지, 효과음 자막은 1.25초 뒤. 화면의 초 단위 큐시트를 운영자에게 전달합니다.",
+    "visual": "show/assets/sheet_rbl.png",
+    "actions": [
+      [
+        "이 편집 재상영",
+        "show/p_rbl_00"
+      ],
+      [
+        "편집대로",
+        "show/edit_rbl"
+      ],
+      [
+        "프로젝트 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "light/desk",
+    "project": "빛 혼합 공방",
+    "title": "색을 만드는 인쇄 전 작업대",
+    "body": "두 광원으로 포스터를 만든다. A를 보관하고 한 조건만 바꾼 B를 옆에 놓아 어떤 색과 글씨가 남는지 비교하자. 최종판을 게시한 뒤에도 편집을 다시 열 수 있다.",
+    "visual": "light/assets/light-cover.png",
+    "actions": [
+      [
+        "혼합 시작",
+        "light/edit_000"
+      ],
+      [
+        "측정 위치 보기",
+        "light/measure"
+      ],
+      [
+        "의뢰 두 건",
+        "light/brief"
+      ]
+    ]
+  },
+  {
+    "key": "light/measure",
+    "project": "빛 혼합 공방",
+    "title": "측정점과 글씨 띠",
+    "body": "판의 가로·세로 절반에 있는 점에서 합성색을 읽는다. 글씨 뒤의 단색 띠에는 그 점의 RGB를 그대로 복제한다. 세기는 교육용 상대 계수이며 실제 조도계 눈금이 아니다.",
+    "visual": "light/assets/light-measure.png",
+    "actions": [
+      [
+        "혼합 시작",
+        "light/edit_000"
+      ],
+      [
+        "작업대로",
+        "light/desk"
+      ]
+    ]
+  },
+  {
+    "key": "light/brief",
+    "project": "빛 혼합 공방",
+    "title": "다른 곳에 걸릴 두 판",
+    "body": "‘겹빛 음악회’ 초청장은 제목과 일시를 묶고, ‘야간 출입구’ 안내판은 화살표와 입구 이름을 먼저 읽게 한다. 두 판 모두 안내 문구와 그 바탕의 대비비 4.5 이상을 이 공방의 게시 기준으로 삼는다.",
+    "visual": "light/assets/light-cover.png",
+    "actions": [
+      [
+        "시안 만들기",
+        "light/edit_000"
+      ],
+      [
+        "측정 방법",
+        "light/measure"
+      ],
+      [
+        "작업대로",
+        "light/desk"
+      ]
+    ]
+  },
+  {
+    "key": "light/edit_000",
+    "project": "빛 혼합 공방",
+    "title": "광원 편집대",
+    "body": "호박 0.25 · 파랑 0.25 · 벌림. 중앙색은 #774D43이다. 같은 조절을 다시 누르면 이전 세기나 위치로 돌아간다.",
+    "visual": "light/assets/light-edit-000.png",
+    "actions": [
+      [
+        "호박빛 세기 전환",
+        "light/edit_100"
+      ],
+      [
+        "푸른빛 세기 전환",
+        "light/edit_010"
+      ],
+      [
+        "겹침 위치 전환",
+        "light/edit_001"
+      ],
+      [
+        "A로 보관·비교",
+        "light/hold_000"
+      ]
+    ]
+  },
+  {
+    "key": "light/hold_000",
+    "project": "빛 혼합 공방",
+    "title": "A 보관 · B의 변경 선택",
+    "body": "A의 레시피는 호박 0.25 · 파랑 0.25 · 벌림이다. B에서 어떤 한 항목을 바꿀지 골라 두 시안을 같은 크기로 살펴보자.",
+    "visual": "light/assets/light-edit-000.png",
+    "actions": [
+      [
+        "호박빛 세기만 변경",
+        "light/compare_000_0"
+      ],
+      [
+        "푸른빛 세기만 변경",
+        "light/compare_000_1"
+      ],
+      [
+        "겹침 위치만 변경",
+        "light/compare_000_2"
+      ],
+      [
+        "A 편집 복귀",
+        "light/edit_000"
+      ]
+    ]
+  },
+  {
+    "key": "light/compare_000_0",
+    "project": "빛 혼합 공방",
+    "title": "A와 B · 호박빛 세기",
+    "body": "A #774D43, B #C7734B. 두 중앙색의 차이는 아래 RGB 표기에서도 확인할 수 있다. B를 원하는 판형에 적용하거나 다른 변경을 시험한다.",
+    "visual": "light/assets/light-compare-000-0.png",
+    "actions": [
+      [
+        "B로 공연 초청장",
+        "light/proof_100_invite_white"
+      ],
+      [
+        "B로 야간 안내판",
+        "light/proof_100_sign_white"
+      ],
+      [
+        "다른 한 항목 시험",
+        "light/hold_000"
+      ],
+      [
+        "B를 편집대로",
+        "light/edit_100"
+      ]
+    ]
+  },
+  {
+    "key": "light/compare_000_1",
+    "project": "빛 혼합 공방",
+    "title": "A와 B · 푸른빛 세기",
+    "body": "A #774D43, B #774D43. 중앙색은 같아도 오른쪽 빛의 면이 달라진다. B를 원하는 판형에 적용하거나 다른 변경을 시험한다.",
+    "visual": "light/assets/light-compare-000-1.png",
+    "actions": [
+      [
+        "B로 공연 초청장",
+        "light/proof_010_invite_white"
+      ],
+      [
+        "B로 야간 안내판",
+        "light/proof_010_sign_white"
+      ],
+      [
+        "다른 한 항목 시험",
+        "light/hold_000"
+      ],
+      [
+        "B를 편집대로",
+        "light/edit_010"
+      ]
+    ]
+  },
+  {
+    "key": "light/compare_000_2",
+    "project": "빛 혼합 공방",
+    "title": "A와 B · 겹침 위치",
+    "body": "A #774D43, B #796E7F. 두 중앙색의 차이는 아래 RGB 표기에서도 확인할 수 있다. B를 원하는 판형에 적용하거나 다른 변경을 시험한다.",
+    "visual": "light/assets/light-compare-000-2.png",
+    "actions": [
+      [
+        "B로 공연 초청장",
+        "light/proof_001_invite_white"
+      ],
+      [
+        "B로 야간 안내판",
+        "light/proof_001_sign_white"
+      ],
+      [
+        "다른 한 항목 시험",
+        "light/hold_000"
+      ],
+      [
+        "B를 편집대로",
+        "light/edit_001"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_000_invite_white",
+    "project": "빛 혼합 공방",
+    "title": "공연 초청장 · 교정쇄",
+    "body": "호박 0.25 · 파랑 0.25 · 벌림. 판독 띠 #774D43 위에 흰색 글씨 #FFFFFF를 놓았다. 대비비 7.17:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-invite-000-white.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_000_invite_navy"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/published_proof_000_invite_white"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_000"
+      ],
+      [
+        "다른 판형",
+        "light/proof_000_sign_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/published_proof_000_invite_white",
+    "project": "빛 혼합 공방",
+    "title": "공연 초청장 · 게시됨",
+    "body": "호박 0.25 · 파랑 0.25 · 벌림의 배경에 흰색 글씨를 사용한 판을 게시했다. 가운데 띠의 대비비는 7.17:1이다. 이 레시피를 편집대로 가져가 다른 조건도 시험할 수 있다.",
+    "visual": "light/assets/light-invite-000-white.png",
+    "actions": [
+      [
+        "이 판 다시 편집",
+        "light/proof_000_invite_white"
+      ],
+      [
+        "레시피로 돌아가기",
+        "light/edit_000"
+      ],
+      [
+        "새 작업",
+        "light/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_000_invite_navy",
+    "project": "빛 혼합 공방",
+    "title": "공연 초청장 · 교정쇄",
+    "body": "호박 0.25 · 파랑 0.25 · 벌림. 판독 띠 #774D43 위에 짙은 남색 글씨 #15232E를 놓았다. 대비비 2.23:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-invite-000-navy.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_000_invite_white"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/revise_proof_000_invite_navy"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_000"
+      ],
+      [
+        "다른 판형",
+        "light/proof_000_sign_navy"
+      ]
+    ]
+  },
+  {
+    "key": "light/revise_proof_000_invite_navy",
+    "project": "빛 혼합 공방",
+    "title": "게시 보류 · 글씨 띠 교정",
+    "body": "글씨와 단색 띠의 대비가 2.23:1이라 이 공방의 4.5:1 기준에 못 미친다. 현재 포스터를 보존한 채 글씨색만 바꾸거나 광원 배합부터 다시 정할 수 있다.",
+    "visual": "light/assets/light-invite-000-navy.png",
+    "actions": [
+      [
+        "다른 글씨색 시험",
+        "light/proof_000_invite_white"
+      ],
+      [
+        "광원 배합 수정",
+        "light/edit_000"
+      ],
+      [
+        "교정쇄로",
+        "light/proof_000_invite_navy"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_000_sign_white",
+    "project": "빛 혼합 공방",
+    "title": "야간 안내판 · 교정쇄",
+    "body": "호박 0.25 · 파랑 0.25 · 벌림. 판독 띠 #774D43 위에 흰색 글씨 #FFFFFF를 놓았다. 대비비 7.17:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-sign-000-white.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_000_sign_navy"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/published_proof_000_sign_white"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_000"
+      ],
+      [
+        "다른 판형",
+        "light/proof_000_invite_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/published_proof_000_sign_white",
+    "project": "빛 혼합 공방",
+    "title": "야간 안내판 · 게시됨",
+    "body": "호박 0.25 · 파랑 0.25 · 벌림의 배경에 흰색 글씨를 사용한 판을 게시했다. 가운데 띠의 대비비는 7.17:1이다. 이 레시피를 편집대로 가져가 다른 조건도 시험할 수 있다.",
+    "visual": "light/assets/light-sign-000-white.png",
+    "actions": [
+      [
+        "이 판 다시 편집",
+        "light/proof_000_sign_white"
+      ],
+      [
+        "레시피로 돌아가기",
+        "light/edit_000"
+      ],
+      [
+        "새 작업",
+        "light/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_000_sign_navy",
+    "project": "빛 혼합 공방",
+    "title": "야간 안내판 · 교정쇄",
+    "body": "호박 0.25 · 파랑 0.25 · 벌림. 판독 띠 #774D43 위에 짙은 남색 글씨 #15232E를 놓았다. 대비비 2.23:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-sign-000-navy.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_000_sign_white"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/revise_proof_000_sign_navy"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_000"
+      ],
+      [
+        "다른 판형",
+        "light/proof_000_invite_navy"
+      ]
+    ]
+  },
+  {
+    "key": "light/revise_proof_000_sign_navy",
+    "project": "빛 혼합 공방",
+    "title": "게시 보류 · 글씨 띠 교정",
+    "body": "글씨와 단색 띠의 대비가 2.23:1이라 이 공방의 4.5:1 기준에 못 미친다. 현재 포스터를 보존한 채 글씨색만 바꾸거나 광원 배합부터 다시 정할 수 있다.",
+    "visual": "light/assets/light-sign-000-navy.png",
+    "actions": [
+      [
+        "다른 글씨색 시험",
+        "light/proof_000_sign_white"
+      ],
+      [
+        "광원 배합 수정",
+        "light/edit_000"
+      ],
+      [
+        "교정쇄로",
+        "light/proof_000_sign_navy"
+      ]
+    ]
+  },
+  {
+    "key": "light/edit_001",
+    "project": "빛 혼합 공방",
+    "title": "광원 편집대",
+    "body": "호박 0.25 · 파랑 0.25 · 겹침. 중앙색은 #796E7F이다. 같은 조절을 다시 누르면 이전 세기나 위치로 돌아간다.",
+    "visual": "light/assets/light-edit-001.png",
+    "actions": [
+      [
+        "호박빛 세기 전환",
+        "light/edit_101"
+      ],
+      [
+        "푸른빛 세기 전환",
+        "light/edit_011"
+      ],
+      [
+        "겹침 위치 전환",
+        "light/edit_000"
+      ],
+      [
+        "A로 보관·비교",
+        "light/hold_001"
+      ]
+    ]
+  },
+  {
+    "key": "light/hold_001",
+    "project": "빛 혼합 공방",
+    "title": "A 보관 · B의 변경 선택",
+    "body": "A의 레시피는 호박 0.25 · 파랑 0.25 · 겹침이다. B에서 어떤 한 항목을 바꿀지 골라 두 시안을 같은 크기로 살펴보자.",
+    "visual": "light/assets/light-edit-001.png",
+    "actions": [
+      [
+        "호박빛 세기만 변경",
+        "light/compare_001_0"
+      ],
+      [
+        "푸른빛 세기만 변경",
+        "light/compare_001_1"
+      ],
+      [
+        "겹침 위치만 변경",
+        "light/compare_001_2"
+      ],
+      [
+        "A 편집 복귀",
+        "light/edit_001"
+      ]
+    ]
+  },
+  {
+    "key": "light/compare_001_0",
+    "project": "빛 혼합 공방",
+    "title": "A와 B · 호박빛 세기",
+    "body": "A #796E7F, B #C78983. 두 중앙색의 차이는 아래 RGB 표기에서도 확인할 수 있다. B를 원하는 판형에 적용하거나 다른 변경을 시험한다.",
+    "visual": "light/assets/light-compare-001-0.png",
+    "actions": [
+      [
+        "B로 공연 초청장",
+        "light/proof_101_invite_white"
+      ],
+      [
+        "B로 야간 안내판",
+        "light/proof_101_sign_white"
+      ],
+      [
+        "다른 한 항목 시험",
+        "light/hold_001"
+      ],
+      [
+        "B를 편집대로",
+        "light/edit_101"
+      ]
+    ]
+  },
+  {
+    "key": "light/compare_001_1",
+    "project": "빛 혼합 공방",
+    "title": "A와 B · 푸른빛 세기",
+    "body": "A #796E7F, B #7C9FC9. 두 중앙색의 차이는 아래 RGB 표기에서도 확인할 수 있다. B를 원하는 판형에 적용하거나 다른 변경을 시험한다.",
+    "visual": "light/assets/light-compare-001-1.png",
+    "actions": [
+      [
+        "B로 공연 초청장",
+        "light/proof_011_invite_white"
+      ],
+      [
+        "B로 야간 안내판",
+        "light/proof_011_sign_white"
+      ],
+      [
+        "다른 한 항목 시험",
+        "light/hold_001"
+      ],
+      [
+        "B를 편집대로",
+        "light/edit_011"
+      ]
+    ]
+  },
+  {
+    "key": "light/compare_001_2",
+    "project": "빛 혼합 공방",
+    "title": "A와 B · 겹침 위치",
+    "body": "A #796E7F, B #774D43. 두 중앙색의 차이는 아래 RGB 표기에서도 확인할 수 있다. B를 원하는 판형에 적용하거나 다른 변경을 시험한다.",
+    "visual": "light/assets/light-compare-001-2.png",
+    "actions": [
+      [
+        "B로 공연 초청장",
+        "light/proof_000_invite_white"
+      ],
+      [
+        "B로 야간 안내판",
+        "light/proof_000_sign_white"
+      ],
+      [
+        "다른 한 항목 시험",
+        "light/hold_001"
+      ],
+      [
+        "B를 편집대로",
+        "light/edit_000"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_001_invite_white",
+    "project": "빛 혼합 공방",
+    "title": "공연 초청장 · 교정쇄",
+    "body": "호박 0.25 · 파랑 0.25 · 겹침. 판독 띠 #796E7F 위에 흰색 글씨 #FFFFFF를 놓았다. 대비비 4.83:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-invite-001-white.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_001_invite_navy"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/published_proof_001_invite_white"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_001"
+      ],
+      [
+        "다른 판형",
+        "light/proof_001_sign_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/published_proof_001_invite_white",
+    "project": "빛 혼합 공방",
+    "title": "공연 초청장 · 게시됨",
+    "body": "호박 0.25 · 파랑 0.25 · 겹침의 배경에 흰색 글씨를 사용한 판을 게시했다. 가운데 띠의 대비비는 4.83:1이다. 이 레시피를 편집대로 가져가 다른 조건도 시험할 수 있다.",
+    "visual": "light/assets/light-invite-001-white.png",
+    "actions": [
+      [
+        "이 판 다시 편집",
+        "light/proof_001_invite_white"
+      ],
+      [
+        "레시피로 돌아가기",
+        "light/edit_001"
+      ],
+      [
+        "새 작업",
+        "light/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_001_invite_navy",
+    "project": "빛 혼합 공방",
+    "title": "공연 초청장 · 교정쇄",
+    "body": "호박 0.25 · 파랑 0.25 · 겹침. 판독 띠 #796E7F 위에 짙은 남색 글씨 #15232E를 놓았다. 대비비 3.32:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-invite-001-navy.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_001_invite_white"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/revise_proof_001_invite_navy"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_001"
+      ],
+      [
+        "다른 판형",
+        "light/proof_001_sign_navy"
+      ]
+    ]
+  },
+  {
+    "key": "light/revise_proof_001_invite_navy",
+    "project": "빛 혼합 공방",
+    "title": "게시 보류 · 글씨 띠 교정",
+    "body": "글씨와 단색 띠의 대비가 3.32:1이라 이 공방의 4.5:1 기준에 못 미친다. 현재 포스터를 보존한 채 글씨색만 바꾸거나 광원 배합부터 다시 정할 수 있다.",
+    "visual": "light/assets/light-invite-001-navy.png",
+    "actions": [
+      [
+        "다른 글씨색 시험",
+        "light/proof_001_invite_white"
+      ],
+      [
+        "광원 배합 수정",
+        "light/edit_001"
+      ],
+      [
+        "교정쇄로",
+        "light/proof_001_invite_navy"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_001_sign_white",
+    "project": "빛 혼합 공방",
+    "title": "야간 안내판 · 교정쇄",
+    "body": "호박 0.25 · 파랑 0.25 · 겹침. 판독 띠 #796E7F 위에 흰색 글씨 #FFFFFF를 놓았다. 대비비 4.83:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-sign-001-white.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_001_sign_navy"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/published_proof_001_sign_white"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_001"
+      ],
+      [
+        "다른 판형",
+        "light/proof_001_invite_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/published_proof_001_sign_white",
+    "project": "빛 혼합 공방",
+    "title": "야간 안내판 · 게시됨",
+    "body": "호박 0.25 · 파랑 0.25 · 겹침의 배경에 흰색 글씨를 사용한 판을 게시했다. 가운데 띠의 대비비는 4.83:1이다. 이 레시피를 편집대로 가져가 다른 조건도 시험할 수 있다.",
+    "visual": "light/assets/light-sign-001-white.png",
+    "actions": [
+      [
+        "이 판 다시 편집",
+        "light/proof_001_sign_white"
+      ],
+      [
+        "레시피로 돌아가기",
+        "light/edit_001"
+      ],
+      [
+        "새 작업",
+        "light/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_001_sign_navy",
+    "project": "빛 혼합 공방",
+    "title": "야간 안내판 · 교정쇄",
+    "body": "호박 0.25 · 파랑 0.25 · 겹침. 판독 띠 #796E7F 위에 짙은 남색 글씨 #15232E를 놓았다. 대비비 3.32:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-sign-001-navy.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_001_sign_white"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/revise_proof_001_sign_navy"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_001"
+      ],
+      [
+        "다른 판형",
+        "light/proof_001_invite_navy"
+      ]
+    ]
+  },
+  {
+    "key": "light/revise_proof_001_sign_navy",
+    "project": "빛 혼합 공방",
+    "title": "게시 보류 · 글씨 띠 교정",
+    "body": "글씨와 단색 띠의 대비가 3.32:1이라 이 공방의 4.5:1 기준에 못 미친다. 현재 포스터를 보존한 채 글씨색만 바꾸거나 광원 배합부터 다시 정할 수 있다.",
+    "visual": "light/assets/light-sign-001-navy.png",
+    "actions": [
+      [
+        "다른 글씨색 시험",
+        "light/proof_001_sign_white"
+      ],
+      [
+        "광원 배합 수정",
+        "light/edit_001"
+      ],
+      [
+        "교정쇄로",
+        "light/proof_001_sign_navy"
+      ]
+    ]
+  },
+  {
+    "key": "light/edit_010",
+    "project": "빛 혼합 공방",
+    "title": "광원 편집대",
+    "body": "호박 0.25 · 파랑 0.85 · 벌림. 중앙색은 #774D43이다. 같은 조절을 다시 누르면 이전 세기나 위치로 돌아간다.",
+    "visual": "light/assets/light-edit-010.png",
+    "actions": [
+      [
+        "호박빛 세기 전환",
+        "light/edit_110"
+      ],
+      [
+        "푸른빛 세기 전환",
+        "light/edit_000"
+      ],
+      [
+        "겹침 위치 전환",
+        "light/edit_011"
+      ],
+      [
+        "A로 보관·비교",
+        "light/hold_010"
+      ]
+    ]
+  },
+  {
+    "key": "light/hold_010",
+    "project": "빛 혼합 공방",
+    "title": "A 보관 · B의 변경 선택",
+    "body": "A의 레시피는 호박 0.25 · 파랑 0.85 · 벌림이다. B에서 어떤 한 항목을 바꿀지 골라 두 시안을 같은 크기로 살펴보자.",
+    "visual": "light/assets/light-edit-010.png",
+    "actions": [
+      [
+        "호박빛 세기만 변경",
+        "light/compare_010_0"
+      ],
+      [
+        "푸른빛 세기만 변경",
+        "light/compare_010_1"
+      ],
+      [
+        "겹침 위치만 변경",
+        "light/compare_010_2"
+      ],
+      [
+        "A 편집 복귀",
+        "light/edit_010"
+      ]
+    ]
+  },
+  {
+    "key": "light/compare_010_0",
+    "project": "빛 혼합 공방",
+    "title": "A와 B · 호박빛 세기",
+    "body": "A #774D43, B #C7734B. 두 중앙색의 차이는 아래 RGB 표기에서도 확인할 수 있다. B를 원하는 판형에 적용하거나 다른 변경을 시험한다.",
+    "visual": "light/assets/light-compare-010-0.png",
+    "actions": [
+      [
+        "B로 공연 초청장",
+        "light/proof_110_invite_white"
+      ],
+      [
+        "B로 야간 안내판",
+        "light/proof_110_sign_white"
+      ],
+      [
+        "다른 한 항목 시험",
+        "light/hold_010"
+      ],
+      [
+        "B를 편집대로",
+        "light/edit_110"
+      ]
+    ]
+  },
+  {
+    "key": "light/compare_010_1",
+    "project": "빛 혼합 공방",
+    "title": "A와 B · 푸른빛 세기",
+    "body": "A #774D43, B #774D43. 중앙색은 같아도 오른쪽 빛의 면이 달라진다. B를 원하는 판형에 적용하거나 다른 변경을 시험한다.",
+    "visual": "light/assets/light-compare-010-1.png",
+    "actions": [
+      [
+        "B로 공연 초청장",
+        "light/proof_000_invite_white"
+      ],
+      [
+        "B로 야간 안내판",
+        "light/proof_000_sign_white"
+      ],
+      [
+        "다른 한 항목 시험",
+        "light/hold_010"
+      ],
+      [
+        "B를 편집대로",
+        "light/edit_000"
+      ]
+    ]
+  },
+  {
+    "key": "light/compare_010_2",
+    "project": "빛 혼합 공방",
+    "title": "A와 B · 겹침 위치",
+    "body": "A #774D43, B #7C9FC9. 두 중앙색의 차이는 아래 RGB 표기에서도 확인할 수 있다. B를 원하는 판형에 적용하거나 다른 변경을 시험한다.",
+    "visual": "light/assets/light-compare-010-2.png",
+    "actions": [
+      [
+        "B로 공연 초청장",
+        "light/proof_011_invite_white"
+      ],
+      [
+        "B로 야간 안내판",
+        "light/proof_011_sign_white"
+      ],
+      [
+        "다른 한 항목 시험",
+        "light/hold_010"
+      ],
+      [
+        "B를 편집대로",
+        "light/edit_011"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_010_invite_white",
+    "project": "빛 혼합 공방",
+    "title": "공연 초청장 · 교정쇄",
+    "body": "호박 0.25 · 파랑 0.85 · 벌림. 판독 띠 #774D43 위에 흰색 글씨 #FFFFFF를 놓았다. 대비비 7.17:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-invite-010-white.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_010_invite_navy"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/published_proof_010_invite_white"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_010"
+      ],
+      [
+        "다른 판형",
+        "light/proof_010_sign_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/published_proof_010_invite_white",
+    "project": "빛 혼합 공방",
+    "title": "공연 초청장 · 게시됨",
+    "body": "호박 0.25 · 파랑 0.85 · 벌림의 배경에 흰색 글씨를 사용한 판을 게시했다. 가운데 띠의 대비비는 7.17:1이다. 이 레시피를 편집대로 가져가 다른 조건도 시험할 수 있다.",
+    "visual": "light/assets/light-invite-010-white.png",
+    "actions": [
+      [
+        "이 판 다시 편집",
+        "light/proof_010_invite_white"
+      ],
+      [
+        "레시피로 돌아가기",
+        "light/edit_010"
+      ],
+      [
+        "새 작업",
+        "light/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_010_invite_navy",
+    "project": "빛 혼합 공방",
+    "title": "공연 초청장 · 교정쇄",
+    "body": "호박 0.25 · 파랑 0.85 · 벌림. 판독 띠 #774D43 위에 짙은 남색 글씨 #15232E를 놓았다. 대비비 2.23:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-invite-010-navy.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_010_invite_white"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/revise_proof_010_invite_navy"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_010"
+      ],
+      [
+        "다른 판형",
+        "light/proof_010_sign_navy"
+      ]
+    ]
+  },
+  {
+    "key": "light/revise_proof_010_invite_navy",
+    "project": "빛 혼합 공방",
+    "title": "게시 보류 · 글씨 띠 교정",
+    "body": "글씨와 단색 띠의 대비가 2.23:1이라 이 공방의 4.5:1 기준에 못 미친다. 현재 포스터를 보존한 채 글씨색만 바꾸거나 광원 배합부터 다시 정할 수 있다.",
+    "visual": "light/assets/light-invite-010-navy.png",
+    "actions": [
+      [
+        "다른 글씨색 시험",
+        "light/proof_010_invite_white"
+      ],
+      [
+        "광원 배합 수정",
+        "light/edit_010"
+      ],
+      [
+        "교정쇄로",
+        "light/proof_010_invite_navy"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_010_sign_white",
+    "project": "빛 혼합 공방",
+    "title": "야간 안내판 · 교정쇄",
+    "body": "호박 0.25 · 파랑 0.85 · 벌림. 판독 띠 #774D43 위에 흰색 글씨 #FFFFFF를 놓았다. 대비비 7.17:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-sign-010-white.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_010_sign_navy"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/published_proof_010_sign_white"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_010"
+      ],
+      [
+        "다른 판형",
+        "light/proof_010_invite_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/published_proof_010_sign_white",
+    "project": "빛 혼합 공방",
+    "title": "야간 안내판 · 게시됨",
+    "body": "호박 0.25 · 파랑 0.85 · 벌림의 배경에 흰색 글씨를 사용한 판을 게시했다. 가운데 띠의 대비비는 7.17:1이다. 이 레시피를 편집대로 가져가 다른 조건도 시험할 수 있다.",
+    "visual": "light/assets/light-sign-010-white.png",
+    "actions": [
+      [
+        "이 판 다시 편집",
+        "light/proof_010_sign_white"
+      ],
+      [
+        "레시피로 돌아가기",
+        "light/edit_010"
+      ],
+      [
+        "새 작업",
+        "light/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_010_sign_navy",
+    "project": "빛 혼합 공방",
+    "title": "야간 안내판 · 교정쇄",
+    "body": "호박 0.25 · 파랑 0.85 · 벌림. 판독 띠 #774D43 위에 짙은 남색 글씨 #15232E를 놓았다. 대비비 2.23:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-sign-010-navy.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_010_sign_white"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/revise_proof_010_sign_navy"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_010"
+      ],
+      [
+        "다른 판형",
+        "light/proof_010_invite_navy"
+      ]
+    ]
+  },
+  {
+    "key": "light/revise_proof_010_sign_navy",
+    "project": "빛 혼합 공방",
+    "title": "게시 보류 · 글씨 띠 교정",
+    "body": "글씨와 단색 띠의 대비가 2.23:1이라 이 공방의 4.5:1 기준에 못 미친다. 현재 포스터를 보존한 채 글씨색만 바꾸거나 광원 배합부터 다시 정할 수 있다.",
+    "visual": "light/assets/light-sign-010-navy.png",
+    "actions": [
+      [
+        "다른 글씨색 시험",
+        "light/proof_010_sign_white"
+      ],
+      [
+        "광원 배합 수정",
+        "light/edit_010"
+      ],
+      [
+        "교정쇄로",
+        "light/proof_010_sign_navy"
+      ]
+    ]
+  },
+  {
+    "key": "light/edit_011",
+    "project": "빛 혼합 공방",
+    "title": "광원 편집대",
+    "body": "호박 0.25 · 파랑 0.85 · 겹침. 중앙색은 #7C9FC9이다. 같은 조절을 다시 누르면 이전 세기나 위치로 돌아간다.",
+    "visual": "light/assets/light-edit-011.png",
+    "actions": [
+      [
+        "호박빛 세기 전환",
+        "light/edit_111"
+      ],
+      [
+        "푸른빛 세기 전환",
+        "light/edit_001"
+      ],
+      [
+        "겹침 위치 전환",
+        "light/edit_010"
+      ],
+      [
+        "A로 보관·비교",
+        "light/hold_011"
+      ]
+    ]
+  },
+  {
+    "key": "light/hold_011",
+    "project": "빛 혼합 공방",
+    "title": "A 보관 · B의 변경 선택",
+    "body": "A의 레시피는 호박 0.25 · 파랑 0.85 · 겹침이다. B에서 어떤 한 항목을 바꿀지 골라 두 시안을 같은 크기로 살펴보자.",
+    "visual": "light/assets/light-edit-011.png",
+    "actions": [
+      [
+        "호박빛 세기만 변경",
+        "light/compare_011_0"
+      ],
+      [
+        "푸른빛 세기만 변경",
+        "light/compare_011_1"
+      ],
+      [
+        "겹침 위치만 변경",
+        "light/compare_011_2"
+      ],
+      [
+        "A 편집 복귀",
+        "light/edit_011"
+      ]
+    ]
+  },
+  {
+    "key": "light/compare_011_0",
+    "project": "빛 혼합 공방",
+    "title": "A와 B · 호박빛 세기",
+    "body": "A #7C9FC9, B #C9B2CB. 두 중앙색의 차이는 아래 RGB 표기에서도 확인할 수 있다. B를 원하는 판형에 적용하거나 다른 변경을 시험한다.",
+    "visual": "light/assets/light-compare-011-0.png",
+    "actions": [
+      [
+        "B로 공연 초청장",
+        "light/proof_111_invite_white"
+      ],
+      [
+        "B로 야간 안내판",
+        "light/proof_111_sign_white"
+      ],
+      [
+        "다른 한 항목 시험",
+        "light/hold_011"
+      ],
+      [
+        "B를 편집대로",
+        "light/edit_111"
+      ]
+    ]
+  },
+  {
+    "key": "light/compare_011_1",
+    "project": "빛 혼합 공방",
+    "title": "A와 B · 푸른빛 세기",
+    "body": "A #7C9FC9, B #796E7F. 두 중앙색의 차이는 아래 RGB 표기에서도 확인할 수 있다. B를 원하는 판형에 적용하거나 다른 변경을 시험한다.",
+    "visual": "light/assets/light-compare-011-1.png",
+    "actions": [
+      [
+        "B로 공연 초청장",
+        "light/proof_001_invite_white"
+      ],
+      [
+        "B로 야간 안내판",
+        "light/proof_001_sign_white"
+      ],
+      [
+        "다른 한 항목 시험",
+        "light/hold_011"
+      ],
+      [
+        "B를 편집대로",
+        "light/edit_001"
+      ]
+    ]
+  },
+  {
+    "key": "light/compare_011_2",
+    "project": "빛 혼합 공방",
+    "title": "A와 B · 겹침 위치",
+    "body": "A #7C9FC9, B #774D43. 두 중앙색의 차이는 아래 RGB 표기에서도 확인할 수 있다. B를 원하는 판형에 적용하거나 다른 변경을 시험한다.",
+    "visual": "light/assets/light-compare-011-2.png",
+    "actions": [
+      [
+        "B로 공연 초청장",
+        "light/proof_010_invite_white"
+      ],
+      [
+        "B로 야간 안내판",
+        "light/proof_010_sign_white"
+      ],
+      [
+        "다른 한 항목 시험",
+        "light/hold_011"
+      ],
+      [
+        "B를 편집대로",
+        "light/edit_010"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_011_invite_white",
+    "project": "빛 혼합 공방",
+    "title": "공연 초청장 · 교정쇄",
+    "body": "호박 0.25 · 파랑 0.85 · 겹침. 판독 띠 #7C9FC9 위에 흰색 글씨 #FFFFFF를 놓았다. 대비비 2.74:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-invite-011-white.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_011_invite_navy"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/revise_proof_011_invite_white"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_011"
+      ],
+      [
+        "다른 판형",
+        "light/proof_011_sign_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/revise_proof_011_invite_white",
+    "project": "빛 혼합 공방",
+    "title": "게시 보류 · 글씨 띠 교정",
+    "body": "글씨와 단색 띠의 대비가 2.74:1이라 이 공방의 4.5:1 기준에 못 미친다. 현재 포스터를 보존한 채 글씨색만 바꾸거나 광원 배합부터 다시 정할 수 있다.",
+    "visual": "light/assets/light-invite-011-white.png",
+    "actions": [
+      [
+        "다른 글씨색 시험",
+        "light/proof_011_invite_navy"
+      ],
+      [
+        "광원 배합 수정",
+        "light/edit_011"
+      ],
+      [
+        "교정쇄로",
+        "light/proof_011_invite_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_011_invite_navy",
+    "project": "빛 혼합 공방",
+    "title": "공연 초청장 · 교정쇄",
+    "body": "호박 0.25 · 파랑 0.85 · 겹침. 판독 띠 #7C9FC9 위에 짙은 남색 글씨 #15232E를 놓았다. 대비비 5.84:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-invite-011-navy.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_011_invite_white"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/published_proof_011_invite_navy"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_011"
+      ],
+      [
+        "다른 판형",
+        "light/proof_011_sign_navy"
+      ]
+    ]
+  },
+  {
+    "key": "light/published_proof_011_invite_navy",
+    "project": "빛 혼합 공방",
+    "title": "공연 초청장 · 게시됨",
+    "body": "호박 0.25 · 파랑 0.85 · 겹침의 배경에 짙은 남색 글씨를 사용한 판을 게시했다. 가운데 띠의 대비비는 5.84:1이다. 이 레시피를 편집대로 가져가 다른 조건도 시험할 수 있다.",
+    "visual": "light/assets/light-invite-011-navy.png",
+    "actions": [
+      [
+        "이 판 다시 편집",
+        "light/proof_011_invite_navy"
+      ],
+      [
+        "레시피로 돌아가기",
+        "light/edit_011"
+      ],
+      [
+        "새 작업",
+        "light/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_011_sign_white",
+    "project": "빛 혼합 공방",
+    "title": "야간 안내판 · 교정쇄",
+    "body": "호박 0.25 · 파랑 0.85 · 겹침. 판독 띠 #7C9FC9 위에 흰색 글씨 #FFFFFF를 놓았다. 대비비 2.74:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-sign-011-white.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_011_sign_navy"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/revise_proof_011_sign_white"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_011"
+      ],
+      [
+        "다른 판형",
+        "light/proof_011_invite_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/revise_proof_011_sign_white",
+    "project": "빛 혼합 공방",
+    "title": "게시 보류 · 글씨 띠 교정",
+    "body": "글씨와 단색 띠의 대비가 2.74:1이라 이 공방의 4.5:1 기준에 못 미친다. 현재 포스터를 보존한 채 글씨색만 바꾸거나 광원 배합부터 다시 정할 수 있다.",
+    "visual": "light/assets/light-sign-011-white.png",
+    "actions": [
+      [
+        "다른 글씨색 시험",
+        "light/proof_011_sign_navy"
+      ],
+      [
+        "광원 배합 수정",
+        "light/edit_011"
+      ],
+      [
+        "교정쇄로",
+        "light/proof_011_sign_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_011_sign_navy",
+    "project": "빛 혼합 공방",
+    "title": "야간 안내판 · 교정쇄",
+    "body": "호박 0.25 · 파랑 0.85 · 겹침. 판독 띠 #7C9FC9 위에 짙은 남색 글씨 #15232E를 놓았다. 대비비 5.84:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-sign-011-navy.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_011_sign_white"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/published_proof_011_sign_navy"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_011"
+      ],
+      [
+        "다른 판형",
+        "light/proof_011_invite_navy"
+      ]
+    ]
+  },
+  {
+    "key": "light/published_proof_011_sign_navy",
+    "project": "빛 혼합 공방",
+    "title": "야간 안내판 · 게시됨",
+    "body": "호박 0.25 · 파랑 0.85 · 겹침의 배경에 짙은 남색 글씨를 사용한 판을 게시했다. 가운데 띠의 대비비는 5.84:1이다. 이 레시피를 편집대로 가져가 다른 조건도 시험할 수 있다.",
+    "visual": "light/assets/light-sign-011-navy.png",
+    "actions": [
+      [
+        "이 판 다시 편집",
+        "light/proof_011_sign_navy"
+      ],
+      [
+        "레시피로 돌아가기",
+        "light/edit_011"
+      ],
+      [
+        "새 작업",
+        "light/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "light/edit_100",
+    "project": "빛 혼합 공방",
+    "title": "광원 편집대",
+    "body": "호박 0.85 · 파랑 0.25 · 벌림. 중앙색은 #C7734B이다. 같은 조절을 다시 누르면 이전 세기나 위치로 돌아간다.",
+    "visual": "light/assets/light-edit-100.png",
+    "actions": [
+      [
+        "호박빛 세기 전환",
+        "light/edit_000"
+      ],
+      [
+        "푸른빛 세기 전환",
+        "light/edit_110"
+      ],
+      [
+        "겹침 위치 전환",
+        "light/edit_101"
+      ],
+      [
+        "A로 보관·비교",
+        "light/hold_100"
+      ]
+    ]
+  },
+  {
+    "key": "light/hold_100",
+    "project": "빛 혼합 공방",
+    "title": "A 보관 · B의 변경 선택",
+    "body": "A의 레시피는 호박 0.85 · 파랑 0.25 · 벌림이다. B에서 어떤 한 항목을 바꿀지 골라 두 시안을 같은 크기로 살펴보자.",
+    "visual": "light/assets/light-edit-100.png",
+    "actions": [
+      [
+        "호박빛 세기만 변경",
+        "light/compare_100_0"
+      ],
+      [
+        "푸른빛 세기만 변경",
+        "light/compare_100_1"
+      ],
+      [
+        "겹침 위치만 변경",
+        "light/compare_100_2"
+      ],
+      [
+        "A 편집 복귀",
+        "light/edit_100"
+      ]
+    ]
+  },
+  {
+    "key": "light/compare_100_0",
+    "project": "빛 혼합 공방",
+    "title": "A와 B · 호박빛 세기",
+    "body": "A #C7734B, B #774D43. 두 중앙색의 차이는 아래 RGB 표기에서도 확인할 수 있다. B를 원하는 판형에 적용하거나 다른 변경을 시험한다.",
+    "visual": "light/assets/light-compare-100-0.png",
+    "actions": [
+      [
+        "B로 공연 초청장",
+        "light/proof_000_invite_white"
+      ],
+      [
+        "B로 야간 안내판",
+        "light/proof_000_sign_white"
+      ],
+      [
+        "다른 한 항목 시험",
+        "light/hold_100"
+      ],
+      [
+        "B를 편집대로",
+        "light/edit_000"
+      ]
+    ]
+  },
+  {
+    "key": "light/compare_100_1",
+    "project": "빛 혼합 공방",
+    "title": "A와 B · 푸른빛 세기",
+    "body": "A #C7734B, B #C7734B. 중앙색은 같아도 오른쪽 빛의 면이 달라진다. B를 원하는 판형에 적용하거나 다른 변경을 시험한다.",
+    "visual": "light/assets/light-compare-100-1.png",
+    "actions": [
+      [
+        "B로 공연 초청장",
+        "light/proof_110_invite_white"
+      ],
+      [
+        "B로 야간 안내판",
+        "light/proof_110_sign_white"
+      ],
+      [
+        "다른 한 항목 시험",
+        "light/hold_100"
+      ],
+      [
+        "B를 편집대로",
+        "light/edit_110"
+      ]
+    ]
+  },
+  {
+    "key": "light/compare_100_2",
+    "project": "빛 혼합 공방",
+    "title": "A와 B · 겹침 위치",
+    "body": "A #C7734B, B #C78983. 두 중앙색의 차이는 아래 RGB 표기에서도 확인할 수 있다. B를 원하는 판형에 적용하거나 다른 변경을 시험한다.",
+    "visual": "light/assets/light-compare-100-2.png",
+    "actions": [
+      [
+        "B로 공연 초청장",
+        "light/proof_101_invite_white"
+      ],
+      [
+        "B로 야간 안내판",
+        "light/proof_101_sign_white"
+      ],
+      [
+        "다른 한 항목 시험",
+        "light/hold_100"
+      ],
+      [
+        "B를 편집대로",
+        "light/edit_101"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_100_invite_white",
+    "project": "빛 혼합 공방",
+    "title": "공연 초청장 · 교정쇄",
+    "body": "호박 0.85 · 파랑 0.25 · 벌림. 판독 띠 #C7734B 위에 흰색 글씨 #FFFFFF를 놓았다. 대비비 3.51:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-invite-100-white.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_100_invite_navy"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/revise_proof_100_invite_white"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_100"
+      ],
+      [
+        "다른 판형",
+        "light/proof_100_sign_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/revise_proof_100_invite_white",
+    "project": "빛 혼합 공방",
+    "title": "게시 보류 · 글씨 띠 교정",
+    "body": "글씨와 단색 띠의 대비가 3.51:1이라 이 공방의 4.5:1 기준에 못 미친다. 현재 포스터를 보존한 채 글씨색만 바꾸거나 광원 배합부터 다시 정할 수 있다.",
+    "visual": "light/assets/light-invite-100-white.png",
+    "actions": [
+      [
+        "다른 글씨색 시험",
+        "light/proof_100_invite_navy"
+      ],
+      [
+        "광원 배합 수정",
+        "light/edit_100"
+      ],
+      [
+        "교정쇄로",
+        "light/proof_100_invite_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_100_invite_navy",
+    "project": "빛 혼합 공방",
+    "title": "공연 초청장 · 교정쇄",
+    "body": "호박 0.85 · 파랑 0.25 · 벌림. 판독 띠 #C7734B 위에 짙은 남색 글씨 #15232E를 놓았다. 대비비 4.56:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-invite-100-navy.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_100_invite_white"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/published_proof_100_invite_navy"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_100"
+      ],
+      [
+        "다른 판형",
+        "light/proof_100_sign_navy"
+      ]
+    ]
+  },
+  {
+    "key": "light/published_proof_100_invite_navy",
+    "project": "빛 혼합 공방",
+    "title": "공연 초청장 · 게시됨",
+    "body": "호박 0.85 · 파랑 0.25 · 벌림의 배경에 짙은 남색 글씨를 사용한 판을 게시했다. 가운데 띠의 대비비는 4.56:1이다. 이 레시피를 편집대로 가져가 다른 조건도 시험할 수 있다.",
+    "visual": "light/assets/light-invite-100-navy.png",
+    "actions": [
+      [
+        "이 판 다시 편집",
+        "light/proof_100_invite_navy"
+      ],
+      [
+        "레시피로 돌아가기",
+        "light/edit_100"
+      ],
+      [
+        "새 작업",
+        "light/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_100_sign_white",
+    "project": "빛 혼합 공방",
+    "title": "야간 안내판 · 교정쇄",
+    "body": "호박 0.85 · 파랑 0.25 · 벌림. 판독 띠 #C7734B 위에 흰색 글씨 #FFFFFF를 놓았다. 대비비 3.51:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-sign-100-white.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_100_sign_navy"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/revise_proof_100_sign_white"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_100"
+      ],
+      [
+        "다른 판형",
+        "light/proof_100_invite_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/revise_proof_100_sign_white",
+    "project": "빛 혼합 공방",
+    "title": "게시 보류 · 글씨 띠 교정",
+    "body": "글씨와 단색 띠의 대비가 3.51:1이라 이 공방의 4.5:1 기준에 못 미친다. 현재 포스터를 보존한 채 글씨색만 바꾸거나 광원 배합부터 다시 정할 수 있다.",
+    "visual": "light/assets/light-sign-100-white.png",
+    "actions": [
+      [
+        "다른 글씨색 시험",
+        "light/proof_100_sign_navy"
+      ],
+      [
+        "광원 배합 수정",
+        "light/edit_100"
+      ],
+      [
+        "교정쇄로",
+        "light/proof_100_sign_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_100_sign_navy",
+    "project": "빛 혼합 공방",
+    "title": "야간 안내판 · 교정쇄",
+    "body": "호박 0.85 · 파랑 0.25 · 벌림. 판독 띠 #C7734B 위에 짙은 남색 글씨 #15232E를 놓았다. 대비비 4.56:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-sign-100-navy.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_100_sign_white"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/published_proof_100_sign_navy"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_100"
+      ],
+      [
+        "다른 판형",
+        "light/proof_100_invite_navy"
+      ]
+    ]
+  },
+  {
+    "key": "light/published_proof_100_sign_navy",
+    "project": "빛 혼합 공방",
+    "title": "야간 안내판 · 게시됨",
+    "body": "호박 0.85 · 파랑 0.25 · 벌림의 배경에 짙은 남색 글씨를 사용한 판을 게시했다. 가운데 띠의 대비비는 4.56:1이다. 이 레시피를 편집대로 가져가 다른 조건도 시험할 수 있다.",
+    "visual": "light/assets/light-sign-100-navy.png",
+    "actions": [
+      [
+        "이 판 다시 편집",
+        "light/proof_100_sign_navy"
+      ],
+      [
+        "레시피로 돌아가기",
+        "light/edit_100"
+      ],
+      [
+        "새 작업",
+        "light/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "light/edit_101",
+    "project": "빛 혼합 공방",
+    "title": "광원 편집대",
+    "body": "호박 0.85 · 파랑 0.25 · 겹침. 중앙색은 #C78983이다. 같은 조절을 다시 누르면 이전 세기나 위치로 돌아간다.",
+    "visual": "light/assets/light-edit-101.png",
+    "actions": [
+      [
+        "호박빛 세기 전환",
+        "light/edit_001"
+      ],
+      [
+        "푸른빛 세기 전환",
+        "light/edit_111"
+      ],
+      [
+        "겹침 위치 전환",
+        "light/edit_100"
+      ],
+      [
+        "A로 보관·비교",
+        "light/hold_101"
+      ]
+    ]
+  },
+  {
+    "key": "light/hold_101",
+    "project": "빛 혼합 공방",
+    "title": "A 보관 · B의 변경 선택",
+    "body": "A의 레시피는 호박 0.85 · 파랑 0.25 · 겹침이다. B에서 어떤 한 항목을 바꿀지 골라 두 시안을 같은 크기로 살펴보자.",
+    "visual": "light/assets/light-edit-101.png",
+    "actions": [
+      [
+        "호박빛 세기만 변경",
+        "light/compare_101_0"
+      ],
+      [
+        "푸른빛 세기만 변경",
+        "light/compare_101_1"
+      ],
+      [
+        "겹침 위치만 변경",
+        "light/compare_101_2"
+      ],
+      [
+        "A 편집 복귀",
+        "light/edit_101"
+      ]
+    ]
+  },
+  {
+    "key": "light/compare_101_0",
+    "project": "빛 혼합 공방",
+    "title": "A와 B · 호박빛 세기",
+    "body": "A #C78983, B #796E7F. 두 중앙색의 차이는 아래 RGB 표기에서도 확인할 수 있다. B를 원하는 판형에 적용하거나 다른 변경을 시험한다.",
+    "visual": "light/assets/light-compare-101-0.png",
+    "actions": [
+      [
+        "B로 공연 초청장",
+        "light/proof_001_invite_white"
+      ],
+      [
+        "B로 야간 안내판",
+        "light/proof_001_sign_white"
+      ],
+      [
+        "다른 한 항목 시험",
+        "light/hold_101"
+      ],
+      [
+        "B를 편집대로",
+        "light/edit_001"
+      ]
+    ]
+  },
+  {
+    "key": "light/compare_101_1",
+    "project": "빛 혼합 공방",
+    "title": "A와 B · 푸른빛 세기",
+    "body": "A #C78983, B #C9B2CB. 두 중앙색의 차이는 아래 RGB 표기에서도 확인할 수 있다. B를 원하는 판형에 적용하거나 다른 변경을 시험한다.",
+    "visual": "light/assets/light-compare-101-1.png",
+    "actions": [
+      [
+        "B로 공연 초청장",
+        "light/proof_111_invite_white"
+      ],
+      [
+        "B로 야간 안내판",
+        "light/proof_111_sign_white"
+      ],
+      [
+        "다른 한 항목 시험",
+        "light/hold_101"
+      ],
+      [
+        "B를 편집대로",
+        "light/edit_111"
+      ]
+    ]
+  },
+  {
+    "key": "light/compare_101_2",
+    "project": "빛 혼합 공방",
+    "title": "A와 B · 겹침 위치",
+    "body": "A #C78983, B #C7734B. 두 중앙색의 차이는 아래 RGB 표기에서도 확인할 수 있다. B를 원하는 판형에 적용하거나 다른 변경을 시험한다.",
+    "visual": "light/assets/light-compare-101-2.png",
+    "actions": [
+      [
+        "B로 공연 초청장",
+        "light/proof_100_invite_white"
+      ],
+      [
+        "B로 야간 안내판",
+        "light/proof_100_sign_white"
+      ],
+      [
+        "다른 한 항목 시험",
+        "light/hold_101"
+      ],
+      [
+        "B를 편집대로",
+        "light/edit_100"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_101_invite_white",
+    "project": "빛 혼합 공방",
+    "title": "공연 초청장 · 교정쇄",
+    "body": "호박 0.85 · 파랑 0.25 · 겹침. 판독 띠 #C78983 위에 흰색 글씨 #FFFFFF를 놓았다. 대비비 2.86:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-invite-101-white.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_101_invite_navy"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/revise_proof_101_invite_white"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_101"
+      ],
+      [
+        "다른 판형",
+        "light/proof_101_sign_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/revise_proof_101_invite_white",
+    "project": "빛 혼합 공방",
+    "title": "게시 보류 · 글씨 띠 교정",
+    "body": "글씨와 단색 띠의 대비가 2.86:1이라 이 공방의 4.5:1 기준에 못 미친다. 현재 포스터를 보존한 채 글씨색만 바꾸거나 광원 배합부터 다시 정할 수 있다.",
+    "visual": "light/assets/light-invite-101-white.png",
+    "actions": [
+      [
+        "다른 글씨색 시험",
+        "light/proof_101_invite_navy"
+      ],
+      [
+        "광원 배합 수정",
+        "light/edit_101"
+      ],
+      [
+        "교정쇄로",
+        "light/proof_101_invite_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_101_invite_navy",
+    "project": "빛 혼합 공방",
+    "title": "공연 초청장 · 교정쇄",
+    "body": "호박 0.85 · 파랑 0.25 · 겹침. 판독 띠 #C78983 위에 짙은 남색 글씨 #15232E를 놓았다. 대비비 5.59:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-invite-101-navy.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_101_invite_white"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/published_proof_101_invite_navy"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_101"
+      ],
+      [
+        "다른 판형",
+        "light/proof_101_sign_navy"
+      ]
+    ]
+  },
+  {
+    "key": "light/published_proof_101_invite_navy",
+    "project": "빛 혼합 공방",
+    "title": "공연 초청장 · 게시됨",
+    "body": "호박 0.85 · 파랑 0.25 · 겹침의 배경에 짙은 남색 글씨를 사용한 판을 게시했다. 가운데 띠의 대비비는 5.59:1이다. 이 레시피를 편집대로 가져가 다른 조건도 시험할 수 있다.",
+    "visual": "light/assets/light-invite-101-navy.png",
+    "actions": [
+      [
+        "이 판 다시 편집",
+        "light/proof_101_invite_navy"
+      ],
+      [
+        "레시피로 돌아가기",
+        "light/edit_101"
+      ],
+      [
+        "새 작업",
+        "light/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_101_sign_white",
+    "project": "빛 혼합 공방",
+    "title": "야간 안내판 · 교정쇄",
+    "body": "호박 0.85 · 파랑 0.25 · 겹침. 판독 띠 #C78983 위에 흰색 글씨 #FFFFFF를 놓았다. 대비비 2.86:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-sign-101-white.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_101_sign_navy"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/revise_proof_101_sign_white"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_101"
+      ],
+      [
+        "다른 판형",
+        "light/proof_101_invite_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/revise_proof_101_sign_white",
+    "project": "빛 혼합 공방",
+    "title": "게시 보류 · 글씨 띠 교정",
+    "body": "글씨와 단색 띠의 대비가 2.86:1이라 이 공방의 4.5:1 기준에 못 미친다. 현재 포스터를 보존한 채 글씨색만 바꾸거나 광원 배합부터 다시 정할 수 있다.",
+    "visual": "light/assets/light-sign-101-white.png",
+    "actions": [
+      [
+        "다른 글씨색 시험",
+        "light/proof_101_sign_navy"
+      ],
+      [
+        "광원 배합 수정",
+        "light/edit_101"
+      ],
+      [
+        "교정쇄로",
+        "light/proof_101_sign_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_101_sign_navy",
+    "project": "빛 혼합 공방",
+    "title": "야간 안내판 · 교정쇄",
+    "body": "호박 0.85 · 파랑 0.25 · 겹침. 판독 띠 #C78983 위에 짙은 남색 글씨 #15232E를 놓았다. 대비비 5.59:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-sign-101-navy.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_101_sign_white"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/published_proof_101_sign_navy"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_101"
+      ],
+      [
+        "다른 판형",
+        "light/proof_101_invite_navy"
+      ]
+    ]
+  },
+  {
+    "key": "light/published_proof_101_sign_navy",
+    "project": "빛 혼합 공방",
+    "title": "야간 안내판 · 게시됨",
+    "body": "호박 0.85 · 파랑 0.25 · 겹침의 배경에 짙은 남색 글씨를 사용한 판을 게시했다. 가운데 띠의 대비비는 5.59:1이다. 이 레시피를 편집대로 가져가 다른 조건도 시험할 수 있다.",
+    "visual": "light/assets/light-sign-101-navy.png",
+    "actions": [
+      [
+        "이 판 다시 편집",
+        "light/proof_101_sign_navy"
+      ],
+      [
+        "레시피로 돌아가기",
+        "light/edit_101"
+      ],
+      [
+        "새 작업",
+        "light/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "light/edit_110",
+    "project": "빛 혼합 공방",
+    "title": "광원 편집대",
+    "body": "호박 0.85 · 파랑 0.85 · 벌림. 중앙색은 #C7734B이다. 같은 조절을 다시 누르면 이전 세기나 위치로 돌아간다.",
+    "visual": "light/assets/light-edit-110.png",
+    "actions": [
+      [
+        "호박빛 세기 전환",
+        "light/edit_010"
+      ],
+      [
+        "푸른빛 세기 전환",
+        "light/edit_100"
+      ],
+      [
+        "겹침 위치 전환",
+        "light/edit_111"
+      ],
+      [
+        "A로 보관·비교",
+        "light/hold_110"
+      ]
+    ]
+  },
+  {
+    "key": "light/hold_110",
+    "project": "빛 혼합 공방",
+    "title": "A 보관 · B의 변경 선택",
+    "body": "A의 레시피는 호박 0.85 · 파랑 0.85 · 벌림이다. B에서 어떤 한 항목을 바꿀지 골라 두 시안을 같은 크기로 살펴보자.",
+    "visual": "light/assets/light-edit-110.png",
+    "actions": [
+      [
+        "호박빛 세기만 변경",
+        "light/compare_110_0"
+      ],
+      [
+        "푸른빛 세기만 변경",
+        "light/compare_110_1"
+      ],
+      [
+        "겹침 위치만 변경",
+        "light/compare_110_2"
+      ],
+      [
+        "A 편집 복귀",
+        "light/edit_110"
+      ]
+    ]
+  },
+  {
+    "key": "light/compare_110_0",
+    "project": "빛 혼합 공방",
+    "title": "A와 B · 호박빛 세기",
+    "body": "A #C7734B, B #774D43. 두 중앙색의 차이는 아래 RGB 표기에서도 확인할 수 있다. B를 원하는 판형에 적용하거나 다른 변경을 시험한다.",
+    "visual": "light/assets/light-compare-110-0.png",
+    "actions": [
+      [
+        "B로 공연 초청장",
+        "light/proof_010_invite_white"
+      ],
+      [
+        "B로 야간 안내판",
+        "light/proof_010_sign_white"
+      ],
+      [
+        "다른 한 항목 시험",
+        "light/hold_110"
+      ],
+      [
+        "B를 편집대로",
+        "light/edit_010"
+      ]
+    ]
+  },
+  {
+    "key": "light/compare_110_1",
+    "project": "빛 혼합 공방",
+    "title": "A와 B · 푸른빛 세기",
+    "body": "A #C7734B, B #C7734B. 중앙색은 같아도 오른쪽 빛의 면이 달라진다. B를 원하는 판형에 적용하거나 다른 변경을 시험한다.",
+    "visual": "light/assets/light-compare-110-1.png",
+    "actions": [
+      [
+        "B로 공연 초청장",
+        "light/proof_100_invite_white"
+      ],
+      [
+        "B로 야간 안내판",
+        "light/proof_100_sign_white"
+      ],
+      [
+        "다른 한 항목 시험",
+        "light/hold_110"
+      ],
+      [
+        "B를 편집대로",
+        "light/edit_100"
+      ]
+    ]
+  },
+  {
+    "key": "light/compare_110_2",
+    "project": "빛 혼합 공방",
+    "title": "A와 B · 겹침 위치",
+    "body": "A #C7734B, B #C9B2CB. 두 중앙색의 차이는 아래 RGB 표기에서도 확인할 수 있다. B를 원하는 판형에 적용하거나 다른 변경을 시험한다.",
+    "visual": "light/assets/light-compare-110-2.png",
+    "actions": [
+      [
+        "B로 공연 초청장",
+        "light/proof_111_invite_white"
+      ],
+      [
+        "B로 야간 안내판",
+        "light/proof_111_sign_white"
+      ],
+      [
+        "다른 한 항목 시험",
+        "light/hold_110"
+      ],
+      [
+        "B를 편집대로",
+        "light/edit_111"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_110_invite_white",
+    "project": "빛 혼합 공방",
+    "title": "공연 초청장 · 교정쇄",
+    "body": "호박 0.85 · 파랑 0.85 · 벌림. 판독 띠 #C7734B 위에 흰색 글씨 #FFFFFF를 놓았다. 대비비 3.51:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-invite-110-white.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_110_invite_navy"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/revise_proof_110_invite_white"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_110"
+      ],
+      [
+        "다른 판형",
+        "light/proof_110_sign_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/revise_proof_110_invite_white",
+    "project": "빛 혼합 공방",
+    "title": "게시 보류 · 글씨 띠 교정",
+    "body": "글씨와 단색 띠의 대비가 3.51:1이라 이 공방의 4.5:1 기준에 못 미친다. 현재 포스터를 보존한 채 글씨색만 바꾸거나 광원 배합부터 다시 정할 수 있다.",
+    "visual": "light/assets/light-invite-110-white.png",
+    "actions": [
+      [
+        "다른 글씨색 시험",
+        "light/proof_110_invite_navy"
+      ],
+      [
+        "광원 배합 수정",
+        "light/edit_110"
+      ],
+      [
+        "교정쇄로",
+        "light/proof_110_invite_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_110_invite_navy",
+    "project": "빛 혼합 공방",
+    "title": "공연 초청장 · 교정쇄",
+    "body": "호박 0.85 · 파랑 0.85 · 벌림. 판독 띠 #C7734B 위에 짙은 남색 글씨 #15232E를 놓았다. 대비비 4.56:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-invite-110-navy.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_110_invite_white"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/published_proof_110_invite_navy"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_110"
+      ],
+      [
+        "다른 판형",
+        "light/proof_110_sign_navy"
+      ]
+    ]
+  },
+  {
+    "key": "light/published_proof_110_invite_navy",
+    "project": "빛 혼합 공방",
+    "title": "공연 초청장 · 게시됨",
+    "body": "호박 0.85 · 파랑 0.85 · 벌림의 배경에 짙은 남색 글씨를 사용한 판을 게시했다. 가운데 띠의 대비비는 4.56:1이다. 이 레시피를 편집대로 가져가 다른 조건도 시험할 수 있다.",
+    "visual": "light/assets/light-invite-110-navy.png",
+    "actions": [
+      [
+        "이 판 다시 편집",
+        "light/proof_110_invite_navy"
+      ],
+      [
+        "레시피로 돌아가기",
+        "light/edit_110"
+      ],
+      [
+        "새 작업",
+        "light/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_110_sign_white",
+    "project": "빛 혼합 공방",
+    "title": "야간 안내판 · 교정쇄",
+    "body": "호박 0.85 · 파랑 0.85 · 벌림. 판독 띠 #C7734B 위에 흰색 글씨 #FFFFFF를 놓았다. 대비비 3.51:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-sign-110-white.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_110_sign_navy"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/revise_proof_110_sign_white"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_110"
+      ],
+      [
+        "다른 판형",
+        "light/proof_110_invite_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/revise_proof_110_sign_white",
+    "project": "빛 혼합 공방",
+    "title": "게시 보류 · 글씨 띠 교정",
+    "body": "글씨와 단색 띠의 대비가 3.51:1이라 이 공방의 4.5:1 기준에 못 미친다. 현재 포스터를 보존한 채 글씨색만 바꾸거나 광원 배합부터 다시 정할 수 있다.",
+    "visual": "light/assets/light-sign-110-white.png",
+    "actions": [
+      [
+        "다른 글씨색 시험",
+        "light/proof_110_sign_navy"
+      ],
+      [
+        "광원 배합 수정",
+        "light/edit_110"
+      ],
+      [
+        "교정쇄로",
+        "light/proof_110_sign_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_110_sign_navy",
+    "project": "빛 혼합 공방",
+    "title": "야간 안내판 · 교정쇄",
+    "body": "호박 0.85 · 파랑 0.85 · 벌림. 판독 띠 #C7734B 위에 짙은 남색 글씨 #15232E를 놓았다. 대비비 4.56:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-sign-110-navy.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_110_sign_white"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/published_proof_110_sign_navy"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_110"
+      ],
+      [
+        "다른 판형",
+        "light/proof_110_invite_navy"
+      ]
+    ]
+  },
+  {
+    "key": "light/published_proof_110_sign_navy",
+    "project": "빛 혼합 공방",
+    "title": "야간 안내판 · 게시됨",
+    "body": "호박 0.85 · 파랑 0.85 · 벌림의 배경에 짙은 남색 글씨를 사용한 판을 게시했다. 가운데 띠의 대비비는 4.56:1이다. 이 레시피를 편집대로 가져가 다른 조건도 시험할 수 있다.",
+    "visual": "light/assets/light-sign-110-navy.png",
+    "actions": [
+      [
+        "이 판 다시 편집",
+        "light/proof_110_sign_navy"
+      ],
+      [
+        "레시피로 돌아가기",
+        "light/edit_110"
+      ],
+      [
+        "새 작업",
+        "light/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "light/edit_111",
+    "project": "빛 혼합 공방",
+    "title": "광원 편집대",
+    "body": "호박 0.85 · 파랑 0.85 · 겹침. 중앙색은 #C9B2CB이다. 같은 조절을 다시 누르면 이전 세기나 위치로 돌아간다.",
+    "visual": "light/assets/light-edit-111.png",
+    "actions": [
+      [
+        "호박빛 세기 전환",
+        "light/edit_011"
+      ],
+      [
+        "푸른빛 세기 전환",
+        "light/edit_101"
+      ],
+      [
+        "겹침 위치 전환",
+        "light/edit_110"
+      ],
+      [
+        "A로 보관·비교",
+        "light/hold_111"
+      ]
+    ]
+  },
+  {
+    "key": "light/hold_111",
+    "project": "빛 혼합 공방",
+    "title": "A 보관 · B의 변경 선택",
+    "body": "A의 레시피는 호박 0.85 · 파랑 0.85 · 겹침이다. B에서 어떤 한 항목을 바꿀지 골라 두 시안을 같은 크기로 살펴보자.",
+    "visual": "light/assets/light-edit-111.png",
+    "actions": [
+      [
+        "호박빛 세기만 변경",
+        "light/compare_111_0"
+      ],
+      [
+        "푸른빛 세기만 변경",
+        "light/compare_111_1"
+      ],
+      [
+        "겹침 위치만 변경",
+        "light/compare_111_2"
+      ],
+      [
+        "A 편집 복귀",
+        "light/edit_111"
+      ]
+    ]
+  },
+  {
+    "key": "light/compare_111_0",
+    "project": "빛 혼합 공방",
+    "title": "A와 B · 호박빛 세기",
+    "body": "A #C9B2CB, B #7C9FC9. 두 중앙색의 차이는 아래 RGB 표기에서도 확인할 수 있다. B를 원하는 판형에 적용하거나 다른 변경을 시험한다.",
+    "visual": "light/assets/light-compare-111-0.png",
+    "actions": [
+      [
+        "B로 공연 초청장",
+        "light/proof_011_invite_white"
+      ],
+      [
+        "B로 야간 안내판",
+        "light/proof_011_sign_white"
+      ],
+      [
+        "다른 한 항목 시험",
+        "light/hold_111"
+      ],
+      [
+        "B를 편집대로",
+        "light/edit_011"
+      ]
+    ]
+  },
+  {
+    "key": "light/compare_111_1",
+    "project": "빛 혼합 공방",
+    "title": "A와 B · 푸른빛 세기",
+    "body": "A #C9B2CB, B #C78983. 두 중앙색의 차이는 아래 RGB 표기에서도 확인할 수 있다. B를 원하는 판형에 적용하거나 다른 변경을 시험한다.",
+    "visual": "light/assets/light-compare-111-1.png",
+    "actions": [
+      [
+        "B로 공연 초청장",
+        "light/proof_101_invite_white"
+      ],
+      [
+        "B로 야간 안내판",
+        "light/proof_101_sign_white"
+      ],
+      [
+        "다른 한 항목 시험",
+        "light/hold_111"
+      ],
+      [
+        "B를 편집대로",
+        "light/edit_101"
+      ]
+    ]
+  },
+  {
+    "key": "light/compare_111_2",
+    "project": "빛 혼합 공방",
+    "title": "A와 B · 겹침 위치",
+    "body": "A #C9B2CB, B #C7734B. 두 중앙색의 차이는 아래 RGB 표기에서도 확인할 수 있다. B를 원하는 판형에 적용하거나 다른 변경을 시험한다.",
+    "visual": "light/assets/light-compare-111-2.png",
+    "actions": [
+      [
+        "B로 공연 초청장",
+        "light/proof_110_invite_white"
+      ],
+      [
+        "B로 야간 안내판",
+        "light/proof_110_sign_white"
+      ],
+      [
+        "다른 한 항목 시험",
+        "light/hold_111"
+      ],
+      [
+        "B를 편집대로",
+        "light/edit_110"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_111_invite_white",
+    "project": "빛 혼합 공방",
+    "title": "공연 초청장 · 교정쇄",
+    "body": "호박 0.85 · 파랑 0.85 · 겹침. 판독 띠 #C9B2CB 위에 흰색 글씨 #FFFFFF를 놓았다. 대비비 1.96:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-invite-111-white.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_111_invite_navy"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/revise_proof_111_invite_white"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_111"
+      ],
+      [
+        "다른 판형",
+        "light/proof_111_sign_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/revise_proof_111_invite_white",
+    "project": "빛 혼합 공방",
+    "title": "게시 보류 · 글씨 띠 교정",
+    "body": "글씨와 단색 띠의 대비가 1.96:1이라 이 공방의 4.5:1 기준에 못 미친다. 현재 포스터를 보존한 채 글씨색만 바꾸거나 광원 배합부터 다시 정할 수 있다.",
+    "visual": "light/assets/light-invite-111-white.png",
+    "actions": [
+      [
+        "다른 글씨색 시험",
+        "light/proof_111_invite_navy"
+      ],
+      [
+        "광원 배합 수정",
+        "light/edit_111"
+      ],
+      [
+        "교정쇄로",
+        "light/proof_111_invite_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_111_invite_navy",
+    "project": "빛 혼합 공방",
+    "title": "공연 초청장 · 교정쇄",
+    "body": "호박 0.85 · 파랑 0.85 · 겹침. 판독 띠 #C9B2CB 위에 짙은 남색 글씨 #15232E를 놓았다. 대비비 8.17:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-invite-111-navy.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_111_invite_white"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/published_proof_111_invite_navy"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_111"
+      ],
+      [
+        "다른 판형",
+        "light/proof_111_sign_navy"
+      ]
+    ]
+  },
+  {
+    "key": "light/published_proof_111_invite_navy",
+    "project": "빛 혼합 공방",
+    "title": "공연 초청장 · 게시됨",
+    "body": "호박 0.85 · 파랑 0.85 · 겹침의 배경에 짙은 남색 글씨를 사용한 판을 게시했다. 가운데 띠의 대비비는 8.17:1이다. 이 레시피를 편집대로 가져가 다른 조건도 시험할 수 있다.",
+    "visual": "light/assets/light-invite-111-navy.png",
+    "actions": [
+      [
+        "이 판 다시 편집",
+        "light/proof_111_invite_navy"
+      ],
+      [
+        "레시피로 돌아가기",
+        "light/edit_111"
+      ],
+      [
+        "새 작업",
+        "light/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_111_sign_white",
+    "project": "빛 혼합 공방",
+    "title": "야간 안내판 · 교정쇄",
+    "body": "호박 0.85 · 파랑 0.85 · 겹침. 판독 띠 #C9B2CB 위에 흰색 글씨 #FFFFFF를 놓았다. 대비비 1.96:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-sign-111-white.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_111_sign_navy"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/revise_proof_111_sign_white"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_111"
+      ],
+      [
+        "다른 판형",
+        "light/proof_111_invite_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/revise_proof_111_sign_white",
+    "project": "빛 혼합 공방",
+    "title": "게시 보류 · 글씨 띠 교정",
+    "body": "글씨와 단색 띠의 대비가 1.96:1이라 이 공방의 4.5:1 기준에 못 미친다. 현재 포스터를 보존한 채 글씨색만 바꾸거나 광원 배합부터 다시 정할 수 있다.",
+    "visual": "light/assets/light-sign-111-white.png",
+    "actions": [
+      [
+        "다른 글씨색 시험",
+        "light/proof_111_sign_navy"
+      ],
+      [
+        "광원 배합 수정",
+        "light/edit_111"
+      ],
+      [
+        "교정쇄로",
+        "light/proof_111_sign_white"
+      ]
+    ]
+  },
+  {
+    "key": "light/proof_111_sign_navy",
+    "project": "빛 혼합 공방",
+    "title": "야간 안내판 · 교정쇄",
+    "body": "호박 0.85 · 파랑 0.85 · 겹침. 판독 띠 #C9B2CB 위에 짙은 남색 글씨 #15232E를 놓았다. 대비비 8.17:1을 보고 게시하거나 글씨를 바꿀 수 있다.",
+    "visual": "light/assets/light-sign-111-navy.png",
+    "actions": [
+      [
+        "글씨색 전환",
+        "light/proof_111_sign_white"
+      ],
+      [
+        "이 판 게시 요청",
+        "light/published_proof_111_sign_navy"
+      ],
+      [
+        "광원 다시 편집",
+        "light/edit_111"
+      ],
+      [
+        "다른 판형",
+        "light/proof_111_invite_navy"
+      ]
+    ]
+  },
+  {
+    "key": "light/published_proof_111_sign_navy",
+    "project": "빛 혼합 공방",
+    "title": "야간 안내판 · 게시됨",
+    "body": "호박 0.85 · 파랑 0.85 · 겹침의 배경에 짙은 남색 글씨를 사용한 판을 게시했다. 가운데 띠의 대비비는 8.17:1이다. 이 레시피를 편집대로 가져가 다른 조건도 시험할 수 있다.",
+    "visual": "light/assets/light-sign-111-navy.png",
+    "actions": [
+      [
+        "이 판 다시 편집",
+        "light/proof_111_sign_navy"
+      ],
+      [
+        "레시피로 돌아가기",
+        "light/edit_111"
+      ],
+      [
+        "새 작업",
+        "light/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/desk",
+    "project": "이동 전시 배차실",
+    "title": "이동 전시 배차실",
+    "body": "09:00 창고에 판화·소리 상자·모형이 있다. 3칸 차 한 대로 첫 합적 운행과 두 번째 단독 운행을 편집해 세 곳의 관객 회차에 연결한다. 센터 복귀 시각과 정시에 연결한 인원을 함께 본다.",
+    "visual": "dispatch/assets/desk.png",
+    "actions": [
+      [
+        "배차표 작성",
+        "dispatch/plan_p00"
+      ],
+      [
+        "차량·도로 자료",
+        "dispatch/roads"
+      ],
+      [
+        "관객 시간표",
+        "dispatch/groups"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/roads",
+    "project": "이동 전시 배차실",
+    "title": "차량과 왕복 길",
+    "body": "창고 D에서 인쇄소 P까지 12분, 서가 S까지 10분, 광장 M까지 18분이다. P–S는 18분, M–S는 10분이고 역방향도 같다. 창고에서 매번 ‘2분＋실은 칸 수’만큼 적재한다.",
+    "visual": "dispatch/assets/roads.png",
+    "actions": [
+      [
+        "관객 시간표",
+        "dispatch/groups"
+      ],
+      [
+        "배차표 작성",
+        "dispatch/plan_p00"
+      ],
+      [
+        "배차실 처음",
+        "dispatch/desk"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/groups",
+    "project": "이동 전시 배차실",
+    "title": "개장 시각과 세 관객 회차",
+    "body": "물건을 받을 담당자가 오기 전에 도착하면 현장에서 기다린다. 설치를 끝낸 시각이 단체 시작 시각과 같아도 정시이며 이후에는 이번 단체를 연결하지 못한다. 늦은 전시도 설치한 뒤 다음 곳으로 간다.",
+    "visual": "dispatch/assets/groups.png",
+    "actions": [
+      [
+        "차량·도로 자료",
+        "dispatch/roads"
+      ],
+      [
+        "배차표 작성",
+        "dispatch/plan_p00"
+      ],
+      [
+        "배차실 처음",
+        "dispatch/desk"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/plan_p00",
+    "project": "이동 전시 배차실",
+    "title": "출발 전 · 배차표 편집",
+    "body": "첫차는 인쇄소 → 서가, 두 번째 차는 광장로 간다. 첫 적재는 3칸이고 두 번째는 2칸이다. 현재 조건은 기본 설치이며 출발 확정 전에는 세 항목을 다시 편집할 수 있다.",
+    "visual": "dispatch/assets/plan_p00.png",
+    "actions": [
+      [
+        "첫 적재 바꾸기",
+        "dispatch/packing_p00"
+      ],
+      [
+        "첫차 순서 뒤집기",
+        "dispatch/plan_p10"
+      ],
+      [
+        "서가 1분 조건 전환",
+        "dispatch/plan_p01"
+      ],
+      [
+        "출발 확정",
+        "dispatch/leave_p00"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/packing_p00",
+    "project": "이동 전시 배차실",
+    "title": "첫 적재 · 바닥 3칸",
+    "body": "첫차에 함께 보낼 두 상자를 고른다. 판화와 모형은 각각 2칸, 소리 상자는 1칸이다. 적재짝을 바꿔도 큰 상자 먼저 또는 서가 먼저라는 현재 순서 설정은 유지된다.",
+    "visual": "dispatch/assets/packing.png",
+    "actions": [
+      [
+        "판화＋소리",
+        "dispatch/plan_p00"
+      ],
+      [
+        "모형＋소리",
+        "dispatch/plan_m00"
+      ],
+      [
+        "판화＋모형",
+        "dispatch/reject_p00"
+      ],
+      [
+        "현재 배차 유지",
+        "dispatch/plan_p00"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/reject_p00",
+    "project": "이동 전시 배차실",
+    "title": "4칸 요청 · 출발 보류",
+    "body": "판화와 모형은 합해 4칸이므로 3칸 차에 들어가지 않는다. 기존 배차와 시계는 그대로다. 첫 적재를 다시 고르거나 작성 중인 표로 돌아간다.",
+    "visual": "dispatch/assets/reject.png",
+    "actions": [
+      [
+        "적재 다시 고르기",
+        "dispatch/packing_p00"
+      ],
+      [
+        "현재 배차로",
+        "dispatch/plan_p00"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/leave_p00",
+    "project": "이동 전시 배차실",
+    "title": "09:05 · 합적차 출발",
+    "body": "첫 적재 3칸에 준비 2분을 더해 09:05에 창고를 나섰다. 광장의 큰 상자는 아직 창고에 있다. 이번 운행표는 확정됐고 방문 순서에 따라 도착 기록이 생긴다.",
+    "visual": "dispatch/assets/leave_p00.png",
+    "actions": [
+      [
+        "첫 장소 도착 기록",
+        "dispatch/first_p00"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/first_p00",
+    "project": "이동 전시 배차실",
+    "title": "첫 장소 · 인쇄소",
+    "body": "09:17에 도착해 0분 대기하고 09:21에 설치를 끝냈다. 시작 09:25 기준으로 정시에 맞춰 16명 회차를 연결했다.",
+    "visual": "dispatch/assets/first_p00.png",
+    "actions": [
+      [
+        "두 번째 장소로",
+        "dispatch/second_p00"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/second_p00",
+    "project": "이동 전시 배차실",
+    "title": "합적차 두 번째 · 서가",
+    "body": "09:39에 도착해 0분 대기하고 09:42에 설치를 끝냈다. 시작 09:42 기준으로 정시에 맞춰 8명 회차를 연결했다. 이제 빈 차로 창고에 돌아간다.",
+    "visual": "dispatch/assets/second_p00.png",
+    "actions": [
+      [
+        "창고 복귀·재적재",
+        "dispatch/reload_p00"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/reload_p00",
+    "project": "이동 전시 배차실",
+    "title": "창고 복귀 · 단독차 편성",
+    "body": "09:52에 창고로 돌아왔다. 남은 모형 2칸을 싣고 준비해 09:56에 나선다. 이미 끝낸 두 장소의 접수 시각은 유지된다.",
+    "visual": "dispatch/assets/reload_p00.png",
+    "actions": [
+      [
+        "마지막 장소로",
+        "dispatch/third_p00"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/third_p00",
+    "project": "이동 전시 배차실",
+    "title": "단독차 도착 · 광장",
+    "body": "10:14에 도착해 0분 대기하고 10:19에 설치를 끝냈다. 시작 09:34 기준으로 45분 늦어 이번 24명 회차를 놓쳤다. 설치를 마친 뒤 빈 차가 창고로 돌아간다.",
+    "visual": "dispatch/assets/third_p00.png",
+    "actions": [
+      [
+        "최종 운행표",
+        "dispatch/result_p00"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/result_p00",
+    "project": "이동 전시 배차실",
+    "title": "배차 결과 · 기본 설치",
+    "body": "전시 세 곳을 모두 설치하고 10:37에 창고로 돌아왔다. 예정된 48명 중 24명을 2개 단체에 연결했다. 같은 표에서 한 조건만 바꾸고 결과를 비교할 수 있다.",
+    "visual": "dispatch/assets/result_p00.png",
+    "actions": [
+      [
+        "같은 배차 다시 편집",
+        "dispatch/plan_p00"
+      ],
+      [
+        "운행 기준 살피기",
+        "dispatch/groups"
+      ],
+      [
+        "배차실 처음",
+        "dispatch/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/plan_p01",
+    "project": "이동 전시 배차실",
+    "title": "출발 전 · 배차표 편집",
+    "body": "첫차는 인쇄소 → 서가, 두 번째 차는 광장로 간다. 첫 적재는 3칸이고 두 번째는 2칸이다. 현재 조건은 서가 설치 +1분이며 출발 확정 전에는 세 항목을 다시 편집할 수 있다.",
+    "visual": "dispatch/assets/plan_p01.png",
+    "actions": [
+      [
+        "첫 적재 바꾸기",
+        "dispatch/packing_p01"
+      ],
+      [
+        "첫차 순서 뒤집기",
+        "dispatch/plan_p11"
+      ],
+      [
+        "서가 1분 조건 전환",
+        "dispatch/plan_p00"
+      ],
+      [
+        "출발 확정",
+        "dispatch/leave_p01"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/packing_p01",
+    "project": "이동 전시 배차실",
+    "title": "첫 적재 · 바닥 3칸",
+    "body": "첫차에 함께 보낼 두 상자를 고른다. 판화와 모형은 각각 2칸, 소리 상자는 1칸이다. 적재짝을 바꿔도 큰 상자 먼저 또는 서가 먼저라는 현재 순서 설정은 유지된다.",
+    "visual": "dispatch/assets/packing.png",
+    "actions": [
+      [
+        "판화＋소리",
+        "dispatch/plan_p01"
+      ],
+      [
+        "모형＋소리",
+        "dispatch/plan_m01"
+      ],
+      [
+        "판화＋모형",
+        "dispatch/reject_p01"
+      ],
+      [
+        "현재 배차 유지",
+        "dispatch/plan_p01"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/reject_p01",
+    "project": "이동 전시 배차실",
+    "title": "4칸 요청 · 출발 보류",
+    "body": "판화와 모형은 합해 4칸이므로 3칸 차에 들어가지 않는다. 기존 배차와 시계는 그대로다. 첫 적재를 다시 고르거나 작성 중인 표로 돌아간다.",
+    "visual": "dispatch/assets/reject.png",
+    "actions": [
+      [
+        "적재 다시 고르기",
+        "dispatch/packing_p01"
+      ],
+      [
+        "현재 배차로",
+        "dispatch/plan_p01"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/leave_p01",
+    "project": "이동 전시 배차실",
+    "title": "09:05 · 합적차 출발",
+    "body": "첫 적재 3칸에 준비 2분을 더해 09:05에 창고를 나섰다. 광장의 큰 상자는 아직 창고에 있다. 이번 운행표는 확정됐고 방문 순서에 따라 도착 기록이 생긴다.",
+    "visual": "dispatch/assets/leave_p01.png",
+    "actions": [
+      [
+        "첫 장소 도착 기록",
+        "dispatch/first_p01"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/first_p01",
+    "project": "이동 전시 배차실",
+    "title": "첫 장소 · 인쇄소",
+    "body": "09:17에 도착해 0분 대기하고 09:21에 설치를 끝냈다. 시작 09:25 기준으로 정시에 맞춰 16명 회차를 연결했다.",
+    "visual": "dispatch/assets/first_p01.png",
+    "actions": [
+      [
+        "두 번째 장소로",
+        "dispatch/second_p01"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/second_p01",
+    "project": "이동 전시 배차실",
+    "title": "합적차 두 번째 · 서가",
+    "body": "09:39에 도착해 0분 대기하고 09:43에 설치를 끝냈다. 시작 09:42 기준으로 1분 늦어 이번 8명 회차를 놓쳤다. 이제 빈 차로 창고에 돌아간다.",
+    "visual": "dispatch/assets/second_p01.png",
+    "actions": [
+      [
+        "창고 복귀·재적재",
+        "dispatch/reload_p01"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/reload_p01",
+    "project": "이동 전시 배차실",
+    "title": "창고 복귀 · 단독차 편성",
+    "body": "09:53에 창고로 돌아왔다. 남은 모형 2칸을 싣고 준비해 09:57에 나선다. 이미 끝낸 두 장소의 접수 시각은 유지된다.",
+    "visual": "dispatch/assets/reload_p01.png",
+    "actions": [
+      [
+        "마지막 장소로",
+        "dispatch/third_p01"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/third_p01",
+    "project": "이동 전시 배차실",
+    "title": "단독차 도착 · 광장",
+    "body": "10:15에 도착해 0분 대기하고 10:20에 설치를 끝냈다. 시작 09:34 기준으로 46분 늦어 이번 24명 회차를 놓쳤다. 설치를 마친 뒤 빈 차가 창고로 돌아간다.",
+    "visual": "dispatch/assets/third_p01.png",
+    "actions": [
+      [
+        "최종 운행표",
+        "dispatch/result_p01"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/result_p01",
+    "project": "이동 전시 배차실",
+    "title": "배차 결과 · 서가 설치 +1분",
+    "body": "전시 세 곳을 모두 설치하고 10:38에 창고로 돌아왔다. 예정된 48명 중 16명을 1개 단체에 연결했다. 같은 표에서 한 조건만 바꾸고 결과를 비교할 수 있다.",
+    "visual": "dispatch/assets/result_p01.png",
+    "actions": [
+      [
+        "같은 배차 다시 편집",
+        "dispatch/plan_p01"
+      ],
+      [
+        "운행 기준 살피기",
+        "dispatch/groups"
+      ],
+      [
+        "배차실 처음",
+        "dispatch/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/plan_p10",
+    "project": "이동 전시 배차실",
+    "title": "출발 전 · 배차표 편집",
+    "body": "첫차는 서가 → 인쇄소, 두 번째 차는 광장로 간다. 첫 적재는 3칸이고 두 번째는 2칸이다. 현재 조건은 기본 설치이며 출발 확정 전에는 세 항목을 다시 편집할 수 있다.",
+    "visual": "dispatch/assets/plan_p10.png",
+    "actions": [
+      [
+        "첫 적재 바꾸기",
+        "dispatch/packing_p10"
+      ],
+      [
+        "첫차 순서 뒤집기",
+        "dispatch/plan_p00"
+      ],
+      [
+        "서가 1분 조건 전환",
+        "dispatch/plan_p11"
+      ],
+      [
+        "출발 확정",
+        "dispatch/leave_p10"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/packing_p10",
+    "project": "이동 전시 배차실",
+    "title": "첫 적재 · 바닥 3칸",
+    "body": "첫차에 함께 보낼 두 상자를 고른다. 판화와 모형은 각각 2칸, 소리 상자는 1칸이다. 적재짝을 바꿔도 큰 상자 먼저 또는 서가 먼저라는 현재 순서 설정은 유지된다.",
+    "visual": "dispatch/assets/packing.png",
+    "actions": [
+      [
+        "판화＋소리",
+        "dispatch/plan_p10"
+      ],
+      [
+        "모형＋소리",
+        "dispatch/plan_m10"
+      ],
+      [
+        "판화＋모형",
+        "dispatch/reject_p10"
+      ],
+      [
+        "현재 배차 유지",
+        "dispatch/plan_p10"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/reject_p10",
+    "project": "이동 전시 배차실",
+    "title": "4칸 요청 · 출발 보류",
+    "body": "판화와 모형은 합해 4칸이므로 3칸 차에 들어가지 않는다. 기존 배차와 시계는 그대로다. 첫 적재를 다시 고르거나 작성 중인 표로 돌아간다.",
+    "visual": "dispatch/assets/reject.png",
+    "actions": [
+      [
+        "적재 다시 고르기",
+        "dispatch/packing_p10"
+      ],
+      [
+        "현재 배차로",
+        "dispatch/plan_p10"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/leave_p10",
+    "project": "이동 전시 배차실",
+    "title": "09:05 · 합적차 출발",
+    "body": "첫 적재 3칸에 준비 2분을 더해 09:05에 창고를 나섰다. 광장의 큰 상자는 아직 창고에 있다. 이번 운행표는 확정됐고 방문 순서에 따라 도착 기록이 생긴다.",
+    "visual": "dispatch/assets/leave_p10.png",
+    "actions": [
+      [
+        "첫 장소 도착 기록",
+        "dispatch/first_p10"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/first_p10",
+    "project": "이동 전시 배차실",
+    "title": "첫 장소 · 서가",
+    "body": "09:15에 도착해 5분 대기하고 09:23에 설치를 끝냈다. 시작 09:42 기준으로 정시에 맞춰 8명 회차를 연결했다.",
+    "visual": "dispatch/assets/first_p10.png",
+    "actions": [
+      [
+        "두 번째 장소로",
+        "dispatch/second_p10"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/second_p10",
+    "project": "이동 전시 배차실",
+    "title": "합적차 두 번째 · 인쇄소",
+    "body": "09:41에 도착해 0분 대기하고 09:45에 설치를 끝냈다. 시작 09:25 기준으로 20분 늦어 이번 16명 회차를 놓쳤다. 이제 빈 차로 창고에 돌아간다.",
+    "visual": "dispatch/assets/second_p10.png",
+    "actions": [
+      [
+        "창고 복귀·재적재",
+        "dispatch/reload_p10"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/reload_p10",
+    "project": "이동 전시 배차실",
+    "title": "창고 복귀 · 단독차 편성",
+    "body": "09:57에 창고로 돌아왔다. 남은 모형 2칸을 싣고 준비해 10:01에 나선다. 이미 끝낸 두 장소의 접수 시각은 유지된다.",
+    "visual": "dispatch/assets/reload_p10.png",
+    "actions": [
+      [
+        "마지막 장소로",
+        "dispatch/third_p10"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/third_p10",
+    "project": "이동 전시 배차실",
+    "title": "단독차 도착 · 광장",
+    "body": "10:19에 도착해 0분 대기하고 10:24에 설치를 끝냈다. 시작 09:34 기준으로 50분 늦어 이번 24명 회차를 놓쳤다. 설치를 마친 뒤 빈 차가 창고로 돌아간다.",
+    "visual": "dispatch/assets/third_p10.png",
+    "actions": [
+      [
+        "최종 운행표",
+        "dispatch/result_p10"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/result_p10",
+    "project": "이동 전시 배차실",
+    "title": "배차 결과 · 기본 설치",
+    "body": "전시 세 곳을 모두 설치하고 10:42에 창고로 돌아왔다. 예정된 48명 중 8명을 1개 단체에 연결했다. 같은 표에서 한 조건만 바꾸고 결과를 비교할 수 있다.",
+    "visual": "dispatch/assets/result_p10.png",
+    "actions": [
+      [
+        "같은 배차 다시 편집",
+        "dispatch/plan_p10"
+      ],
+      [
+        "운행 기준 살피기",
+        "dispatch/groups"
+      ],
+      [
+        "배차실 처음",
+        "dispatch/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/plan_p11",
+    "project": "이동 전시 배차실",
+    "title": "출발 전 · 배차표 편집",
+    "body": "첫차는 서가 → 인쇄소, 두 번째 차는 광장로 간다. 첫 적재는 3칸이고 두 번째는 2칸이다. 현재 조건은 서가 설치 +1분이며 출발 확정 전에는 세 항목을 다시 편집할 수 있다.",
+    "visual": "dispatch/assets/plan_p11.png",
+    "actions": [
+      [
+        "첫 적재 바꾸기",
+        "dispatch/packing_p11"
+      ],
+      [
+        "첫차 순서 뒤집기",
+        "dispatch/plan_p01"
+      ],
+      [
+        "서가 1분 조건 전환",
+        "dispatch/plan_p10"
+      ],
+      [
+        "출발 확정",
+        "dispatch/leave_p11"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/packing_p11",
+    "project": "이동 전시 배차실",
+    "title": "첫 적재 · 바닥 3칸",
+    "body": "첫차에 함께 보낼 두 상자를 고른다. 판화와 모형은 각각 2칸, 소리 상자는 1칸이다. 적재짝을 바꿔도 큰 상자 먼저 또는 서가 먼저라는 현재 순서 설정은 유지된다.",
+    "visual": "dispatch/assets/packing.png",
+    "actions": [
+      [
+        "판화＋소리",
+        "dispatch/plan_p11"
+      ],
+      [
+        "모형＋소리",
+        "dispatch/plan_m11"
+      ],
+      [
+        "판화＋모형",
+        "dispatch/reject_p11"
+      ],
+      [
+        "현재 배차 유지",
+        "dispatch/plan_p11"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/reject_p11",
+    "project": "이동 전시 배차실",
+    "title": "4칸 요청 · 출발 보류",
+    "body": "판화와 모형은 합해 4칸이므로 3칸 차에 들어가지 않는다. 기존 배차와 시계는 그대로다. 첫 적재를 다시 고르거나 작성 중인 표로 돌아간다.",
+    "visual": "dispatch/assets/reject.png",
+    "actions": [
+      [
+        "적재 다시 고르기",
+        "dispatch/packing_p11"
+      ],
+      [
+        "현재 배차로",
+        "dispatch/plan_p11"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/leave_p11",
+    "project": "이동 전시 배차실",
+    "title": "09:05 · 합적차 출발",
+    "body": "첫 적재 3칸에 준비 2분을 더해 09:05에 창고를 나섰다. 광장의 큰 상자는 아직 창고에 있다. 이번 운행표는 확정됐고 방문 순서에 따라 도착 기록이 생긴다.",
+    "visual": "dispatch/assets/leave_p11.png",
+    "actions": [
+      [
+        "첫 장소 도착 기록",
+        "dispatch/first_p11"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/first_p11",
+    "project": "이동 전시 배차실",
+    "title": "첫 장소 · 서가",
+    "body": "09:15에 도착해 5분 대기하고 09:24에 설치를 끝냈다. 시작 09:42 기준으로 정시에 맞춰 8명 회차를 연결했다.",
+    "visual": "dispatch/assets/first_p11.png",
+    "actions": [
+      [
+        "두 번째 장소로",
+        "dispatch/second_p11"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/second_p11",
+    "project": "이동 전시 배차실",
+    "title": "합적차 두 번째 · 인쇄소",
+    "body": "09:42에 도착해 0분 대기하고 09:46에 설치를 끝냈다. 시작 09:25 기준으로 21분 늦어 이번 16명 회차를 놓쳤다. 이제 빈 차로 창고에 돌아간다.",
+    "visual": "dispatch/assets/second_p11.png",
+    "actions": [
+      [
+        "창고 복귀·재적재",
+        "dispatch/reload_p11"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/reload_p11",
+    "project": "이동 전시 배차실",
+    "title": "창고 복귀 · 단독차 편성",
+    "body": "09:58에 창고로 돌아왔다. 남은 모형 2칸을 싣고 준비해 10:02에 나선다. 이미 끝낸 두 장소의 접수 시각은 유지된다.",
+    "visual": "dispatch/assets/reload_p11.png",
+    "actions": [
+      [
+        "마지막 장소로",
+        "dispatch/third_p11"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/third_p11",
+    "project": "이동 전시 배차실",
+    "title": "단독차 도착 · 광장",
+    "body": "10:20에 도착해 0분 대기하고 10:25에 설치를 끝냈다. 시작 09:34 기준으로 51분 늦어 이번 24명 회차를 놓쳤다. 설치를 마친 뒤 빈 차가 창고로 돌아간다.",
+    "visual": "dispatch/assets/third_p11.png",
+    "actions": [
+      [
+        "최종 운행표",
+        "dispatch/result_p11"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/result_p11",
+    "project": "이동 전시 배차실",
+    "title": "배차 결과 · 서가 설치 +1분",
+    "body": "전시 세 곳을 모두 설치하고 10:43에 창고로 돌아왔다. 예정된 48명 중 8명을 1개 단체에 연결했다. 같은 표에서 한 조건만 바꾸고 결과를 비교할 수 있다.",
+    "visual": "dispatch/assets/result_p11.png",
+    "actions": [
+      [
+        "같은 배차 다시 편집",
+        "dispatch/plan_p11"
+      ],
+      [
+        "운행 기준 살피기",
+        "dispatch/groups"
+      ],
+      [
+        "배차실 처음",
+        "dispatch/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/plan_m00",
+    "project": "이동 전시 배차실",
+    "title": "출발 전 · 배차표 편집",
+    "body": "첫차는 광장 → 서가, 두 번째 차는 인쇄소로 간다. 첫 적재는 3칸이고 두 번째는 2칸이다. 현재 조건은 기본 설치이며 출발 확정 전에는 세 항목을 다시 편집할 수 있다.",
+    "visual": "dispatch/assets/plan_m00.png",
+    "actions": [
+      [
+        "첫 적재 바꾸기",
+        "dispatch/packing_m00"
+      ],
+      [
+        "첫차 순서 뒤집기",
+        "dispatch/plan_m10"
+      ],
+      [
+        "서가 1분 조건 전환",
+        "dispatch/plan_m01"
+      ],
+      [
+        "출발 확정",
+        "dispatch/leave_m00"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/packing_m00",
+    "project": "이동 전시 배차실",
+    "title": "첫 적재 · 바닥 3칸",
+    "body": "첫차에 함께 보낼 두 상자를 고른다. 판화와 모형은 각각 2칸, 소리 상자는 1칸이다. 적재짝을 바꿔도 큰 상자 먼저 또는 서가 먼저라는 현재 순서 설정은 유지된다.",
+    "visual": "dispatch/assets/packing.png",
+    "actions": [
+      [
+        "판화＋소리",
+        "dispatch/plan_p00"
+      ],
+      [
+        "모형＋소리",
+        "dispatch/plan_m00"
+      ],
+      [
+        "판화＋모형",
+        "dispatch/reject_m00"
+      ],
+      [
+        "현재 배차 유지",
+        "dispatch/plan_m00"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/reject_m00",
+    "project": "이동 전시 배차실",
+    "title": "4칸 요청 · 출발 보류",
+    "body": "판화와 모형은 합해 4칸이므로 3칸 차에 들어가지 않는다. 기존 배차와 시계는 그대로다. 첫 적재를 다시 고르거나 작성 중인 표로 돌아간다.",
+    "visual": "dispatch/assets/reject.png",
+    "actions": [
+      [
+        "적재 다시 고르기",
+        "dispatch/packing_m00"
+      ],
+      [
+        "현재 배차로",
+        "dispatch/plan_m00"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/leave_m00",
+    "project": "이동 전시 배차실",
+    "title": "09:05 · 합적차 출발",
+    "body": "첫 적재 3칸에 준비 2분을 더해 09:05에 창고를 나섰다. 인쇄소의 큰 상자는 아직 창고에 있다. 이번 운행표는 확정됐고 방문 순서에 따라 도착 기록이 생긴다.",
+    "visual": "dispatch/assets/leave_m00.png",
+    "actions": [
+      [
+        "첫 장소 도착 기록",
+        "dispatch/first_m00"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/first_m00",
+    "project": "이동 전시 배차실",
+    "title": "첫 장소 · 광장",
+    "body": "09:23에 도착해 3분 대기하고 09:31에 설치를 끝냈다. 시작 09:34 기준으로 정시에 맞춰 24명 회차를 연결했다.",
+    "visual": "dispatch/assets/first_m00.png",
+    "actions": [
+      [
+        "두 번째 장소로",
+        "dispatch/second_m00"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/second_m00",
+    "project": "이동 전시 배차실",
+    "title": "합적차 두 번째 · 서가",
+    "body": "09:41에 도착해 0분 대기하고 09:44에 설치를 끝냈다. 시작 09:42 기준으로 2분 늦어 이번 8명 회차를 놓쳤다. 이제 빈 차로 창고에 돌아간다.",
+    "visual": "dispatch/assets/second_m00.png",
+    "actions": [
+      [
+        "창고 복귀·재적재",
+        "dispatch/reload_m00"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/reload_m00",
+    "project": "이동 전시 배차실",
+    "title": "창고 복귀 · 단독차 편성",
+    "body": "09:54에 창고로 돌아왔다. 남은 판화 2칸을 싣고 준비해 09:58에 나선다. 이미 끝낸 두 장소의 접수 시각은 유지된다.",
+    "visual": "dispatch/assets/reload_m00.png",
+    "actions": [
+      [
+        "마지막 장소로",
+        "dispatch/third_m00"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/third_m00",
+    "project": "이동 전시 배차실",
+    "title": "단독차 도착 · 인쇄소",
+    "body": "10:10에 도착해 0분 대기하고 10:14에 설치를 끝냈다. 시작 09:25 기준으로 49분 늦어 이번 16명 회차를 놓쳤다. 설치를 마친 뒤 빈 차가 창고로 돌아간다.",
+    "visual": "dispatch/assets/third_m00.png",
+    "actions": [
+      [
+        "최종 운행표",
+        "dispatch/result_m00"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/result_m00",
+    "project": "이동 전시 배차실",
+    "title": "배차 결과 · 기본 설치",
+    "body": "전시 세 곳을 모두 설치하고 10:26에 창고로 돌아왔다. 예정된 48명 중 24명을 1개 단체에 연결했다. 같은 표에서 한 조건만 바꾸고 결과를 비교할 수 있다.",
+    "visual": "dispatch/assets/result_m00.png",
+    "actions": [
+      [
+        "같은 배차 다시 편집",
+        "dispatch/plan_m00"
+      ],
+      [
+        "운행 기준 살피기",
+        "dispatch/groups"
+      ],
+      [
+        "배차실 처음",
+        "dispatch/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/plan_m01",
+    "project": "이동 전시 배차실",
+    "title": "출발 전 · 배차표 편집",
+    "body": "첫차는 광장 → 서가, 두 번째 차는 인쇄소로 간다. 첫 적재는 3칸이고 두 번째는 2칸이다. 현재 조건은 서가 설치 +1분이며 출발 확정 전에는 세 항목을 다시 편집할 수 있다.",
+    "visual": "dispatch/assets/plan_m01.png",
+    "actions": [
+      [
+        "첫 적재 바꾸기",
+        "dispatch/packing_m01"
+      ],
+      [
+        "첫차 순서 뒤집기",
+        "dispatch/plan_m11"
+      ],
+      [
+        "서가 1분 조건 전환",
+        "dispatch/plan_m00"
+      ],
+      [
+        "출발 확정",
+        "dispatch/leave_m01"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/packing_m01",
+    "project": "이동 전시 배차실",
+    "title": "첫 적재 · 바닥 3칸",
+    "body": "첫차에 함께 보낼 두 상자를 고른다. 판화와 모형은 각각 2칸, 소리 상자는 1칸이다. 적재짝을 바꿔도 큰 상자 먼저 또는 서가 먼저라는 현재 순서 설정은 유지된다.",
+    "visual": "dispatch/assets/packing.png",
+    "actions": [
+      [
+        "판화＋소리",
+        "dispatch/plan_p01"
+      ],
+      [
+        "모형＋소리",
+        "dispatch/plan_m01"
+      ],
+      [
+        "판화＋모형",
+        "dispatch/reject_m01"
+      ],
+      [
+        "현재 배차 유지",
+        "dispatch/plan_m01"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/reject_m01",
+    "project": "이동 전시 배차실",
+    "title": "4칸 요청 · 출발 보류",
+    "body": "판화와 모형은 합해 4칸이므로 3칸 차에 들어가지 않는다. 기존 배차와 시계는 그대로다. 첫 적재를 다시 고르거나 작성 중인 표로 돌아간다.",
+    "visual": "dispatch/assets/reject.png",
+    "actions": [
+      [
+        "적재 다시 고르기",
+        "dispatch/packing_m01"
+      ],
+      [
+        "현재 배차로",
+        "dispatch/plan_m01"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/leave_m01",
+    "project": "이동 전시 배차실",
+    "title": "09:05 · 합적차 출발",
+    "body": "첫 적재 3칸에 준비 2분을 더해 09:05에 창고를 나섰다. 인쇄소의 큰 상자는 아직 창고에 있다. 이번 운행표는 확정됐고 방문 순서에 따라 도착 기록이 생긴다.",
+    "visual": "dispatch/assets/leave_m01.png",
+    "actions": [
+      [
+        "첫 장소 도착 기록",
+        "dispatch/first_m01"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/first_m01",
+    "project": "이동 전시 배차실",
+    "title": "첫 장소 · 광장",
+    "body": "09:23에 도착해 3분 대기하고 09:31에 설치를 끝냈다. 시작 09:34 기준으로 정시에 맞춰 24명 회차를 연결했다.",
+    "visual": "dispatch/assets/first_m01.png",
+    "actions": [
+      [
+        "두 번째 장소로",
+        "dispatch/second_m01"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/second_m01",
+    "project": "이동 전시 배차실",
+    "title": "합적차 두 번째 · 서가",
+    "body": "09:41에 도착해 0분 대기하고 09:45에 설치를 끝냈다. 시작 09:42 기준으로 3분 늦어 이번 8명 회차를 놓쳤다. 이제 빈 차로 창고에 돌아간다.",
+    "visual": "dispatch/assets/second_m01.png",
+    "actions": [
+      [
+        "창고 복귀·재적재",
+        "dispatch/reload_m01"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/reload_m01",
+    "project": "이동 전시 배차실",
+    "title": "창고 복귀 · 단독차 편성",
+    "body": "09:55에 창고로 돌아왔다. 남은 판화 2칸을 싣고 준비해 09:59에 나선다. 이미 끝낸 두 장소의 접수 시각은 유지된다.",
+    "visual": "dispatch/assets/reload_m01.png",
+    "actions": [
+      [
+        "마지막 장소로",
+        "dispatch/third_m01"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/third_m01",
+    "project": "이동 전시 배차실",
+    "title": "단독차 도착 · 인쇄소",
+    "body": "10:11에 도착해 0분 대기하고 10:15에 설치를 끝냈다. 시작 09:25 기준으로 50분 늦어 이번 16명 회차를 놓쳤다. 설치를 마친 뒤 빈 차가 창고로 돌아간다.",
+    "visual": "dispatch/assets/third_m01.png",
+    "actions": [
+      [
+        "최종 운행표",
+        "dispatch/result_m01"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/result_m01",
+    "project": "이동 전시 배차실",
+    "title": "배차 결과 · 서가 설치 +1분",
+    "body": "전시 세 곳을 모두 설치하고 10:27에 창고로 돌아왔다. 예정된 48명 중 24명을 1개 단체에 연결했다. 같은 표에서 한 조건만 바꾸고 결과를 비교할 수 있다.",
+    "visual": "dispatch/assets/result_m01.png",
+    "actions": [
+      [
+        "같은 배차 다시 편집",
+        "dispatch/plan_m01"
+      ],
+      [
+        "운행 기준 살피기",
+        "dispatch/groups"
+      ],
+      [
+        "배차실 처음",
+        "dispatch/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/plan_m10",
+    "project": "이동 전시 배차실",
+    "title": "출발 전 · 배차표 편집",
+    "body": "첫차는 서가 → 광장, 두 번째 차는 인쇄소로 간다. 첫 적재는 3칸이고 두 번째는 2칸이다. 현재 조건은 기본 설치이며 출발 확정 전에는 세 항목을 다시 편집할 수 있다.",
+    "visual": "dispatch/assets/plan_m10.png",
+    "actions": [
+      [
+        "첫 적재 바꾸기",
+        "dispatch/packing_m10"
+      ],
+      [
+        "첫차 순서 뒤집기",
+        "dispatch/plan_m00"
+      ],
+      [
+        "서가 1분 조건 전환",
+        "dispatch/plan_m11"
+      ],
+      [
+        "출발 확정",
+        "dispatch/leave_m10"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/packing_m10",
+    "project": "이동 전시 배차실",
+    "title": "첫 적재 · 바닥 3칸",
+    "body": "첫차에 함께 보낼 두 상자를 고른다. 판화와 모형은 각각 2칸, 소리 상자는 1칸이다. 적재짝을 바꿔도 큰 상자 먼저 또는 서가 먼저라는 현재 순서 설정은 유지된다.",
+    "visual": "dispatch/assets/packing.png",
+    "actions": [
+      [
+        "판화＋소리",
+        "dispatch/plan_p10"
+      ],
+      [
+        "모형＋소리",
+        "dispatch/plan_m10"
+      ],
+      [
+        "판화＋모형",
+        "dispatch/reject_m10"
+      ],
+      [
+        "현재 배차 유지",
+        "dispatch/plan_m10"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/reject_m10",
+    "project": "이동 전시 배차실",
+    "title": "4칸 요청 · 출발 보류",
+    "body": "판화와 모형은 합해 4칸이므로 3칸 차에 들어가지 않는다. 기존 배차와 시계는 그대로다. 첫 적재를 다시 고르거나 작성 중인 표로 돌아간다.",
+    "visual": "dispatch/assets/reject.png",
+    "actions": [
+      [
+        "적재 다시 고르기",
+        "dispatch/packing_m10"
+      ],
+      [
+        "현재 배차로",
+        "dispatch/plan_m10"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/leave_m10",
+    "project": "이동 전시 배차실",
+    "title": "09:05 · 합적차 출발",
+    "body": "첫 적재 3칸에 준비 2분을 더해 09:05에 창고를 나섰다. 인쇄소의 큰 상자는 아직 창고에 있다. 이번 운행표는 확정됐고 방문 순서에 따라 도착 기록이 생긴다.",
+    "visual": "dispatch/assets/leave_m10.png",
+    "actions": [
+      [
+        "첫 장소 도착 기록",
+        "dispatch/first_m10"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/first_m10",
+    "project": "이동 전시 배차실",
+    "title": "첫 장소 · 서가",
+    "body": "09:15에 도착해 5분 대기하고 09:23에 설치를 끝냈다. 시작 09:42 기준으로 정시에 맞춰 8명 회차를 연결했다.",
+    "visual": "dispatch/assets/first_m10.png",
+    "actions": [
+      [
+        "두 번째 장소로",
+        "dispatch/second_m10"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/second_m10",
+    "project": "이동 전시 배차실",
+    "title": "합적차 두 번째 · 광장",
+    "body": "09:33에 도착해 0분 대기하고 09:38에 설치를 끝냈다. 시작 09:34 기준으로 4분 늦어 이번 24명 회차를 놓쳤다. 이제 빈 차로 창고에 돌아간다.",
+    "visual": "dispatch/assets/second_m10.png",
+    "actions": [
+      [
+        "창고 복귀·재적재",
+        "dispatch/reload_m10"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/reload_m10",
+    "project": "이동 전시 배차실",
+    "title": "창고 복귀 · 단독차 편성",
+    "body": "09:56에 창고로 돌아왔다. 남은 판화 2칸을 싣고 준비해 10:00에 나선다. 이미 끝낸 두 장소의 접수 시각은 유지된다.",
+    "visual": "dispatch/assets/reload_m10.png",
+    "actions": [
+      [
+        "마지막 장소로",
+        "dispatch/third_m10"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/third_m10",
+    "project": "이동 전시 배차실",
+    "title": "단독차 도착 · 인쇄소",
+    "body": "10:12에 도착해 0분 대기하고 10:16에 설치를 끝냈다. 시작 09:25 기준으로 51분 늦어 이번 16명 회차를 놓쳤다. 설치를 마친 뒤 빈 차가 창고로 돌아간다.",
+    "visual": "dispatch/assets/third_m10.png",
+    "actions": [
+      [
+        "최종 운행표",
+        "dispatch/result_m10"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/result_m10",
+    "project": "이동 전시 배차실",
+    "title": "배차 결과 · 기본 설치",
+    "body": "전시 세 곳을 모두 설치하고 10:28에 창고로 돌아왔다. 예정된 48명 중 8명을 1개 단체에 연결했다. 같은 표에서 한 조건만 바꾸고 결과를 비교할 수 있다.",
+    "visual": "dispatch/assets/result_m10.png",
+    "actions": [
+      [
+        "같은 배차 다시 편집",
+        "dispatch/plan_m10"
+      ],
+      [
+        "운행 기준 살피기",
+        "dispatch/groups"
+      ],
+      [
+        "배차실 처음",
+        "dispatch/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/plan_m11",
+    "project": "이동 전시 배차실",
+    "title": "출발 전 · 배차표 편집",
+    "body": "첫차는 서가 → 광장, 두 번째 차는 인쇄소로 간다. 첫 적재는 3칸이고 두 번째는 2칸이다. 현재 조건은 서가 설치 +1분이며 출발 확정 전에는 세 항목을 다시 편집할 수 있다.",
+    "visual": "dispatch/assets/plan_m11.png",
+    "actions": [
+      [
+        "첫 적재 바꾸기",
+        "dispatch/packing_m11"
+      ],
+      [
+        "첫차 순서 뒤집기",
+        "dispatch/plan_m01"
+      ],
+      [
+        "서가 1분 조건 전환",
+        "dispatch/plan_m10"
+      ],
+      [
+        "출발 확정",
+        "dispatch/leave_m11"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/packing_m11",
+    "project": "이동 전시 배차실",
+    "title": "첫 적재 · 바닥 3칸",
+    "body": "첫차에 함께 보낼 두 상자를 고른다. 판화와 모형은 각각 2칸, 소리 상자는 1칸이다. 적재짝을 바꿔도 큰 상자 먼저 또는 서가 먼저라는 현재 순서 설정은 유지된다.",
+    "visual": "dispatch/assets/packing.png",
+    "actions": [
+      [
+        "판화＋소리",
+        "dispatch/plan_p11"
+      ],
+      [
+        "모형＋소리",
+        "dispatch/plan_m11"
+      ],
+      [
+        "판화＋모형",
+        "dispatch/reject_m11"
+      ],
+      [
+        "현재 배차 유지",
+        "dispatch/plan_m11"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/reject_m11",
+    "project": "이동 전시 배차실",
+    "title": "4칸 요청 · 출발 보류",
+    "body": "판화와 모형은 합해 4칸이므로 3칸 차에 들어가지 않는다. 기존 배차와 시계는 그대로다. 첫 적재를 다시 고르거나 작성 중인 표로 돌아간다.",
+    "visual": "dispatch/assets/reject.png",
+    "actions": [
+      [
+        "적재 다시 고르기",
+        "dispatch/packing_m11"
+      ],
+      [
+        "현재 배차로",
+        "dispatch/plan_m11"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/leave_m11",
+    "project": "이동 전시 배차실",
+    "title": "09:05 · 합적차 출발",
+    "body": "첫 적재 3칸에 준비 2분을 더해 09:05에 창고를 나섰다. 인쇄소의 큰 상자는 아직 창고에 있다. 이번 운행표는 확정됐고 방문 순서에 따라 도착 기록이 생긴다.",
+    "visual": "dispatch/assets/leave_m11.png",
+    "actions": [
+      [
+        "첫 장소 도착 기록",
+        "dispatch/first_m11"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/first_m11",
+    "project": "이동 전시 배차실",
+    "title": "첫 장소 · 서가",
+    "body": "09:15에 도착해 5분 대기하고 09:24에 설치를 끝냈다. 시작 09:42 기준으로 정시에 맞춰 8명 회차를 연결했다.",
+    "visual": "dispatch/assets/first_m11.png",
+    "actions": [
+      [
+        "두 번째 장소로",
+        "dispatch/second_m11"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/second_m11",
+    "project": "이동 전시 배차실",
+    "title": "합적차 두 번째 · 광장",
+    "body": "09:34에 도착해 0분 대기하고 09:39에 설치를 끝냈다. 시작 09:34 기준으로 5분 늦어 이번 24명 회차를 놓쳤다. 이제 빈 차로 창고에 돌아간다.",
+    "visual": "dispatch/assets/second_m11.png",
+    "actions": [
+      [
+        "창고 복귀·재적재",
+        "dispatch/reload_m11"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/reload_m11",
+    "project": "이동 전시 배차실",
+    "title": "창고 복귀 · 단독차 편성",
+    "body": "09:57에 창고로 돌아왔다. 남은 판화 2칸을 싣고 준비해 10:01에 나선다. 이미 끝낸 두 장소의 접수 시각은 유지된다.",
+    "visual": "dispatch/assets/reload_m11.png",
+    "actions": [
+      [
+        "마지막 장소로",
+        "dispatch/third_m11"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/third_m11",
+    "project": "이동 전시 배차실",
+    "title": "단독차 도착 · 인쇄소",
+    "body": "10:13에 도착해 0분 대기하고 10:17에 설치를 끝냈다. 시작 09:25 기준으로 52분 늦어 이번 16명 회차를 놓쳤다. 설치를 마친 뒤 빈 차가 창고로 돌아간다.",
+    "visual": "dispatch/assets/third_m11.png",
+    "actions": [
+      [
+        "최종 운행표",
+        "dispatch/result_m11"
+      ]
+    ]
+  },
+  {
+    "key": "dispatch/result_m11",
+    "project": "이동 전시 배차실",
+    "title": "배차 결과 · 서가 설치 +1분",
+    "body": "전시 세 곳을 모두 설치하고 10:29에 창고로 돌아왔다. 예정된 48명 중 8명을 1개 단체에 연결했다. 같은 표에서 한 조건만 바꾸고 결과를 비교할 수 있다.",
+    "visual": "dispatch/assets/result_m11.png",
+    "actions": [
+      [
+        "같은 배차 다시 편집",
+        "dispatch/plan_m11"
+      ],
+      [
+        "운행 기준 살피기",
+        "dispatch/groups"
+      ],
+      [
+        "배차실 처음",
+        "dispatch/desk"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "garden/arrival",
+    "project": "빗물 정원 설계대",
+    "title": "빗물 정원 설계대",
+    "body": "10×10 m 광장을 바꿔 비를 흘려보세요. 포장과 정원 배치, 빈터와 예산의 대가를 살피는 교육용 물수지 모형입니다.",
+    "visual": "garden/assets/garden_arrival.png",
+    "actions": [
+      [
+        "설계 시작",
+        "garden/edit_ns"
+      ],
+      [
+        "모형 읽기",
+        "garden/model"
+      ]
+    ]
+  },
+  {
+    "key": "garden/model",
+    "project": "빗물 정원 설계대",
+    "title": "물은 어디로 가나",
+    "body": "한 칸은 5분입니다. 앞에 남긴 물을 먼저 천천히 내보내고, 새 비는 침투·저장·넘침으로 나눕니다. 초기 저장은 0 L입니다.",
+    "visual": "garden/assets/garden_model.png",
+    "actions": [
+      [
+        "설계 시작",
+        "garden/edit_ns"
+      ],
+      [
+        "입구로",
+        "garden/arrival"
+      ]
+    ]
+  },
+  {
+    "key": "garden/edit_ns",
+    "project": "빗물 정원 설계대",
+    "title": "설계 평면",
+    "body": "일반 포장 · 동쪽 띠정원. 예산 3점, 행사 여백 90 m². 포장 또는 정원 배치를 바꾼 뒤 시험할 비를 고르세요.",
+    "visual": "garden/assets/garden_plan_ns.png",
+    "actions": [
+      [
+        "포장 편집",
+        "garden/surface_ns"
+      ],
+      [
+        "배치 편집",
+        "garden/basin_ns"
+      ],
+      [
+        "강우 시험",
+        "garden/weather_ns"
+      ],
+      [
+        "발주 조건",
+        "garden/brief_ns"
+      ]
+    ]
+  },
+  {
+    "key": "garden/surface_ns",
+    "project": "빗물 정원 설계대",
+    "title": "서측 집수 포장",
+    "body": "서쪽 두 열의 재료를 정합니다. 일반 포장은 침투 0 L, 투수 포장은 5분에 최대 90 L를 그때 내린 비에서 뺍니다.",
+    "visual": "garden/assets/garden_surface.png",
+    "actions": [
+      [
+        "일반 포장",
+        "garden/edit_ns"
+      ],
+      [
+        "투수 포장",
+        "garden/edit_ps"
+      ],
+      [
+        "선택 유지",
+        "garden/edit_ns"
+      ]
+    ]
+  },
+  {
+    "key": "garden/basin_ns",
+    "project": "빗물 정원 설계대",
+    "title": "저류 공간의 자리",
+    "body": "동쪽 띠정원은 10 m²에 180 L, 중앙 정원은 25 m²에 400 L를 담습니다. 정원 칸을 늘리면 행사에 쓸 수 있는 평탄면이 줄어듭니다.",
+    "visual": "garden/assets/garden_basin.png",
+    "actions": [
+      [
+        "동쪽 띠정원",
+        "garden/edit_ns"
+      ],
+      [
+        "중앙 정원",
+        "garden/edit_nc"
+      ],
+      [
+        "선택 유지",
+        "garden/edit_ns"
+      ]
+    ]
+  },
+  {
+    "key": "garden/brief_ns",
+    "project": "빗물 정원 설계대",
+    "title": "두 의뢰의 경계",
+    "body": "일반 포장 · 동쪽 띠정원. 예산 3점, 행사 여백 90 m². 운영팀은 예산 5점 이하·여백 80 m² 이상을 원합니다. 물관리팀은 모형 넘침을 줄이려 합니다. 우선 조건을 골라 설명하세요.",
+    "visual": "garden/assets/garden_brief.png",
+    "actions": [
+      [
+        "설계대로",
+        "garden/edit_ns"
+      ],
+      [
+        "강우 시험",
+        "garden/weather_ns"
+      ]
+    ]
+  },
+  {
+    "key": "garden/weather_ns",
+    "project": "빗물 정원 설계대",
+    "title": "같은 총량, 다른 시간표",
+    "body": "두 비 모두 100 m²에 총 12 mm, 1,200 L를 공급합니다. 어느 시각에 많이 오는지 보고 하나를 적용하세요.",
+    "visual": "garden/assets/garden_weather.png",
+    "actions": [
+      [
+        "고른 비",
+        "garden/sim_nsu1"
+      ],
+      [
+        "앞집중 비",
+        "garden/sim_nsf1"
+      ],
+      [
+        "설계대로",
+        "garden/edit_ns"
+      ]
+    ]
+  },
+  {
+    "key": "garden/compare_ns",
+    "project": "빗물 정원 설계대",
+    "title": "같은 설계에 내린 두 비",
+    "body": "일반 포장 · 동쪽 띠정원. 예산 3점, 행사 여백 90 m². 두 표는 각각 빈 정원에서 시작한 독립 시험입니다. 총유출과 넘침을 구분해 읽으세요.",
+    "visual": "garden/assets/garden_compare_ns.png",
+    "actions": [
+      [
+        "고른 비 재생",
+        "garden/sim_nsu1"
+      ],
+      [
+        "앞집중 비 재생",
+        "garden/sim_nsf1"
+      ],
+      [
+        "설계 고치기",
+        "garden/edit_ns"
+      ]
+    ]
+  },
+  {
+    "key": "garden/sim_nsu1",
+    "project": "빗물 정원 설계대",
+    "title": "고른 비  ·  0–5분",
+    "body": "이번 칸 공급 300 L, 침투 0 L, 제어 방류 0 L, 넘침 120 L. 칸 끝 저장 180 L.",
+    "visual": "garden/assets/garden_tick_nsu1.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_ns"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/sim_nsu2"
+    ]
+  },
+  {
+    "key": "garden/sim_nsu2",
+    "project": "빗물 정원 설계대",
+    "title": "고른 비  ·  5–10분",
+    "body": "이번 칸 공급 300 L, 침투 0 L, 제어 방류 60 L, 넘침 240 L. 칸 끝 저장 180 L.",
+    "visual": "garden/assets/garden_tick_nsu2.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_ns"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/sim_nsu3"
+    ]
+  },
+  {
+    "key": "garden/sim_nsu3",
+    "project": "빗물 정원 설계대",
+    "title": "고른 비  ·  10–15분",
+    "body": "이번 칸 공급 300 L, 침투 0 L, 제어 방류 60 L, 넘침 240 L. 칸 끝 저장 180 L.",
+    "visual": "garden/assets/garden_tick_nsu3.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_ns"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/sim_nsu4"
+    ]
+  },
+  {
+    "key": "garden/sim_nsu4",
+    "project": "빗물 정원 설계대",
+    "title": "고른 비  ·  15–20분",
+    "body": "이번 칸 공급 300 L, 침투 0 L, 제어 방류 60 L, 넘침 240 L. 칸 끝 저장 180 L.",
+    "visual": "garden/assets/garden_tick_nsu4.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_ns"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/result_nsu"
+    ]
+  },
+  {
+    "key": "garden/result_nsu",
+    "project": "빗물 정원 설계대",
+    "title": "20분 시험 결과",
+    "body": "고른 비에서 총유출 1020 L 중 넘침 840 L. 끝 저장 180 L와 행사 여백 90 m²를 함께 검토하세요.",
+    "visual": "garden/assets/garden_result_nsu.png",
+    "actions": [
+      [
+        "두 비 비교",
+        "garden/compare_ns"
+      ],
+      [
+        "설계 고치기",
+        "garden/edit_ns"
+      ],
+      [
+        "다른 비 시험",
+        "garden/sim_nsf1"
+      ],
+      [
+        "설계 인계",
+        "garden/hand_nsu"
+      ]
+    ]
+  },
+  {
+    "key": "garden/hand_nsu",
+    "project": "빗물 정원 설계대",
+    "title": "선택 설계 인계도",
+    "body": "일반 포장 · 동쪽 띠정원. 예산 3점, 행사 여백 90 m². 인계 시험은 고른 비. 처음 물 0 L, 종료 20분. 도면과 수지표를 함께 건넵니다.",
+    "visual": "garden/assets/garden_hand_nsu.png",
+    "actions": [
+      [
+        "같은 시험",
+        "garden/sim_nsu1"
+      ],
+      [
+        "설계대로",
+        "garden/edit_ns"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "garden/sim_nsf1",
+    "project": "빗물 정원 설계대",
+    "title": "앞집중 비  ·  0–5분",
+    "body": "이번 칸 공급 700 L, 침투 0 L, 제어 방류 0 L, 넘침 520 L. 칸 끝 저장 180 L.",
+    "visual": "garden/assets/garden_tick_nsf1.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_ns"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/sim_nsf2"
+    ]
+  },
+  {
+    "key": "garden/sim_nsf2",
+    "project": "빗물 정원 설계대",
+    "title": "앞집중 비  ·  5–10분",
+    "body": "이번 칸 공급 400 L, 침투 0 L, 제어 방류 60 L, 넘침 340 L. 칸 끝 저장 180 L.",
+    "visual": "garden/assets/garden_tick_nsf2.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_ns"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/sim_nsf3"
+    ]
+  },
+  {
+    "key": "garden/sim_nsf3",
+    "project": "빗물 정원 설계대",
+    "title": "앞집중 비  ·  10–15분",
+    "body": "이번 칸 공급 100 L, 침투 0 L, 제어 방류 60 L, 넘침 40 L. 칸 끝 저장 180 L.",
+    "visual": "garden/assets/garden_tick_nsf3.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_ns"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/sim_nsf4"
+    ]
+  },
+  {
+    "key": "garden/sim_nsf4",
+    "project": "빗물 정원 설계대",
+    "title": "앞집중 비  ·  15–20분",
+    "body": "이번 칸 공급 0 L, 침투 0 L, 제어 방류 60 L, 넘침 0 L. 칸 끝 저장 120 L.",
+    "visual": "garden/assets/garden_tick_nsf4.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_ns"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/result_nsf"
+    ]
+  },
+  {
+    "key": "garden/result_nsf",
+    "project": "빗물 정원 설계대",
+    "title": "20분 시험 결과",
+    "body": "앞집중 비에서 총유출 1080 L 중 넘침 900 L. 끝 저장 120 L와 행사 여백 90 m²를 함께 검토하세요.",
+    "visual": "garden/assets/garden_result_nsf.png",
+    "actions": [
+      [
+        "두 비 비교",
+        "garden/compare_ns"
+      ],
+      [
+        "설계 고치기",
+        "garden/edit_ns"
+      ],
+      [
+        "다른 비 시험",
+        "garden/sim_nsu1"
+      ],
+      [
+        "설계 인계",
+        "garden/hand_nsf"
+      ]
+    ]
+  },
+  {
+    "key": "garden/hand_nsf",
+    "project": "빗물 정원 설계대",
+    "title": "선택 설계 인계도",
+    "body": "일반 포장 · 동쪽 띠정원. 예산 3점, 행사 여백 90 m². 인계 시험은 앞집중 비. 처음 물 0 L, 종료 20분. 도면과 수지표를 함께 건넵니다.",
+    "visual": "garden/assets/garden_hand_nsf.png",
+    "actions": [
+      [
+        "같은 시험",
+        "garden/sim_nsf1"
+      ],
+      [
+        "설계대로",
+        "garden/edit_ns"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "garden/edit_nc",
+    "project": "빗물 정원 설계대",
+    "title": "설계 평면",
+    "body": "일반 포장 · 중앙 정원. 예산 5점, 행사 여백 75 m². 포장 또는 정원 배치를 바꾼 뒤 시험할 비를 고르세요.",
+    "visual": "garden/assets/garden_plan_nc.png",
+    "actions": [
+      [
+        "포장 편집",
+        "garden/surface_nc"
+      ],
+      [
+        "배치 편집",
+        "garden/basin_nc"
+      ],
+      [
+        "강우 시험",
+        "garden/weather_nc"
+      ],
+      [
+        "발주 조건",
+        "garden/brief_nc"
+      ]
+    ]
+  },
+  {
+    "key": "garden/surface_nc",
+    "project": "빗물 정원 설계대",
+    "title": "서측 집수 포장",
+    "body": "서쪽 두 열의 재료를 정합니다. 일반 포장은 침투 0 L, 투수 포장은 5분에 최대 90 L를 그때 내린 비에서 뺍니다.",
+    "visual": "garden/assets/garden_surface.png",
+    "actions": [
+      [
+        "일반 포장",
+        "garden/edit_nc"
+      ],
+      [
+        "투수 포장",
+        "garden/edit_pc"
+      ],
+      [
+        "선택 유지",
+        "garden/edit_nc"
+      ]
+    ]
+  },
+  {
+    "key": "garden/basin_nc",
+    "project": "빗물 정원 설계대",
+    "title": "저류 공간의 자리",
+    "body": "동쪽 띠정원은 10 m²에 180 L, 중앙 정원은 25 m²에 400 L를 담습니다. 정원 칸을 늘리면 행사에 쓸 수 있는 평탄면이 줄어듭니다.",
+    "visual": "garden/assets/garden_basin.png",
+    "actions": [
+      [
+        "동쪽 띠정원",
+        "garden/edit_ns"
+      ],
+      [
+        "중앙 정원",
+        "garden/edit_nc"
+      ],
+      [
+        "선택 유지",
+        "garden/edit_nc"
+      ]
+    ]
+  },
+  {
+    "key": "garden/brief_nc",
+    "project": "빗물 정원 설계대",
+    "title": "두 의뢰의 경계",
+    "body": "일반 포장 · 중앙 정원. 예산 5점, 행사 여백 75 m². 운영팀은 예산 5점 이하·여백 80 m² 이상을 원합니다. 물관리팀은 모형 넘침을 줄이려 합니다. 우선 조건을 골라 설명하세요.",
+    "visual": "garden/assets/garden_brief.png",
+    "actions": [
+      [
+        "설계대로",
+        "garden/edit_nc"
+      ],
+      [
+        "강우 시험",
+        "garden/weather_nc"
+      ]
+    ]
+  },
+  {
+    "key": "garden/weather_nc",
+    "project": "빗물 정원 설계대",
+    "title": "같은 총량, 다른 시간표",
+    "body": "두 비 모두 100 m²에 총 12 mm, 1,200 L를 공급합니다. 어느 시각에 많이 오는지 보고 하나를 적용하세요.",
+    "visual": "garden/assets/garden_weather.png",
+    "actions": [
+      [
+        "고른 비",
+        "garden/sim_ncu1"
+      ],
+      [
+        "앞집중 비",
+        "garden/sim_ncf1"
+      ],
+      [
+        "설계대로",
+        "garden/edit_nc"
+      ]
+    ]
+  },
+  {
+    "key": "garden/compare_nc",
+    "project": "빗물 정원 설계대",
+    "title": "같은 설계에 내린 두 비",
+    "body": "일반 포장 · 중앙 정원. 예산 5점, 행사 여백 75 m². 두 표는 각각 빈 정원에서 시작한 독립 시험입니다. 총유출과 넘침을 구분해 읽으세요.",
+    "visual": "garden/assets/garden_compare_nc.png",
+    "actions": [
+      [
+        "고른 비 재생",
+        "garden/sim_ncu1"
+      ],
+      [
+        "앞집중 비 재생",
+        "garden/sim_ncf1"
+      ],
+      [
+        "설계 고치기",
+        "garden/edit_nc"
+      ]
+    ]
+  },
+  {
+    "key": "garden/sim_ncu1",
+    "project": "빗물 정원 설계대",
+    "title": "고른 비  ·  0–5분",
+    "body": "이번 칸 공급 300 L, 침투 0 L, 제어 방류 0 L, 넘침 0 L. 칸 끝 저장 300 L.",
+    "visual": "garden/assets/garden_tick_ncu1.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_nc"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/sim_ncu2"
+    ]
+  },
+  {
+    "key": "garden/sim_ncu2",
+    "project": "빗물 정원 설계대",
+    "title": "고른 비  ·  5–10분",
+    "body": "이번 칸 공급 300 L, 침투 0 L, 제어 방류 60 L, 넘침 140 L. 칸 끝 저장 400 L.",
+    "visual": "garden/assets/garden_tick_ncu2.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_nc"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/sim_ncu3"
+    ]
+  },
+  {
+    "key": "garden/sim_ncu3",
+    "project": "빗물 정원 설계대",
+    "title": "고른 비  ·  10–15분",
+    "body": "이번 칸 공급 300 L, 침투 0 L, 제어 방류 60 L, 넘침 240 L. 칸 끝 저장 400 L.",
+    "visual": "garden/assets/garden_tick_ncu3.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_nc"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/sim_ncu4"
+    ]
+  },
+  {
+    "key": "garden/sim_ncu4",
+    "project": "빗물 정원 설계대",
+    "title": "고른 비  ·  15–20분",
+    "body": "이번 칸 공급 300 L, 침투 0 L, 제어 방류 60 L, 넘침 240 L. 칸 끝 저장 400 L.",
+    "visual": "garden/assets/garden_tick_ncu4.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_nc"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/result_ncu"
+    ]
+  },
+  {
+    "key": "garden/result_ncu",
+    "project": "빗물 정원 설계대",
+    "title": "20분 시험 결과",
+    "body": "고른 비에서 총유출 800 L 중 넘침 620 L. 끝 저장 400 L와 행사 여백 75 m²를 함께 검토하세요.",
+    "visual": "garden/assets/garden_result_ncu.png",
+    "actions": [
+      [
+        "두 비 비교",
+        "garden/compare_nc"
+      ],
+      [
+        "설계 고치기",
+        "garden/edit_nc"
+      ],
+      [
+        "다른 비 시험",
+        "garden/sim_ncf1"
+      ],
+      [
+        "설계 인계",
+        "garden/hand_ncu"
+      ]
+    ]
+  },
+  {
+    "key": "garden/hand_ncu",
+    "project": "빗물 정원 설계대",
+    "title": "선택 설계 인계도",
+    "body": "일반 포장 · 중앙 정원. 예산 5점, 행사 여백 75 m². 인계 시험은 고른 비. 처음 물 0 L, 종료 20분. 도면과 수지표를 함께 건넵니다.",
+    "visual": "garden/assets/garden_hand_ncu.png",
+    "actions": [
+      [
+        "같은 시험",
+        "garden/sim_ncu1"
+      ],
+      [
+        "설계대로",
+        "garden/edit_nc"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "garden/sim_ncf1",
+    "project": "빗물 정원 설계대",
+    "title": "앞집중 비  ·  0–5분",
+    "body": "이번 칸 공급 700 L, 침투 0 L, 제어 방류 0 L, 넘침 300 L. 칸 끝 저장 400 L.",
+    "visual": "garden/assets/garden_tick_ncf1.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_nc"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/sim_ncf2"
+    ]
+  },
+  {
+    "key": "garden/sim_ncf2",
+    "project": "빗물 정원 설계대",
+    "title": "앞집중 비  ·  5–10분",
+    "body": "이번 칸 공급 400 L, 침투 0 L, 제어 방류 60 L, 넘침 340 L. 칸 끝 저장 400 L.",
+    "visual": "garden/assets/garden_tick_ncf2.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_nc"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/sim_ncf3"
+    ]
+  },
+  {
+    "key": "garden/sim_ncf3",
+    "project": "빗물 정원 설계대",
+    "title": "앞집중 비  ·  10–15분",
+    "body": "이번 칸 공급 100 L, 침투 0 L, 제어 방류 60 L, 넘침 40 L. 칸 끝 저장 400 L.",
+    "visual": "garden/assets/garden_tick_ncf3.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_nc"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/sim_ncf4"
+    ]
+  },
+  {
+    "key": "garden/sim_ncf4",
+    "project": "빗물 정원 설계대",
+    "title": "앞집중 비  ·  15–20분",
+    "body": "이번 칸 공급 0 L, 침투 0 L, 제어 방류 60 L, 넘침 0 L. 칸 끝 저장 340 L.",
+    "visual": "garden/assets/garden_tick_ncf4.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_nc"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/result_ncf"
+    ]
+  },
+  {
+    "key": "garden/result_ncf",
+    "project": "빗물 정원 설계대",
+    "title": "20분 시험 결과",
+    "body": "앞집중 비에서 총유출 860 L 중 넘침 680 L. 끝 저장 340 L와 행사 여백 75 m²를 함께 검토하세요.",
+    "visual": "garden/assets/garden_result_ncf.png",
+    "actions": [
+      [
+        "두 비 비교",
+        "garden/compare_nc"
+      ],
+      [
+        "설계 고치기",
+        "garden/edit_nc"
+      ],
+      [
+        "다른 비 시험",
+        "garden/sim_ncu1"
+      ],
+      [
+        "설계 인계",
+        "garden/hand_ncf"
+      ]
+    ]
+  },
+  {
+    "key": "garden/hand_ncf",
+    "project": "빗물 정원 설계대",
+    "title": "선택 설계 인계도",
+    "body": "일반 포장 · 중앙 정원. 예산 5점, 행사 여백 75 m². 인계 시험은 앞집중 비. 처음 물 0 L, 종료 20분. 도면과 수지표를 함께 건넵니다.",
+    "visual": "garden/assets/garden_hand_ncf.png",
+    "actions": [
+      [
+        "같은 시험",
+        "garden/sim_ncf1"
+      ],
+      [
+        "설계대로",
+        "garden/edit_nc"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "garden/edit_ps",
+    "project": "빗물 정원 설계대",
+    "title": "설계 평면",
+    "body": "투수 포장 · 동쪽 띠정원. 예산 5점, 행사 여백 90 m². 포장 또는 정원 배치를 바꾼 뒤 시험할 비를 고르세요.",
+    "visual": "garden/assets/garden_plan_ps.png",
+    "actions": [
+      [
+        "포장 편집",
+        "garden/surface_ps"
+      ],
+      [
+        "배치 편집",
+        "garden/basin_ps"
+      ],
+      [
+        "강우 시험",
+        "garden/weather_ps"
+      ],
+      [
+        "발주 조건",
+        "garden/brief_ps"
+      ]
+    ]
+  },
+  {
+    "key": "garden/surface_ps",
+    "project": "빗물 정원 설계대",
+    "title": "서측 집수 포장",
+    "body": "서쪽 두 열의 재료를 정합니다. 일반 포장은 침투 0 L, 투수 포장은 5분에 최대 90 L를 그때 내린 비에서 뺍니다.",
+    "visual": "garden/assets/garden_surface.png",
+    "actions": [
+      [
+        "일반 포장",
+        "garden/edit_ns"
+      ],
+      [
+        "투수 포장",
+        "garden/edit_ps"
+      ],
+      [
+        "선택 유지",
+        "garden/edit_ps"
+      ]
+    ]
+  },
+  {
+    "key": "garden/basin_ps",
+    "project": "빗물 정원 설계대",
+    "title": "저류 공간의 자리",
+    "body": "동쪽 띠정원은 10 m²에 180 L, 중앙 정원은 25 m²에 400 L를 담습니다. 정원 칸을 늘리면 행사에 쓸 수 있는 평탄면이 줄어듭니다.",
+    "visual": "garden/assets/garden_basin.png",
+    "actions": [
+      [
+        "동쪽 띠정원",
+        "garden/edit_ps"
+      ],
+      [
+        "중앙 정원",
+        "garden/edit_pc"
+      ],
+      [
+        "선택 유지",
+        "garden/edit_ps"
+      ]
+    ]
+  },
+  {
+    "key": "garden/brief_ps",
+    "project": "빗물 정원 설계대",
+    "title": "두 의뢰의 경계",
+    "body": "투수 포장 · 동쪽 띠정원. 예산 5점, 행사 여백 90 m². 운영팀은 예산 5점 이하·여백 80 m² 이상을 원합니다. 물관리팀은 모형 넘침을 줄이려 합니다. 우선 조건을 골라 설명하세요.",
+    "visual": "garden/assets/garden_brief.png",
+    "actions": [
+      [
+        "설계대로",
+        "garden/edit_ps"
+      ],
+      [
+        "강우 시험",
+        "garden/weather_ps"
+      ]
+    ]
+  },
+  {
+    "key": "garden/weather_ps",
+    "project": "빗물 정원 설계대",
+    "title": "같은 총량, 다른 시간표",
+    "body": "두 비 모두 100 m²에 총 12 mm, 1,200 L를 공급합니다. 어느 시각에 많이 오는지 보고 하나를 적용하세요.",
+    "visual": "garden/assets/garden_weather.png",
+    "actions": [
+      [
+        "고른 비",
+        "garden/sim_psu1"
+      ],
+      [
+        "앞집중 비",
+        "garden/sim_psf1"
+      ],
+      [
+        "설계대로",
+        "garden/edit_ps"
+      ]
+    ]
+  },
+  {
+    "key": "garden/compare_ps",
+    "project": "빗물 정원 설계대",
+    "title": "같은 설계에 내린 두 비",
+    "body": "투수 포장 · 동쪽 띠정원. 예산 5점, 행사 여백 90 m². 두 표는 각각 빈 정원에서 시작한 독립 시험입니다. 총유출과 넘침을 구분해 읽으세요.",
+    "visual": "garden/assets/garden_compare_ps.png",
+    "actions": [
+      [
+        "고른 비 재생",
+        "garden/sim_psu1"
+      ],
+      [
+        "앞집중 비 재생",
+        "garden/sim_psf1"
+      ],
+      [
+        "설계 고치기",
+        "garden/edit_ps"
+      ]
+    ]
+  },
+  {
+    "key": "garden/sim_psu1",
+    "project": "빗물 정원 설계대",
+    "title": "고른 비  ·  0–5분",
+    "body": "이번 칸 공급 300 L, 침투 90 L, 제어 방류 0 L, 넘침 30 L. 칸 끝 저장 180 L.",
+    "visual": "garden/assets/garden_tick_psu1.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_ps"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/sim_psu2"
+    ]
+  },
+  {
+    "key": "garden/sim_psu2",
+    "project": "빗물 정원 설계대",
+    "title": "고른 비  ·  5–10분",
+    "body": "이번 칸 공급 300 L, 침투 90 L, 제어 방류 60 L, 넘침 150 L. 칸 끝 저장 180 L.",
+    "visual": "garden/assets/garden_tick_psu2.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_ps"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/sim_psu3"
+    ]
+  },
+  {
+    "key": "garden/sim_psu3",
+    "project": "빗물 정원 설계대",
+    "title": "고른 비  ·  10–15분",
+    "body": "이번 칸 공급 300 L, 침투 90 L, 제어 방류 60 L, 넘침 150 L. 칸 끝 저장 180 L.",
+    "visual": "garden/assets/garden_tick_psu3.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_ps"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/sim_psu4"
+    ]
+  },
+  {
+    "key": "garden/sim_psu4",
+    "project": "빗물 정원 설계대",
+    "title": "고른 비  ·  15–20분",
+    "body": "이번 칸 공급 300 L, 침투 90 L, 제어 방류 60 L, 넘침 150 L. 칸 끝 저장 180 L.",
+    "visual": "garden/assets/garden_tick_psu4.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_ps"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/result_psu"
+    ]
+  },
+  {
+    "key": "garden/result_psu",
+    "project": "빗물 정원 설계대",
+    "title": "20분 시험 결과",
+    "body": "고른 비에서 총유출 660 L 중 넘침 480 L. 끝 저장 180 L와 행사 여백 90 m²를 함께 검토하세요.",
+    "visual": "garden/assets/garden_result_psu.png",
+    "actions": [
+      [
+        "두 비 비교",
+        "garden/compare_ps"
+      ],
+      [
+        "설계 고치기",
+        "garden/edit_ps"
+      ],
+      [
+        "다른 비 시험",
+        "garden/sim_psf1"
+      ],
+      [
+        "설계 인계",
+        "garden/hand_psu"
+      ]
+    ]
+  },
+  {
+    "key": "garden/hand_psu",
+    "project": "빗물 정원 설계대",
+    "title": "선택 설계 인계도",
+    "body": "투수 포장 · 동쪽 띠정원. 예산 5점, 행사 여백 90 m². 인계 시험은 고른 비. 처음 물 0 L, 종료 20분. 도면과 수지표를 함께 건넵니다.",
+    "visual": "garden/assets/garden_hand_psu.png",
+    "actions": [
+      [
+        "같은 시험",
+        "garden/sim_psu1"
+      ],
+      [
+        "설계대로",
+        "garden/edit_ps"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "garden/sim_psf1",
+    "project": "빗물 정원 설계대",
+    "title": "앞집중 비  ·  0–5분",
+    "body": "이번 칸 공급 700 L, 침투 90 L, 제어 방류 0 L, 넘침 430 L. 칸 끝 저장 180 L.",
+    "visual": "garden/assets/garden_tick_psf1.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_ps"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/sim_psf2"
+    ]
+  },
+  {
+    "key": "garden/sim_psf2",
+    "project": "빗물 정원 설계대",
+    "title": "앞집중 비  ·  5–10분",
+    "body": "이번 칸 공급 400 L, 침투 90 L, 제어 방류 60 L, 넘침 250 L. 칸 끝 저장 180 L.",
+    "visual": "garden/assets/garden_tick_psf2.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_ps"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/sim_psf3"
+    ]
+  },
+  {
+    "key": "garden/sim_psf3",
+    "project": "빗물 정원 설계대",
+    "title": "앞집중 비  ·  10–15분",
+    "body": "이번 칸 공급 100 L, 침투 90 L, 제어 방류 60 L, 넘침 0 L. 칸 끝 저장 130 L.",
+    "visual": "garden/assets/garden_tick_psf3.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_ps"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/sim_psf4"
+    ]
+  },
+  {
+    "key": "garden/sim_psf4",
+    "project": "빗물 정원 설계대",
+    "title": "앞집중 비  ·  15–20분",
+    "body": "이번 칸 공급 0 L, 침투 0 L, 제어 방류 60 L, 넘침 0 L. 칸 끝 저장 70 L.",
+    "visual": "garden/assets/garden_tick_psf4.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_ps"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/result_psf"
+    ]
+  },
+  {
+    "key": "garden/result_psf",
+    "project": "빗물 정원 설계대",
+    "title": "20분 시험 결과",
+    "body": "앞집중 비에서 총유출 860 L 중 넘침 680 L. 끝 저장 70 L와 행사 여백 90 m²를 함께 검토하세요.",
+    "visual": "garden/assets/garden_result_psf.png",
+    "actions": [
+      [
+        "두 비 비교",
+        "garden/compare_ps"
+      ],
+      [
+        "설계 고치기",
+        "garden/edit_ps"
+      ],
+      [
+        "다른 비 시험",
+        "garden/sim_psu1"
+      ],
+      [
+        "설계 인계",
+        "garden/hand_psf"
+      ]
+    ]
+  },
+  {
+    "key": "garden/hand_psf",
+    "project": "빗물 정원 설계대",
+    "title": "선택 설계 인계도",
+    "body": "투수 포장 · 동쪽 띠정원. 예산 5점, 행사 여백 90 m². 인계 시험은 앞집중 비. 처음 물 0 L, 종료 20분. 도면과 수지표를 함께 건넵니다.",
+    "visual": "garden/assets/garden_hand_psf.png",
+    "actions": [
+      [
+        "같은 시험",
+        "garden/sim_psf1"
+      ],
+      [
+        "설계대로",
+        "garden/edit_ps"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "garden/edit_pc",
+    "project": "빗물 정원 설계대",
+    "title": "설계 평면",
+    "body": "투수 포장 · 중앙 정원. 예산 7점, 행사 여백 75 m². 포장 또는 정원 배치를 바꾼 뒤 시험할 비를 고르세요.",
+    "visual": "garden/assets/garden_plan_pc.png",
+    "actions": [
+      [
+        "포장 편집",
+        "garden/surface_pc"
+      ],
+      [
+        "배치 편집",
+        "garden/basin_pc"
+      ],
+      [
+        "강우 시험",
+        "garden/weather_pc"
+      ],
+      [
+        "발주 조건",
+        "garden/brief_pc"
+      ]
+    ]
+  },
+  {
+    "key": "garden/surface_pc",
+    "project": "빗물 정원 설계대",
+    "title": "서측 집수 포장",
+    "body": "서쪽 두 열의 재료를 정합니다. 일반 포장은 침투 0 L, 투수 포장은 5분에 최대 90 L를 그때 내린 비에서 뺍니다.",
+    "visual": "garden/assets/garden_surface.png",
+    "actions": [
+      [
+        "일반 포장",
+        "garden/edit_nc"
+      ],
+      [
+        "투수 포장",
+        "garden/edit_pc"
+      ],
+      [
+        "선택 유지",
+        "garden/edit_pc"
+      ]
+    ]
+  },
+  {
+    "key": "garden/basin_pc",
+    "project": "빗물 정원 설계대",
+    "title": "저류 공간의 자리",
+    "body": "동쪽 띠정원은 10 m²에 180 L, 중앙 정원은 25 m²에 400 L를 담습니다. 정원 칸을 늘리면 행사에 쓸 수 있는 평탄면이 줄어듭니다.",
+    "visual": "garden/assets/garden_basin.png",
+    "actions": [
+      [
+        "동쪽 띠정원",
+        "garden/edit_ps"
+      ],
+      [
+        "중앙 정원",
+        "garden/edit_pc"
+      ],
+      [
+        "선택 유지",
+        "garden/edit_pc"
+      ]
+    ]
+  },
+  {
+    "key": "garden/brief_pc",
+    "project": "빗물 정원 설계대",
+    "title": "두 의뢰의 경계",
+    "body": "투수 포장 · 중앙 정원. 예산 7점, 행사 여백 75 m². 운영팀은 예산 5점 이하·여백 80 m² 이상을 원합니다. 물관리팀은 모형 넘침을 줄이려 합니다. 우선 조건을 골라 설명하세요.",
+    "visual": "garden/assets/garden_brief.png",
+    "actions": [
+      [
+        "설계대로",
+        "garden/edit_pc"
+      ],
+      [
+        "강우 시험",
+        "garden/weather_pc"
+      ]
+    ]
+  },
+  {
+    "key": "garden/weather_pc",
+    "project": "빗물 정원 설계대",
+    "title": "같은 총량, 다른 시간표",
+    "body": "두 비 모두 100 m²에 총 12 mm, 1,200 L를 공급합니다. 어느 시각에 많이 오는지 보고 하나를 적용하세요.",
+    "visual": "garden/assets/garden_weather.png",
+    "actions": [
+      [
+        "고른 비",
+        "garden/sim_pcu1"
+      ],
+      [
+        "앞집중 비",
+        "garden/sim_pcf1"
+      ],
+      [
+        "설계대로",
+        "garden/edit_pc"
+      ]
+    ]
+  },
+  {
+    "key": "garden/compare_pc",
+    "project": "빗물 정원 설계대",
+    "title": "같은 설계에 내린 두 비",
+    "body": "투수 포장 · 중앙 정원. 예산 7점, 행사 여백 75 m². 두 표는 각각 빈 정원에서 시작한 독립 시험입니다. 총유출과 넘침을 구분해 읽으세요.",
+    "visual": "garden/assets/garden_compare_pc.png",
+    "actions": [
+      [
+        "고른 비 재생",
+        "garden/sim_pcu1"
+      ],
+      [
+        "앞집중 비 재생",
+        "garden/sim_pcf1"
+      ],
+      [
+        "설계 고치기",
+        "garden/edit_pc"
+      ]
+    ]
+  },
+  {
+    "key": "garden/sim_pcu1",
+    "project": "빗물 정원 설계대",
+    "title": "고른 비  ·  0–5분",
+    "body": "이번 칸 공급 300 L, 침투 90 L, 제어 방류 0 L, 넘침 0 L. 칸 끝 저장 210 L.",
+    "visual": "garden/assets/garden_tick_pcu1.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_pc"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/sim_pcu2"
+    ]
+  },
+  {
+    "key": "garden/sim_pcu2",
+    "project": "빗물 정원 설계대",
+    "title": "고른 비  ·  5–10분",
+    "body": "이번 칸 공급 300 L, 침투 90 L, 제어 방류 60 L, 넘침 0 L. 칸 끝 저장 360 L.",
+    "visual": "garden/assets/garden_tick_pcu2.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_pc"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/sim_pcu3"
+    ]
+  },
+  {
+    "key": "garden/sim_pcu3",
+    "project": "빗물 정원 설계대",
+    "title": "고른 비  ·  10–15분",
+    "body": "이번 칸 공급 300 L, 침투 90 L, 제어 방류 60 L, 넘침 110 L. 칸 끝 저장 400 L.",
+    "visual": "garden/assets/garden_tick_pcu3.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_pc"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/sim_pcu4"
+    ]
+  },
+  {
+    "key": "garden/sim_pcu4",
+    "project": "빗물 정원 설계대",
+    "title": "고른 비  ·  15–20분",
+    "body": "이번 칸 공급 300 L, 침투 90 L, 제어 방류 60 L, 넘침 150 L. 칸 끝 저장 400 L.",
+    "visual": "garden/assets/garden_tick_pcu4.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_pc"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/result_pcu"
+    ]
+  },
+  {
+    "key": "garden/result_pcu",
+    "project": "빗물 정원 설계대",
+    "title": "20분 시험 결과",
+    "body": "고른 비에서 총유출 440 L 중 넘침 260 L. 끝 저장 400 L와 행사 여백 75 m²를 함께 검토하세요.",
+    "visual": "garden/assets/garden_result_pcu.png",
+    "actions": [
+      [
+        "두 비 비교",
+        "garden/compare_pc"
+      ],
+      [
+        "설계 고치기",
+        "garden/edit_pc"
+      ],
+      [
+        "다른 비 시험",
+        "garden/sim_pcf1"
+      ],
+      [
+        "설계 인계",
+        "garden/hand_pcu"
+      ]
+    ]
+  },
+  {
+    "key": "garden/hand_pcu",
+    "project": "빗물 정원 설계대",
+    "title": "선택 설계 인계도",
+    "body": "투수 포장 · 중앙 정원. 예산 7점, 행사 여백 75 m². 인계 시험은 고른 비. 처음 물 0 L, 종료 20분. 도면과 수지표를 함께 건넵니다.",
+    "visual": "garden/assets/garden_hand_pcu.png",
+    "actions": [
+      [
+        "같은 시험",
+        "garden/sim_pcu1"
+      ],
+      [
+        "설계대로",
+        "garden/edit_pc"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  },
+  {
+    "key": "garden/sim_pcf1",
+    "project": "빗물 정원 설계대",
+    "title": "앞집중 비  ·  0–5분",
+    "body": "이번 칸 공급 700 L, 침투 90 L, 제어 방류 0 L, 넘침 210 L. 칸 끝 저장 400 L.",
+    "visual": "garden/assets/garden_tick_pcf1.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_pc"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/sim_pcf2"
+    ]
+  },
+  {
+    "key": "garden/sim_pcf2",
+    "project": "빗물 정원 설계대",
+    "title": "앞집중 비  ·  5–10분",
+    "body": "이번 칸 공급 400 L, 침투 90 L, 제어 방류 60 L, 넘침 250 L. 칸 끝 저장 400 L.",
+    "visual": "garden/assets/garden_tick_pcf2.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_pc"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/sim_pcf3"
+    ]
+  },
+  {
+    "key": "garden/sim_pcf3",
+    "project": "빗물 정원 설계대",
+    "title": "앞집중 비  ·  10–15분",
+    "body": "이번 칸 공급 100 L, 침투 90 L, 제어 방류 60 L, 넘침 0 L. 칸 끝 저장 350 L.",
+    "visual": "garden/assets/garden_tick_pcf3.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_pc"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/sim_pcf4"
+    ]
+  },
+  {
+    "key": "garden/sim_pcf4",
+    "project": "빗물 정원 설계대",
+    "title": "앞집중 비  ·  15–20분",
+    "body": "이번 칸 공급 0 L, 침투 0 L, 제어 방류 60 L, 넘침 0 L. 칸 끝 저장 290 L.",
+    "visual": "garden/assets/garden_tick_pcf4.png",
+    "actions": [
+      [
+        "시험 중단",
+        "garden/edit_pc"
+      ]
+    ],
+    "auto": [
+      3.0,
+      "garden/result_pcf"
+    ]
+  },
+  {
+    "key": "garden/result_pcf",
+    "project": "빗물 정원 설계대",
+    "title": "20분 시험 결과",
+    "body": "앞집중 비에서 총유출 640 L 중 넘침 460 L. 끝 저장 290 L와 행사 여백 75 m²를 함께 검토하세요.",
+    "visual": "garden/assets/garden_result_pcf.png",
+    "actions": [
+      [
+        "두 비 비교",
+        "garden/compare_pc"
+      ],
+      [
+        "설계 고치기",
+        "garden/edit_pc"
+      ],
+      [
+        "다른 비 시험",
+        "garden/sim_pcu1"
+      ],
+      [
+        "설계 인계",
+        "garden/hand_pcf"
+      ]
+    ]
+  },
+  {
+    "key": "garden/hand_pcf",
+    "project": "빗물 정원 설계대",
+    "title": "선택 설계 인계도",
+    "body": "투수 포장 · 중앙 정원. 예산 7점, 행사 여백 75 m². 인계 시험은 앞집중 비. 처음 물 0 L, 종료 20분. 도면과 수지표를 함께 건넵니다.",
+    "visual": "garden/assets/garden_hand_pcf.png",
+    "actions": [
+      [
+        "같은 시험",
+        "garden/sim_pcf1"
+      ],
+      [
+        "설계대로",
+        "garden/edit_pc"
+      ],
+      [
+        "작품 목록",
+        "home"
+      ]
+    ]
+  }
+]

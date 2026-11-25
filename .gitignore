@@ -1,0 +1,6 @@
+**/__pycache__/
+**/*.py[cod]
+SmartStudio/Binaries/
+SmartStudio/DerivedDataCache/
+SmartStudio/Intermediate/
+SmartStudio/Saved/
