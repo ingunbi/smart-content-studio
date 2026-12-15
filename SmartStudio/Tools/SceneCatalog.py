@@ -8,6 +8,17 @@ def gather(source):
     source=Path(source)
     data=[runpy.run_path(str(source/key/'project.py'))['PROJECT'] for key in (*MAIN,*APPLIED)]
     assert tuple(p['id'] for p in data)==MAIN+APPLIED
+    # The optional L-04 exercise adds a branch that the original journeys do not traverse.
+    archive = data[0]['nodes']
+    if 'ledger' in archive or any('L-04' in text for text,_ in archive['desk']['actions']):
+        for origin, slot, expected in (
+            ('desk',4,'ledger'), ('ledger',2,'ledger_fix'), ('ledger_fix',1,'ledger'),
+            ('ledger',1,'ledger_draft'), ('ledger_draft',1,'ledger_end'), ('ledger_end',2,'desk')
+        ):
+            buttons = archive.get(origin, {}).get('actions', [])
+            actual = buttons[slot-1][1] if len(buttons) >= slot else '(없음)'
+            if actual != expected:
+                raise ValueError(f'L-04 · archive/{origin}의 {slot}번 목적지는 {expected}입니다. 현재 값 {actual}')
     def hub(choices):
         return [(p['title'],p['id']+'/'+p['start']) for p in choices]
     rows=[dict(key='home',project='스마트 콘텐츠 제작실',title='어떤 작품을 열까요?',body='강가의 기록을 판독하고, 멈춘 로봇을 정비하고, 전시의 밤을 편집합니다. 응용 제작실에서는 색과 운행 순서와 물의 흐름을 직접 바꿔 보세요.',visual='shared/assets/studio-home.png',actions=hub(data[:3])+[('응용 제작실','applied')]),

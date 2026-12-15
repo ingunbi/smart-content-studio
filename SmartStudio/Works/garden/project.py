@@ -7,6 +7,21 @@ STORMS = {"u": ("고른 비", (3,3,3,3)), "f": ("앞집중 비", (7,4,1,0))}
 AREA, RELEASE = 100, 60
 
 
+def validate_storms(storms):
+    """Keep the two printed 20-minute trials comparable (pp. 266–271)."""
+    for key, (label, depths) in storms.items():
+        if len(depths) != 4:
+            raise ValueError(f"{label} ({key}) · 5분씩 네 칸이 필요합니다. 입력한 칸 수는 {len(depths)}입니다.")
+        if not all(type(n) is int and n >= 0 for n in depths):
+            raise ValueError(f"{label} ({key}) · 각 칸은 0 이상의 정수 mm로 적습니다.")
+        total = sum(depths)
+        if total != 12:
+            raise ValueError(f"{label} ({key}) · 합계 {total} mm ({total * AREA} L). 네 칸 합계를 12 mm로 맞추세요. 예시 (6, 4, 2, 0)")
+
+
+validate_storms(STORMS)
+
+
 def compute(surface, basin, depths):
     """One step: release old water, infiltrate this rain, fill, spill. All in L."""
     stock=0
