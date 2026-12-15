@@ -1,0 +1,80 @@
+# 위젯 실습 | Unreal Engine 5.9
+
+《게임엔진을 활용한 스마트 콘텐츠 제작 및 프로젝트 가이드》에서 직접 만드는 위젯을 다섯 단계로 나누어 담았습니다. 처음이라면 **P021**에서 버튼 하나를 눌러 보세요. 각 폴더는 독립된 프로젝트라 원하는 쪽부터 시작해도 됩니다.
+
+## 쪽수에 맞는 프로젝트 열기
+
+1. [WidgetLab-UE5.9.zip](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.0/WidgetLab-UE5.9.zip)의 압축을 모두 풉니다.
+2. `WidgetLab` 안에서 아래 표의 폴더를 골라 `BookLab.uproject`를 Unreal Engine 5.9로 엽니다. 예를 들어 47쪽은 `WidgetLab/P047/BookLab.uproject`입니다.
+3. 열린 맵 이름을 확인하고 **Play**를 누릅니다. 다른 맵이 열렸다면 콘텐츠 브라우저의 **Content → Studio**에서 표에 적힌 맵을 더블클릭하세요.
+
+| 책에서 따라 할 부분 | 폴더 | 기본 맵 | 눌러 볼 버튼과 결과 |
+| --- | --- | --- | --- |
+| 19~21쪽 · 첫 클릭 | `P021` | `L_Studio` | **판독 시작**을 누르면 왼쪽 위에 ‘버튼 연결 성공’이 잠깐 뜹니다. |
+| 24쪽 · 제목 바꾸기 | `P024` | `L_Studio` | **판독 시작**을 세 번 누릅니다. 봉투 앞면 → 봉투 뒷면 → 표찰 초안 → 봉투 앞면 순으로 바뀝니다. |
+| 44~47쪽 · 지도 비교 | `P047` | `L_Studio` | **지도 바꾸기**를 두 번 누릅니다. 원도 → 사본 → 원도로 돌아오고 버튼 글은 그대로입니다. |
+| 85~86쪽 · 목적지 선택 | `P086` | `L_Exercise` | **동측 E**를 누르면 ‘현재 E 지정 거절’이 뜹니다. **작업표 다시 열기 → 서측 W**를 누르면 ‘W 기록 완료’가 뜹니다. |
+| 175쪽 · 두 빛 비교 | `P175` | `L_Exercise` | **B 보기 → A 보기**를 누릅니다. 중앙색이 A `#C7734B` → B `#C9B2CB` → A `#C7734B`로 바뀝니다. |
+
+## 직접 만든 위젯과 비교하기
+
+**Play를 멈춘 뒤** 완성 예제의 설정을 확인하세요. `P021`·`P024`·`P047`의 위젯은 **Content → Studio → WBP_Studio**에 있습니다.
+
+- **19~21쪽** · Canvas Panel 안에 Vertical Box를 놓습니다. 앵커는 중앙, Alignment는 `(0.5, 0.5)`, Position은 `(0, 0)`으로 두고 Size To Content를 켭니다. `TitleText`의 표시 문구는 ‘첫 판독’입니다. 화면이 비면 `BP_StudioController`에서 `Studio` 참조가 **Add to Viewport → Target**에 연결됐는지 보세요. 클릭 결과를 놓치면 Output Log에서 ‘버튼 연결 성공’을 찾으세요.
+- **24쪽** · 제목이 그대로라면 `ShowRow`의 흰 실행선을 따라가세요. **Branch의 True → Set CurrentRow → Set Text** 순입니다. In Range (Integer)는 0과 2를 모두 포함합니다. `Select1`에서는 `Next1[CurrentRow]`를 다음 행 번호로 넘깁니다.
+- **44~47쪽** · 지도에 버튼이 가려지면 Vertical Box에서 Size To Content를 끕니다. 앵커를 가로·세로로 늘리고 Alignment는 `(0, 0)`, 네 방향 여백은 각각 32로 둡니다. 제목·설명·버튼은 Auto, Scale Box만 Fill 1로 두고 Stretch는 Scale To Fit을 고릅니다. `MapImage`의 **Brush → Image**에 원도를 지정합니다. 두 장만 쓰므로 `ShowRow`의 Max는 1입니다.
+- **85~86쪽과 175쪽** · 지도가 겹치면 `L_Exercise`에서만 **World Settings → GameMode Override**를 `GameModeBase`로 지정합니다. 레벨 블루프린트의 **Create Widget → Class**는 로봇 실습에서 `WBP_RobotLab`, 빛 실습에서 `WBP_LightLab`입니다. 빛 그림은 **Set Brush from Texture → Match Size**를 켭니다.
+
+## 여섯 작품을 열거나 원자료를 고칠 때
+
+[SmartStudio-UE5.8-Source.zip](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.0/SmartStudio-UE5.8-Source.zip)을 별도 폴더에 풀고 `SmartStudio/SmartStudio.uproject`를 **Unreal Engine 5.8.4**에서 엽니다. **Content → Studio → L_Studio → Play**로 들어가면 여섯 작품의 선택 화면이 뜹니다. `BookLab`에도 같은 이름의 맵이 있으니 작품 목록이 보이지 않을 때는 프로젝트 이름부터 확인하세요.
+
+| 쪽 | SmartStudio에서 확인할 내용 |
+| --- | --- |
+| 22~23쪽 | **물길 기록관 → 자료 서랍 열기 → P-07 사진 → P-07을 첫 근거로**를 누릅니다. 앞면 사진은 그대로이고 1번 버튼이 ‘인화 뒤집기’에서 ‘지도를 곁들임’으로 바뀝니다. 제목 수정은 `Works/archive/project.py`의 `desk`에서 합니다. |
+| 45~48쪽 | **물길 기록관 → 자료 서랍 열기 → M-12 지도**에서 **자료 크게 보기 → 자료 닫기**를 누릅니다. 1번은 원도에서 ‘1984년 덧표 비교’, 사본에서 ‘원도 다시 보기’입니다. |
+| 83쪽·87쪽 | **운반 로봇 정비소 → 청색 시료 17**을 엽니다. 88~92쪽 순서로 빈 차 시험을 마치고 **17번 시료 적재**를 누릅니다. ‘시료 17 · 차체에 고정’에서 키보드 윗줄의 2·3·4는 화면을 바꾸지 않고 1을 누르면 운반이 시작됩니다. |
+| 175쪽 | `check_mix.py`를 저장하고 실행할 곳은 `SmartStudio/Works/light`입니다. 두 버튼으로 색을 비교할 때는 위 표의 `P175`를 엽니다. |
+| 229쪽 | **응용 제작실 → 이동 전시 배차실 → 배차표 작성**에서 서가 설치 시간을 기본 3분으로 둡니다. **출발 확정** 뒤 화면마다 1번을 한 번씩, 모두 다섯 번 누릅니다. 인쇄소부터 가면 두 단체 24명이 관람하고 차는 10시 37분에 복귀합니다. |
+| 277쪽 | 원자료를 고친 뒤 Play를 멈춥니다. `SmartStudio.uproject`가 있는 폴더의 터미널에서 `python Tools/CheckExhibits.py`를 실행합니다. 통과하면 277쪽 순서로 에디터의 Output Log에서 `Tools/RebuildExhibits.py`를 실행하고 다시 Play를 누릅니다. |
+
+## 핀과 버튼을 크게 보기
+
+화면을 누르면 원본 크기로 볼 수 있습니다. 아래 그래프에서는 실행 순서를 잇는 흰 선과 값을 넘기는 선을 따로 확인하세요.
+
+### 24쪽 · 화면에 제목 쓰기
+
+`ShowRow`에서 `Row`를 0~2로 검사합니다. 흰 선을 **Branch → True → Set CurrentRow → Set Text** 순서로 잇습니다. 마지막 선이 빠지면 번호가 바뀌어도 제목은 그대로 남습니다.
+
+![ShowRow의 In Range와 Branch부터 Set Text까지](Figures/ShowRow.png)
+
+`Select1`에서는 `Next1`의 Get에 `CurrentRow`를 Index로 넣습니다. Get의 출력을 **Show Row → Row**에 연결합니다. 첫 화면은 **Event Construct → Show Row**에서 0으로 열고 **OnClicked → Select1**으로 연결하세요.
+
+![Select1 시작과 Show Row를 잇는 흰 선, Next1과 CurrentRow를 받는 Get](Figures/Select1.png)
+
+### 45쪽 · 지도를 지정하는 곳
+
+`P047`에서 **WBP_Studio → 디자이너 → 계층 → MapImage**를 선택합니다. 오른쪽 디테일에서 **외형 → 브러시 → 이미지**를 펼치면 `archive-map`이 보입니다. 지도와 빛 혼합 그림에 쓰인 원본 PNG는 해당 프로젝트의 `SourceArt` 폴더에 있습니다.
+
+![MapImage를 고른 상태에서 오른쪽 브러시 안에 보이는 지도와 파일명](Figures/Brush.png)
+
+### 175쪽 · 중앙색을 계산으로 확인하기
+
+[check_mix.py](Examples/check_mix.py)를 5.8.4 제작 프로젝트의 `SmartStudio/Works/light`에 복사합니다. `project.py`와 같은 폴더에서 `python check_mix.py`를 실행하세요. 첫 줄에 `110 #C7734B`, 둘째 줄에 `111 #C9B2CB`가 표시됩니다.
+
+### 224~225쪽 · 시간 계산 확인하기
+
+여기서는 책에 따라 직접 만든 `EvaluateStop`을 씁니다. 서가의 입력값은 Arrive 39, OpenAt 20, SetupMin 3, GroupAt 42, Seats 8입니다. 아래 줄을 **Format Text**의 Format 칸에 넣고 이름이 같은 출력과 입력을 이으세요.
+
+```text
+{Start} {Ready} {WaitMin} {LateMin} {Admitted}
+```
+
+**Result → To String (Text) → Print String의 In String**으로 잇습니다. Print to Log를 켜고 Output Log에서 다섯 수를 확인하세요.
+
+| SetupMin | Start | Ready | WaitMin | LateMin | Admitted |
+| --- | --- | --- | --- | --- | --- |
+| 3분 | 39 | 42 | 0 | 0 | 8 |
+| 4분 | 39 | 43 | 0 | 1 | 0 |
+
+229쪽을 따라 할 때는 서가 설치 시간을 기본 3분으로 맞추세요. 221쪽에서 4분으로 바꿨다면 먼저 3분으로 되돌립니다. 인쇄소부터 가는 같은 경로의 결과가 3분일 때 24명·10시 37분, 4분일 때 16명·10시 38분으로 달라집니다.

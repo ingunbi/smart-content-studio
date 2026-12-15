@@ -4,3 +4,7 @@ SmartStudio/Binaries/
 SmartStudio/DerivedDataCache/
 SmartStudio/Intermediate/
 SmartStudio/Saved/
+WidgetLab/**/Binaries/
+WidgetLab/**/DerivedDataCache/
+WidgetLab/**/Intermediate/
+WidgetLab/**/Saved/

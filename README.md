@@ -4,6 +4,14 @@
 
 [Windows 실행본 다운로드](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.0/SmartStudio-Windows-x64.zip) · [UE 제작 프로젝트 다운로드](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.0/SmartStudio-UE5.8-Source.zip) · [책과 같은 버전의 배포 자료](https://github.com/ingunbi/smart-content-studio/releases/tag/v1.0.0)
 
+## 위젯 실습
+
+[실습 순서와 문제 해결](WidgetLab/README.md) · [WidgetLab-UE5.9.zip 받기](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.0/WidgetLab-UE5.9.zip)
+
+직접 만든 위젯을 비교할 때는 **UE 5.9**용 예제를 엽니다. 압축을 풀고 `WidgetLab/P021/BookLab.uproject`에서 **Play → 판독 시작**을 누르세요. ‘버튼 연결 성공’이 뜨면 첫 실습을 마친 것입니다. 24쪽 제목 전환, 47쪽 지도 비교, 86쪽 운반 로봇과 175쪽 빛 혼합도 각각 독립된 폴더에 있습니다.
+
+여섯 작품 전체를 편집하거나 `Works`의 원자료를 고칠 때는 위의 **UE 5.8.4**용 제작 프로젝트를 사용하세요. 두 버전의 프로젝트는 별도 폴더에 둡니다.
+
 ## 작품별 자료
 
 | 작품 | 수행하는 일 | 원본 자료와 예제 코드 |
