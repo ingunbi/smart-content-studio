@@ -4,7 +4,7 @@
 
 ## 쪽수에 맞는 프로젝트 열기
 
-1. [WidgetLab-UE5.9.zip](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.2/WidgetLab-UE5.9.zip)의 압축을 모두 풉니다.
+1. [WidgetLab-UE5.9.zip](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.3/WidgetLab-UE5.9.zip)의 압축을 모두 풉니다.
 2. `WidgetLab` 안에서 아래 표의 폴더를 골라 `BookLab.uproject`를 Unreal Engine 5.9로 엽니다. 예를 들어 47쪽은 `WidgetLab/P047/BookLab.uproject`입니다.
 3. 열린 맵 이름을 확인하고 **Play**를 누릅니다. 다른 맵이 열렸다면 콘텐츠 브라우저의 **Content → Studio**에서 표에 적힌 맵을 더블클릭하세요.
 
@@ -19,20 +19,20 @@
 
 처음부터 만들 때는 빈 프로젝트 `BookLab`을 쓰고 완성 예제는 복사해서 엽니다. 24쪽의 시작점은 21쪽까지 만든 프로젝트 또는 `P021` 사본입니다. 44쪽의 시작점은 24쪽 실습을 마친 프로젝트 또는 `P024` 사본입니다.
 
-224쪽에서 직접 계산을 연결할 때는 빈 레벨을 따로 만드세요. 175쪽의 빛 위젯을 띄우는 BeginPlay 실행선은 그대로 둡니다.
+**224쪽에서 P175를 이어 쓸 때**는 빈 레벨을 만들고 `L_Dispatch`로 저장합니다. 이 레벨에서 **Window → World Settings → GameMode Override**를 `GameModeBase`로 지정하고 저장하세요. Play에서 지도와 숫자가 겹치면 지금 열린 레벨과 이 설정을 확인합니다. 기존 `L_Exercise`의 빛 위젯은 그대로 둡니다. 완성 예제 `P225`는 위 표대로 바로 실행하세요.
 
 ## 직접 만든 위젯과 비교하기
 
 **Play를 멈춘 뒤** 완성 예제의 설정을 확인하세요. `P021`·`P024`·`P047`의 위젯은 **Content → Studio → WBP_Studio**에 있습니다.
 
-- **19~21쪽** · Canvas Panel 안에 Vertical Box를 놓습니다. 앵커는 중앙, Alignment는 `(0.5, 0.5)`, Position은 `(0, 0)`으로 두고 Size To Content를 켭니다. `TitleText`의 표시 문구는 ‘첫 판독’입니다. 화면이 비면 `BP_StudioController`에서 `Studio` 참조가 **Add to Viewport → Target**에 연결됐는지 보세요. 클릭 결과를 놓치면 Output Log에서 ‘버튼 연결 성공’을 찾으세요.
+- **19~21쪽** · Canvas Panel 안에 Vertical Box를 놓습니다. 앵커는 중앙, Alignment는 `(0.5, 0.5)`, Position은 `(0, 0)`으로 두고 Size To Content를 켭니다. `TitleText`의 표시 문구는 ‘첫 판독’입니다. 컨트롤러 그래프의 빈 곳에서 Self를 검색하고 파란 핀을 Create Widget의 Owning Player에 연결하세요. Set Studio에 저장한 위젯은 Get Studio로 꺼냅니다. 화면이 비면 `BP_StudioController`에서 `Studio` 참조가 **Add to Viewport → Target**에 연결됐는지 보세요. 클릭 결과를 놓치면 Output Log에서 ‘버튼 연결 성공’을 찾으세요.
 - **24쪽** · Graph → My Blueprint에서 Variables 옆 +로 Titles(Text)와 Next1(Integer)을 만들고 형식을 각각 Array로 바꿉니다. Functions 옆 +로 ShowRow를 만들고 Inputs에 정수 Row를 추가합니다. 제목이 그대로라면 `ShowRow`의 흰 실행선을 따라가세요. **Branch의 True → Set CurrentRow → Set Text** 순입니다. In Range (Integer)는 0과 2를 모두 포함합니다. `Select1`에서는 `Next1[CurrentRow]`를 다음 행 번호로 넘깁니다.
 - **44~47쪽** · 지도에 버튼이 가려지면 Vertical Box에서 Size To Content를 끕니다. 앵커를 가로·세로로 늘리고 Alignment는 `(0, 0)`, 네 방향 여백은 각각 32로 둡니다. 제목·설명·버튼은 Auto, Scale Box만 Fill 1로 두고 Stretch는 Scale To Fit을 고릅니다. `MapImage`의 **Brush → Image**에 원도를 지정합니다. 두 장만 쓰므로 `ShowRow`의 Max는 1입니다.
-- **85~86쪽과 175쪽** · 지도 프로젝트를 이어 써서 지도가 겹치면 `L_Exercise`에서만 **World Settings → GameMode Override**를 `GameModeBase`로 지정합니다. 레벨 블루프린트의 **Create Widget → Class**는 로봇 실습에서 `WBP_RobotLab`, 빛 실습에서 `WBP_LightLab`입니다. 빛 그림은 **Set Brush from Texture → Match Size**를 켭니다. 버튼 글자가 희미하면 두 버튼 안의 Text Block을 각각 골라 **Color and Opacity**를 짙은 색으로 지정합니다.
+- **85~86쪽과 175쪽** · 지도 프로젝트를 이어 써서 지도가 겹치면 `L_Exercise`에서만 **World Settings → GameMode Override**를 `GameModeBase`로 지정합니다. 레벨 블루프린트의 **Create Widget → Class**는 로봇 실습에서 `WBP_RobotLab`, 빛 실습에서 `WBP_LightLab`입니다. 두 Set Text의 Target에는 글자와 색상값을 표시할 Text Block을 각각 잇고, Set Brush from Texture의 Target에는 Image를 잇습니다. A는 110, B는 111입니다. 빛 그림은 **Set Brush from Texture → Match Size**를 켭니다. 버튼 글자가 희미하면 두 버튼 안의 Text Block을 각각 골라 **Color and Opacity**를 짙은 색으로 지정합니다.
 
 ## 여섯 작품을 열거나 원자료를 고칠 때
 
-[5.8.4용 제작 파일](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.2/SmartStudio-UE5.8-Source.zip)과 [5.9용 제작 파일](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.2/SmartStudio-UE5.9-Source.zip) 중 설치된 엔진에 맞는 파일을 받습니다. 별도 폴더에 풀고 `SmartStudio/SmartStudio.uproject`를 엽니다. 5.8.4에서는 아래 표의 277쪽 절차를 처음 한 번 실행해 교정된 문구를 불러옵니다. **Content → Studio → L_Studio → Play**로 들어가면 여섯 작품의 선택 화면이 뜹니다. `BookLab`에도 같은 이름의 맵이 있으니 작품 목록이 보이지 않을 때는 프로젝트 이름부터 확인하세요.
+[5.8.4용 제작 파일](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.3/SmartStudio-UE5.8-Source.zip)과 [5.9용 제작 파일](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.3/SmartStudio-UE5.9-Source.zip) 중 설치된 엔진에 맞는 파일을 받습니다. 별도 폴더에 풀고 `SmartStudio/SmartStudio.uproject`를 엽니다. 5.8.4에서는 아래 표의 277쪽 절차를 처음 한 번 실행해 교정된 문구를 불러옵니다. **Content → Studio → L_Studio → Play**로 들어가면 여섯 작품의 선택 화면이 뜹니다. `BookLab`에도 같은 이름의 맵이 있으니 작품 목록이 보이지 않을 때는 프로젝트 이름부터 확인하세요.
 
 | 쪽 | SmartStudio에서 확인할 내용 |
 | --- | --- |
@@ -53,7 +53,7 @@
 
 ![ShowRow의 In Range와 Branch부터 Set Text까지](Figures/ShowRow.png)
 
-`Select1`에서는 `Next1`의 Get에 `CurrentRow`를 Index로 넣습니다. Get의 출력을 **Show Row → Row**에 연결합니다. 첫 화면은 **Event Construct → Show Row**에서 0으로 열고 **OnClicked → Select1**으로 연결하세요.
+`Select1`에서는 `Next1`의 Get에 `CurrentRow`를 Index로 넣습니다. Get의 출력을 **Show Row → Row**에 연결합니다. 왼쪽 My Blueprint에서 EventGraph를 다시 엽니다. 첫 화면은 **Event Construct → Show Row**에서 0으로 열고 **OnClicked → Select1**으로 연결하세요.
 
 ![Select1 시작과 Show Row를 잇는 흰 선, Next1과 CurrentRow를 받는 Get](Figures/Select1.png)
 

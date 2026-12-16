@@ -16,7 +16,9 @@ def gather(source):
     if 'ledger' in archive or any('L-04' in text for text,_ in archive['desk']['actions']):
         for origin, slot, expected in (
             ('desk',4,'ledger'), ('ledger',2,'ledger_fix'), ('ledger_fix',1,'ledger'),
-            ('ledger',1,'ledger_draft'), ('ledger_draft',1,'ledger_end'), ('ledger_end',2,'desk')
+            ('ledger',1,'ledger_draft'), ('ledger_draft',1,'ledger_end'), ('ledger_end',2,'desk'),
+            ('ledger',3,'desk'), ('ledger_draft',2,'ledger'), ('ledger_end',1,'ledger'),
+            ('ledger_end',3,'@home')
         ):
             buttons = archive.get(origin, {}).get('actions', [])
             actual = buttons[slot-1][1] if len(buttons) >= slot else '(없음)'
@@ -29,6 +31,15 @@ def gather(source):
             raise ValueError(f'{work}/{origin}의 {slot}번 목적지는 {expected}입니다. 현재 값 {actual}')
 
     check_button('archive', archive, 'map', 4, 'pick_m')
+    robot = data[1]['nodes']
+    jobs = [i for i, (label, dest) in enumerate(robot['dispatch']['actions'], 1)
+            if dest == 'c_hold' or label == '31번 수령 점검']
+    if jobs or 'c_hold' in robot:
+        if jobs != [3]:
+            raise ValueError('robot/dispatch · 3번에 31번 수령 점검이 한 번만 있어야 합니다. 111쪽 코드를 확인하세요.')
+        check_button('robot', robot, 'dispatch', 3, 'c_hold')
+        check_button('robot', robot, 'c_hold', 1, 'c_check')
+        check_button('robot', robot, 'c_hold', 2, 'c_denied')
     show = data[2]['nodes']
     foyer = show['foyer']['actions']
     entries = [i for i, (label, dest) in enumerate(foyer, 1)

@@ -2,7 +2,7 @@
 from pathlib import Path
 from functools import lru_cache
 from PIL import Image,ImageDraw,ImageFont
-from project import ART, VENUES, calculate, clock
+from project import ART, VENUES, calculate, clock, drive
 
 OUT=Path(__file__).parent/"assets"
 OUT.mkdir(exist_ok=True)
@@ -39,17 +39,23 @@ def cargo(d,x,y,items):
 def map_diagram(d,active="D"):
     rect(d,36,135,642,605,WHITE,10,FAINT)
     points={"D":(118,365),"P":(322,196),"S":(368,480),"M":(545,335)}
-    for (a,b),m,lx,ly in [(("D","P"),12,204,271),(("D","S"),10,206,441),(("D","M"),18,351,349),
-                           (("P","S"),18,321,404),(("M","S"),10,467,438)]:
+    labels=[("D","P",209,290),("D","S",220,412),("D","M",436,343),
+            ("P","S",357,411),("M","S",460,405)]
+    for a,b,_,_ in labels:
         d.line((*points[a],*points[b]),fill="#859B8C",width=4)
-        rect(d,lx-24,ly-15,lx+24,ly+15,PAPER,4)
-        t(d,lx,ly,str(m),20,GRAY,True,"mm",True)
+    for a,b,lx,ly in labels:
+        rect(d,lx-25,ly-17,lx+25,ly+17,PAPER,4)
+        t(d,lx,ly,str(drive(a,b)),24,INK,True,"mm",True)
     for k,(x,y) in points.items():
         rr=29
         if k==active:d.ellipse((x-37,y-37,x+37,y+37),outline=RED,width=4)
         d.ellipse((x-rr,y-rr,x+rr,y+rr),fill=COL[k],outline=INK,width=2)
         t(d,x,y,k,27,INK,True,"mm",True)
-        t(d,x,y+50,VENUES[k]["name"] if k!="D" else "창고",20,INK,True,"mm")
+        name=VENUES[k]["name"] if k!="D" else "창고"
+        if k in ("P","M"):
+            t(d,x+43 if k=="P" else x,y if k=="P" else y-58,name,22,INK,True,"lm" if k=="P" else "mm")
+        else:
+            t(d,x,y+54,name,22,INK,True,"mm")
     t(d,59,571,"양방향 이동 시간 · 분",20,GRAY)
 def table(d,head,rows,xx,ys=207,step=87):
     for x,c in zip(xx,head):t(d,x,ys,c,20,GRAY,True)
