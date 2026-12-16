@@ -3,6 +3,8 @@ from collections import deque
 from math import isclose
 from pathlib import Path
 import runpy
+import json
+import re
 from SceneCatalog import APPLIED, MAIN, gather
 
 
@@ -24,6 +26,31 @@ def check_exercises(key, module):
         buttons('c_match', 'c_signed')
         buttons('c_signed', 'c_duplicate', 'dispatch')
         buttons('c_duplicate', 'c_signed', 'dispatch')
+
+    if key == 'show':
+        # A sound plays when the cut begins, never a second time at the caption.
+        for order in module['ORDER']:
+            for light in module['LIGHT']:
+                for cue in module['TIMING']:
+                    for i in range(3):
+                        stem = f'p_{order}{light}{cue}_{i}'
+                        a, b = nodes[stem+'0'], nodes[stem+'1']
+                        if not a.get('sound') or b.get('sound'):
+                            raise ValueError(f"show/{stem}0에만 음원을 둡니다. {stem}1은 비우세요 (145쪽).")
+                        first, last = a.get('auto'), b.get('auto')
+                        if not first or not last or not isclose(first[0]+last[0], 4.0, rel_tol=0, abs_tol=1e-9):
+                            raise ValueError(f"show/{stem}0과 {stem}1의 시간 합계는 한 컷당 4초입니다 (157쪽).")
+        if 'ticket_in' in nodes:
+            for scene, picture, sound in [
+                ('ticket_in', 'ticket_empty.png', None),
+                ('ticket_hit', 'ticket_cap.png', 'ticket_click.wav'),
+                ('ticket_hold', 'ticket_done.png', None),
+                ('ticket_end', 'ticket_done.png', None)
+            ]:
+                row = nodes[scene]
+                if row.get('visual') != picture or row.get('sound') != sound:
+                    audio = sound or '없음'
+                    raise ValueError(f"show/{scene}의 그림은 {picture}, 음원은 {audio}입니다 (150쪽).")
 
     if key == 'show' and 'ticket_in' in nodes:
         durations = [float(nodes[k]['auto'][0]) for k in ('ticket_in', 'ticket_hit', 'ticket_hold')]
@@ -67,6 +94,17 @@ def check_exercises(key, module):
 
 def check(source):
     rows = {row['key']: row for row in gather(source)}
+    # Unreal's object paths are case-insensitive. Check names before import.
+    names = {}
+    for row in rows.values():
+        for field in ('visual', 'sound'):
+            if field not in row:
+                continue
+            file = Path(row[field])
+            name = re.sub('[^A-Za-z0-9_]', '_', file.stem)
+            key = (file.parts[0].casefold(), name.casefold())
+            if names.setdefault(key, file) != file:
+                raise ValueError(f"UE 에셋 이름 {name}이 겹칩니다. {names[key]}와 {file} 중 하나의 파일명과 참조를 바꾸세요.")
     seen = {'home'}
     queue = deque(['home'])
     while queue:
@@ -106,6 +144,11 @@ def check(source):
 
 if __name__ == '__main__':
     project = Path(__file__).resolve().parents[1]
+    descriptor = project/'SmartStudio.uproject'
+    if descriptor.exists():
+        version = json.loads(descriptor.read_text(encoding='utf-8-sig')).get('EngineAssociation', '')
+        if re.fullmatch(r'\d+\.\d+(?:\.\d+)?', version) and version.split('.')[:2] != ['5', '9']:
+            print(f'안내: 현재 프로젝트는 UE {version}용입니다. 이 책의 실습은 UE 5.9용 SmartStudio-UE5.9-Source.zip에서 확인했습니다.')
     source = project/'Works'
     check(source if source.is_dir() else project.parent)
 

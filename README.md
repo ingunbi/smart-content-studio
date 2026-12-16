@@ -4,16 +4,17 @@
 
 ## 필요한 파일 하나부터 받기
 
-[수정 실습 자료 v1.0.4](https://github.com/ingunbi/smart-content-studio/releases/tag/v1.0.4) · [파일별 SHA-256](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.4/SHA256SUMS.txt) · [이전 자료 보관함](https://github.com/ingunbi/smart-content-studio/releases/tag/v1.0.0)
+[수정 실습 자료 v1.0.5](https://github.com/ingunbi/smart-content-studio/releases/tag/v1.0.5) · [파일별 SHA-256](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.5/SHA256SUMS.txt) · [이전 자료 보관함](https://github.com/ingunbi/smart-content-studio/releases/tag/v1.0.0)
 
 | 원하는 작업 | 내려받을 ZIP | 압축을 푼 뒤 열 파일 |
 | --- | --- | --- |
-| 에디터 없이 체험하기 | [Windows x64 실행본](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.4/SmartStudio-Windows-x64.zip) | `Windows/SmartStudio.exe` |
-| UE 5.8.4에서 여섯 작품 고치기 | [SmartStudio 5.8 제작 원본](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.4/SmartStudio-UE5.8-Source.zip) | `SmartStudio/SmartStudio.uproject` · 처음 한 번 아래의 가져오기 실행 |
-| UE 5.9에서 여섯 작품 고치기 | [SmartStudio 5.9 호환 사본](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.4/SmartStudio-UE5.9-Source.zip) | `SmartStudio/SmartStudio.uproject` · 바로 Play |
-| 직접 만든 버튼과 핀을 비교하기 | [WidgetLab 5.9 완성 예제](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.4/WidgetLab-UE5.9.zip) | `WidgetLab/P021/BookLab.uproject` |
+| 에디터 없이 체험하기 | [Windows x64 실행본](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.5/SmartStudio-Windows-x64.zip) | `Windows/SmartStudio.exe` |
+| UE 5.9에서 여섯 작품 고치기 | [SmartStudio 5.9 제작 프로젝트](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.5/SmartStudio-UE5.9-Source.zip) | `SmartStudio/SmartStudio.uproject` · 바로 Play |
+| 직접 만든 버튼과 핀을 비교하기 | [WidgetLab 5.9 완성 예제](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.5/WidgetLab-UE5.9.zip) | `WidgetLab/P021/BookLab.uproject` |
 
-각 ZIP을 **서로 다른 폴더**에 모두 풀고, 연습할 때는 폴더를 한 벌 더 복사합니다. 두 제작 파일의 폴더 이름이 같습니다. 엔진이 맞지 않거나 플러그인을 찾지 못하면 원본을 변환하기 전에 파일명과 엔진 버전을 확인하세요. 이 저장소의 `SmartStudio`와 GitHub가 자동으로 만드는 Source code에는 5.8 제작 원본이 들어 있습니다. 5.9에서는 위 표의 호환 사본을 받으세요.
+각 ZIP을 **서로 다른 폴더**에 풀고 실습할 폴더를 한 벌 더 복사하세요. 이 저장소의 `SmartStudio`와 `WidgetLab`은 모두 **Unreal Engine 5.9**용입니다. `Source code`에는 Windows 실행본이 없습니다.
+
+**이어서 실습할 때** · 71쪽에서 만든 장면이나 110~111쪽의 작업표를 남기려면 같은 작업 사본을 계속 쓰세요. 새 ZIP에는 직접 추가한 장면이 없습니다. 112쪽에서 검사 수치가 다르면 어떤 실습을 마쳤는지부터 확인하세요.
 
 ## 위젯과 배차 실습
 
@@ -22,7 +23,7 @@
 - **19~25쪽** · 처음부터 만들 때는 빈 프로젝트 `BookLab`을 만듭니다. 21쪽의 완성 예제 `P021`에서 Play → 판독 시작을 눌러 ‘버튼 연결 성공’을 확인하세요. 22~23쪽은 `SmartStudio`에서 진행하고 24쪽은 다시 직접 만든 `BookLab`이나 `P021`의 사본에서 이어 갑니다. 제목이 바뀌는 결과는 `P024`와 비교합니다.
 - **44~47쪽, 85~86쪽, 175쪽** · 각각 `P047`, `P086`, `P175`에서 지도 전환과 목적지 선택, 빛 혼합을 확인합니다. 책에서 `SmartStudio`를 쓰는 단계와 헷갈릴 때는 맵 이름보다 프로젝트 파일 이름을 보세요.
 - **224~225쪽** · 완성 예제 `P225`에서는 그대로 Play를 누릅니다. `P175`를 이어 쓴다면 새 빈 레벨 `L_Dispatch`에서만 **World Settings → GameMode Override → GameModeBase**로 바꾸고 저장합니다. 지도와 숫자가 겹치지 않는지 봅니다. 화면 왼쪽 위의 숫자를 놓치면 Output Log에서 `39 42 0 0 8`을 찾으세요. [레벨 블루프린트에서 다섯 핀 연결 보기](WidgetLab/Figures/EvaluateStop.png)
-- **UE 5.8.4 사용자** · `WidgetLab`의 프로젝트는 5.9용입니다. `Figures` 안의 PNG는 에디터 없이 열 수 있습니다.
+- 에디터 없이 핀을 확인하려면 `WidgetLab/Figures`에서 PNG를 열어 확대하세요.
 
 ## 작품별 자료
 
@@ -43,8 +44,8 @@ Windows x64 실행본의 압축을 모두 푼 뒤 `Windows/SmartStudio.exe`를 �
 
 ## 제작 프로젝트 열기
 
-1. 받은 엔진 버전에 맞춰 작업 사본의 `SmartStudio.uproject`를 엽니다. **Content → Studio → L_Studio**가 열리는지 확인하세요.
-2. 5.8.4용은 기존 에셋을 보존했습니다. 지도·사진·배차의 교정 문구와 새 도로도를 화면에 반영할 때 처음 한 번 3~4번을 실행하세요. 5.9용은 반영해 두었습니다. 이후 [Works](SmartStudio/Works)의 `project.py`나 그림·음원을 바꿀 때도 같은 절차를 반복합니다.
+1. UE 5.9에서 작업 사본의 `SmartStudio.uproject`를 엽니다. **Content → Studio → L_Studio → Play**에서 여섯 작품의 목록이 보이면 준비가 끝났습니다.
+2. 처음 열 때는 가져오기 과정을 건너뜁니다. [Works](SmartStudio/Works)의 `project.py`나 그림·음원을 **바꾼 뒤**에는 3~4번을 차례로 실행하세요. 3번은 오류를 찾는 검사이고 4번이 에디터에 반영하는 단계입니다.
 3. 일반 터미널에서 `SmartStudio.uproject`가 있는 폴더로 이동해 `python Tools/CheckExhibits.py`를 실행합니다. 기본 결과는 422개 장면, 23개 경로, 273회 전환입니다. 오류가 있으면 수정한 줄을 먼저 확인하세요.
 4. 에디터의 Play를 멈추고 **Output Log → Cmd**에 아래 명령을 붙여 넣습니다. 따옴표 안의 경로를 실제 사본의 경로로 바꿉니다.
 

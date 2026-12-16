@@ -1,7 +1,7 @@
 스마트 콘텐츠 제작실 · 제작 프로젝트
 김인권 / 아이스큐브랩
 
-이 파일은 Unreal Engine 5.8.4용입니다. SmartStudio.uproject를 열고 먼저 아래 가져오기를 한 번 실행해 작품의 문구와 그림을 갱신하세요. UE 5.9를 쓰면 v1.0.4의 SmartStudio-UE5.9-Source.zip을 별도 폴더에 풀어 사용하세요. Content/Studio/L_Studio 맵에서 Play하면 실행본과 같은 작품 목록이 열립니다. 숫자 1~4 또는 마우스로 선택하고, H로 작품 목록을 엽니다. 응용 제작실은 목록의 네 번째 선택지입니다. 왼쪽 자료판 아래의 확대 버튼은 정지 장면에서 쓸 수 있습니다. 결과를 보관하려면 작품을 떠나기 전에 화면을 캡처하세요.
+Unreal Engine 5.9로 SmartStudio.uproject를 엽니다. 처음에는 가져오기 없이 시작합니다. Works를 고친 뒤에는 일반 터미널에서 SmartStudio 폴더로 이동해 python Tools/CheckExhibits.py를 실행하고 오류를 고친 뒤 아래 가져오기를 실행하세요. Content/Studio/L_Studio 맵에서 Play하면 실행본과 같은 작품 목록이 열립니다. 숫자 1~4 또는 마우스로 선택하고, H로 작품 목록을 엽니다. 응용 제작실은 목록의 네 번째 선택지입니다. 왼쪽 자료판 아래의 확대 버튼은 정지 장면에서 쓸 수 있습니다. 결과를 보관하려면 작품을 떠나기 전에 화면을 캡처하세요.
 
 Content/Studio 아래의 WBP_Studio는 자료판과 선택, 타이머, 소리를 담당합니다. BP_StudioController는 숫자 키와 위젯 소유를, BP_StudioMode는 플레이어 컨트롤러의 선택을 맡습니다. Works 아래 여섯 폴더의 project.py에는 작품별 장면과 입력 경로가 들어 있습니다. 그림과 소리 원본은 각 폴더의 assets에 있습니다. PNG와 WAV를 그대로 편집해도 됩니다. 선택 사항인 이미지 생성 스크립트를 실행할 때는 별도의 일반 Python 환경에 Pillow와 NumPy를 설치하세요. 글꼴에 따라 자리와 모양이 조금 달라질 수 있습니다.
 

@@ -1,4 +1,4 @@
-"""Two maintenance tickets for the book's data-driven UE 5.8 workshop."""
+"""Two maintenance tickets for the book's data-driven UE 5.9 workshop."""
 
 
 def node(title, body, visual, *actions, auto=None):
