@@ -79,7 +79,7 @@ for pair,reverse,extra in product(("P","M"),(0,1),(0,1)):
     data=calculate(pair,reverse,extra)
     lead,second=data["first"]; third=data["last"]; a,b,c=data["events"]
     condition="서가 설치 +1분" if extra else "기본 설치"
-    preview=f"첫차는 {venue(lead)} → {venue(second)}, 두 번째 차는 {venue(third)}{'으로' if third == 'M' else '로'} 간다. 첫 적재는 3칸이고 두 번째는 2칸이다. 현재 조건은 {condition}이며 출발 확정 전에는 세 항목을 다시 편집할 수 있다."
+    preview=f"첫차는 {venue(lead)} → {venue(second)}, 두 번째 차는 {venue(third)}에 간다. 첫 적재는 3칸이고 두 번째는 2칸이다. 현재 조건은 {condition}이며 출발 확정 전에는 세 항목을 다시 편집할 수 있다."
     add(plan,"출발 전 · 배차표 편집",preview,plan,[("첫 적재 바꾸기",packing),("첫차 순서 뒤집기","plan_"+code(pair,1-reverse,extra)),("서가 1분 조건 전환","plan_"+code(pair,reverse,1-extra)),("출발 확정","leave_"+s)])
     add(packing,"첫 적재 · 바닥 3칸",f"첫차에 함께 보낼 두 상자를 고른다. 판화와 모형은 각각 2칸, 소리 상자는 1칸이다. 적재짝을 바꿔도 큰 상자 먼저 또는 서가 먼저라는 현재 순서 설정은 유지된다.","packing",
         [("판화＋소리", "plan_"+code("P",reverse,extra)),("모형＋소리","plan_"+code("M",reverse,extra)),("판화＋모형","reject_"+s),("현재 배차 유지",plan)])

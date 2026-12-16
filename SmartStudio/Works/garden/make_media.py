@@ -60,12 +60,14 @@ t(d,50,475,"앞 저장 + 이번 공급 = 끝 저장 + 침투 + 제어 방류 + �
 t(d,50,580,"총유출은 제어 방류와 넘침의 합이다.",29,WATER)
 save(im,"model")
 for typ in ("surface","basin"):
-    im,d=page("포장 두 종류" if typ=="surface" else "정원 두 배치","도면 한 칸은 1 m × 1 m   /   초록의 잎 무늬는 저류 공간")
+    fixed="정원은 동쪽 띠정원으로 고정" if typ=="surface" else "포장은 투수 포장으로 고정"
+    im,d=page("포장 두 종류" if typ=="surface" else "정원 두 배치",
+              f"비교 예시  ·  {fixed}   /   도면 한 칸은 1 m²   /   잎 무늬는 정원")
     opts=[("n","s"),("p","s")] if typ=="surface" else [("p","s"),("p","c")]
     for i,(x,y) in enumerate(opts):
         xx=63+i*620;plan(d,xx+27,214,32,x,y)
         t(d,xx+24,560,SURFACES[x][0] if typ=="surface" else BASINS[y][0],32,GREEN,True)
-        t(d,xx+24,621,(f"침투 한도 {SURFACES[x][1]} L/칸" if typ=="surface" else f"{BASINS[y][2]} m²  /  용량 {BASINS[y][1]} L"),27)
+        t(d,xx+24,621,(f"포장 전체에 5분당 최대 {SURFACES[x][1]} L 침투" if typ=="surface" else f"{BASINS[y][2]} m²  /  용량 {BASINS[y][1]} L"),27)
     save(im,typ)
 im,d=page("발주 조건표","설계 인계 전에 세 항목을 서로 다른 단위로 읽는다")
 for i,(v,label,s) in enumerate([("5점 이하","공사 예산","포장 점수 + 배치 점수"),("80 m² 이상","행사 여백","광장 면적 − 정원 면적"),("넘침량 L","물관리 목표","선택한 비에서 비교")]):
@@ -76,8 +78,10 @@ for j,(k,(name,depth)) in enumerate(STORMS.items()):
     xx=60+j*625;t(d,xx,219,name,35,GREEN,True)
     for i,q in enumerate(depth):
         left=xx+22+i*129
-        d.rectangle((left,530-26*q,left+88,530),fill=WATER)
-        t(d,left,490-26*q,str(q)+" mm",24)
+        # One scale for both storms. A 12 mm peak leaves space for its label.
+        top=530-18*q
+        d.rectangle((left,top,left+88,530),fill=WATER)
+        t(d,left,top-40,str(q)+" mm",24)
         t(d,left,559,f"{i*5}–{(i+1)*5}",22)
     t(d,xx,624,"시간 단위  분",22,GREEN)
 save(im,"weather")
@@ -88,7 +92,7 @@ for x,y in product(SURFACES,BASINS):
     stat(d,550,208,"공사 예산",f"{cost}점")
     stat(d,886,208,"행사 여백",f"{free} m²")
     stat(d,550,343,"저류 용량",f"{cap} L",WATER)
-    stat(d,886,343,"침투 한도 / 칸",f"{SURFACES[x][1]} L",WATER)
+    stat(d,886,343,"포장 전체의 5분당 침투 한도",f"{SURFACES[x][1]} L",WATER)
     line(d,550,469,1215);t(d,550,510,"왼쪽 두 열은 집수 포장",27);t(d,550,565,"잎 무늬는 정원, 나머지는 평탄면",25)
     save(im,"plan_"+design)
     cmp,dc=page("같은 도면의 강우 대조",name+f"  /  예산 {cost}점  /  여백 {free} m²")

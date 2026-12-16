@@ -68,9 +68,9 @@ for x,y in product(SURFACES,BASINS):
     cost,free=land(x,y);desc=f"{SURFACES[x][0]} · {BASINS[y][0]}. 예산 {cost}점, 행사 여백 {free} m²."
     add(edit,"설계 평면",desc+" 포장 또는 정원 배치를 바꾼 뒤 시험할 비를 고르세요.","garden_plan_"+d,
         [("포장 편집","surface_"+d),("배치 편집","basin_"+d),("강우 시험","weather_"+d),("발주 조건","brief_"+d)])
-    add("surface_"+d,"서측 집수 포장","서쪽 두 열의 재료를 정합니다. 일반 포장은 침투 0 L, 투수 포장은 5분에 최대 90 L를 그때 내린 비에서 뺍니다.","garden_surface",
+    add("surface_"+d,"서측 집수 포장",f"서쪽 두 열 전체에서 5분마다 일반 포장은 {SURFACES['n'][1]} L, 투수 포장은 최대 {SURFACES['p'][1]} L가 땅에 스며듭니다. 정원 배치는 그대로입니다.","garden_surface",
         [("일반 포장","edit_n"+y),("투수 포장","edit_p"+y),("선택 유지",edit)])
-    add("basin_"+d,"저류 공간의 자리","동쪽 띠정원은 10 m²에 180 L, 중앙 정원은 25 m²에 400 L를 담습니다. 정원 칸을 늘리면 행사에 쓸 수 있는 평탄면이 줄어듭니다.","garden_basin",
+    add("basin_"+d,"저류 공간의 자리","동쪽 띠정원은 10 m²에 180 L, 중앙 정원은 25 m²에 400 L를 담습니다. 정원을 넓히면 행사 여백이 줄어듭니다. 포장은 그대로입니다.","garden_basin",
         [("동쪽 띠정원","edit_"+x+"s"),("중앙 정원","edit_"+x+"c"),("선택 유지",edit)])
     add("brief_"+d,"두 의뢰의 경계",desc+" 운영팀은 예산 5점 이하·여백 80 m² 이상을 원합니다. 물관리팀은 모형 넘침을 줄이려 합니다. 우선 조건을 골라 설명하세요.","garden_brief",
         [("설계대로",edit),("강우 시험","weather_"+d)])

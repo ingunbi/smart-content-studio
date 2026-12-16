@@ -4,7 +4,7 @@
 
 ## 쪽수에 맞는 프로젝트 열기
 
-1. [WidgetLab-UE5.9.zip](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.3/WidgetLab-UE5.9.zip)의 압축을 모두 풉니다.
+1. [WidgetLab-UE5.9.zip](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.4/WidgetLab-UE5.9.zip)의 압축을 모두 풉니다.
 2. `WidgetLab` 안에서 아래 표의 폴더를 골라 `BookLab.uproject`를 Unreal Engine 5.9로 엽니다. 예를 들어 47쪽은 `WidgetLab/P047/BookLab.uproject`입니다.
 3. 열린 맵 이름을 확인하고 **Play**를 누릅니다. 다른 맵이 열렸다면 콘텐츠 브라우저의 **Content → Studio**에서 표에 적힌 맵을 더블클릭하세요.
 
@@ -19,6 +19,8 @@
 
 처음부터 만들 때는 빈 프로젝트 `BookLab`을 쓰고 완성 예제는 복사해서 엽니다. 24쪽의 시작점은 21쪽까지 만든 프로젝트 또는 `P021` 사본입니다. 44쪽의 시작점은 24쪽 실습을 마친 프로젝트 또는 `P024` 사본입니다.
 
+**45쪽에서 지도 위에 ‘봉투 앞면’이 보이면** 버튼이 가려지지 않는지만 확인하세요. 47쪽의 배열과 ShowRow를 연결해야 지도와 제목이 함께 바뀝니다. 85쪽은 `P047` 사본에서 시작합니다. `P086`에 있는 `L_Exercise`와 `WBP_RobotLab`은 이미 완성된 예제입니다.
+
 **224쪽에서 P175를 이어 쓸 때**는 빈 레벨을 만들고 `L_Dispatch`로 저장합니다. 이 레벨에서 **Window → World Settings → GameMode Override**를 `GameModeBase`로 지정하고 저장하세요. Play에서 지도와 숫자가 겹치면 지금 열린 레벨과 이 설정을 확인합니다. 기존 `L_Exercise`의 빛 위젯은 그대로 둡니다. 완성 예제 `P225`는 위 표대로 바로 실행하세요.
 
 ## 직접 만든 위젯과 비교하기
@@ -28,11 +30,31 @@
 - **19~21쪽** · Canvas Panel 안에 Vertical Box를 놓습니다. 앵커는 중앙, Alignment는 `(0.5, 0.5)`, Position은 `(0, 0)`으로 두고 Size To Content를 켭니다. `TitleText`의 표시 문구는 ‘첫 판독’입니다. 컨트롤러 그래프의 빈 곳에서 Self를 검색하고 파란 핀을 Create Widget의 Owning Player에 연결하세요. Set Studio에 저장한 위젯은 Get Studio로 꺼냅니다. 화면이 비면 `BP_StudioController`에서 `Studio` 참조가 **Add to Viewport → Target**에 연결됐는지 보세요. 클릭 결과를 놓치면 Output Log에서 ‘버튼 연결 성공’을 찾으세요.
 - **24쪽** · Graph → My Blueprint에서 Variables 옆 +로 Titles(Text)와 Next1(Integer)을 만들고 형식을 각각 Array로 바꿉니다. Functions 옆 +로 ShowRow를 만들고 Inputs에 정수 Row를 추가합니다. 제목이 그대로라면 `ShowRow`의 흰 실행선을 따라가세요. **Branch의 True → Set CurrentRow → Set Text** 순입니다. In Range (Integer)는 0과 2를 모두 포함합니다. `Select1`에서는 `Next1[CurrentRow]`를 다음 행 번호로 넘깁니다.
 - **44~47쪽** · 지도에 버튼이 가려지면 Vertical Box에서 Size To Content를 끕니다. 앵커를 가로·세로로 늘리고 Alignment는 `(0, 0)`, 네 방향 여백은 각각 32로 둡니다. 제목·설명·버튼은 Auto, Scale Box만 Fill 1로 두고 Stretch는 Scale To Fit을 고릅니다. `MapImage`의 **Brush → Image**에 원도를 지정합니다. 두 장만 쓰므로 `ShowRow`의 Max는 1입니다.
-- **85~86쪽과 175쪽** · 지도 프로젝트를 이어 써서 지도가 겹치면 `L_Exercise`에서만 **World Settings → GameMode Override**를 `GameModeBase`로 지정합니다. 레벨 블루프린트의 **Create Widget → Class**는 로봇 실습에서 `WBP_RobotLab`, 빛 실습에서 `WBP_LightLab`입니다. 두 Set Text의 Target에는 글자와 색상값을 표시할 Text Block을 각각 잇고, Set Brush from Texture의 Target에는 Image를 잇습니다. A는 110, B는 111입니다. 빛 그림은 **Set Brush from Texture → Match Size**를 켭니다. 버튼 글자가 희미하면 두 버튼 안의 Text Block을 각각 골라 **Color and Opacity**를 짙은 색으로 지정합니다.
+- **85~86쪽** · 지도와 로봇이 겹치면 `L_Exercise`에서만 **World Settings → GameMode Override → GameModeBase**를 지정합니다. 레벨 블루프린트의 **Create Widget → Class**는 `WBP_RobotLab`입니다.
+
+### 두 빛을 바꾸는 위젯
+
+175쪽을 직접 만들 때는 `P086`을 복사하세요. 완성본은 `P175`에서 확인합니다. 두 프로젝트를 동시에 열었다면 폴더 이름부터 확인하세요.
+
+1. `Content/Studio`에 **User Widget**을 부모로 하는 `WBP_LightLab`을 만듭니다. Vertical Box에 Text Block 둘(`Letter`, `RGB`), Scale Box, 버튼 둘(`Choose1`, `Choose2`)을 넣습니다. 각 버튼 안의 Text Block에 **B 보기**, **A 보기**를 쓰고 글씨색을 짙게 지정합니다.
+2. Scale Box는 **Fill 1**, **Scale To Fit**으로 두고 안에 Image(`LightDiagram`)를 넣습니다. 위쪽 글 두 개와 Image의 **Is Variable**을 켭니다. `SmartStudio/Works/light/assets`의 `light-edit-110.png`와 `light-edit-111.png`를 콘텐츠 브라우저로 가져옵니다.
+3. **Graph → 내 블루프린트 → 변수 +**에서 Boolean `bShowB`를 만들고 Compile을 누릅니다. 기본값은 꺼 둡니다. **함수 +**로 입력 없는 `DisplayBoard`를 만듭니다. 함수의 흰 실행 핀을 Branch로, `bShowB`의 Get을 Condition으로 잇습니다. 그래프에는 **Show B**로 보일 수 있습니다.
+4. 두 갈래 모두 **Set Text → Set Text → Set Brush from Texture** 순서입니다. Target은 각각 `Letter`, `RGB`, `LightDiagram`입니다. 마지막 노드의 **Match Size**를 켭니다.
+
+| Branch | 첫 글 | 둘째 글 | Texture |
+| --- | --- | --- | --- |
+| False | A | #C7734B | light-edit-110 |
+| True | B | #C9B2CB | light-edit-111 |
+
+[실제 DisplayBoard 함수 확대](Figures/DisplayBoard.png)
+
+5. EventGraph에서 **Event Construct → Display Board**를 잇습니다. **B 보기**의 OnClicked에서 `bShowB`를 참으로, **A 보기**에서는 거짓으로 설정합니다. 두 실행선은 각각 Display Board 호출로 끝납니다. [버튼과 함수 연결 확대](Figures/LightButtons.png)
+6. Compile과 Save를 누릅니다. `L_Exercise`의 레벨 블루프린트에서 **Create Widget → Class**를 `WBP_LightLab`으로 바꿉니다. GameModeBase를 유지하고 다시 Compile과 Save를 누르세요. Play에서 **B 보기 → A 보기**를 누르면 A → B → A 순서로 글과 그림이 함께 바뀝니다.
+
 
 ## 여섯 작품을 열거나 원자료를 고칠 때
 
-[5.8.4용 제작 파일](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.3/SmartStudio-UE5.8-Source.zip)과 [5.9용 제작 파일](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.3/SmartStudio-UE5.9-Source.zip) 중 설치된 엔진에 맞는 파일을 받습니다. 별도 폴더에 풀고 `SmartStudio/SmartStudio.uproject`를 엽니다. 5.8.4에서는 아래 표의 277쪽 절차를 처음 한 번 실행해 교정된 문구를 불러옵니다. **Content → Studio → L_Studio → Play**로 들어가면 여섯 작품의 선택 화면이 뜹니다. `BookLab`에도 같은 이름의 맵이 있으니 작품 목록이 보이지 않을 때는 프로젝트 이름부터 확인하세요.
+[5.8.4용 제작 파일](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.4/SmartStudio-UE5.8-Source.zip)과 [5.9용 제작 파일](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.4/SmartStudio-UE5.9-Source.zip) 중 설치된 엔진에 맞는 파일을 받습니다. 별도 폴더에 풀고 `SmartStudio/SmartStudio.uproject`를 엽니다. 5.8.4에서는 아래 표의 277쪽 절차를 처음 한 번 실행해 교정된 문구를 불러옵니다. **Content → Studio → L_Studio → Play**로 들어가면 여섯 작품의 선택 화면이 뜹니다. `BookLab`에도 같은 이름의 맵이 있으니 작품 목록이 보이지 않을 때는 프로젝트 이름부터 확인하세요.
 
 | 쪽 | SmartStudio에서 확인할 내용 |
 | --- | --- |

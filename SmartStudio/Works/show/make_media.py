@@ -135,7 +135,12 @@ def board(title,sub=None):
 
 def pic(im,n,l,box):
     x,y,w,h=box
-    im.paste(frames[n,l].resize((w,h),Image.Resampling.LANCZOS),(x,y))
+    # Keep the whole 16:9 frame, including the floor. Whole units avoid
+    # distorting even the small thumbnails in the cue sheets.
+    unit=min(w//16,h//9)
+    width,height=16*unit,9*unit
+    thumb=frames[n,l].resize((width,height),Image.Resampling.LANCZOS)
+    im.paste(thumb,(x+(w-width)//2,y+(h-height)//2))
 
 
 def band(d,x,y,title,ink=TEAL):txt(d,(x,y),title,28,ink,True)
@@ -143,9 +148,9 @@ def band(d,x,y,title,ink=TEAL):txt(d,(x,y),title,28,ink,True)
 
 im,d=board("야간 개관 연출실","세 컷을 엮는 12초 상영")
 for i,n in enumerate(NAMES):
-    pic(im,n,"b",(48+401*i,183,379,319))
-    band(d,55+401*i,530,NAMES[n])
-    txt(d,(55+401*i,584),["입장의 흔적","손이 지나간 자리","남겨 둔 빛"][i],29)
+    pic(im,n,"b",(48+401*i,219,379,207))
+    txt(d,(54+401*i,465),NAMES[n],39,TEAL,True)
+    txt(d,(54+401*i,544),["입장의 흔적","손이 지나간 자리","남겨 둔 빛"][i],30)
 save(im,"foyer")
 im,d=board("상영 소재","같은 세 컷에서 시선과 소리의 순서가 달라진다")
 for i,n in enumerate(NAMES):
@@ -158,7 +163,7 @@ for j,(k,route) in enumerate(ORDER.items()):
     y=184+j*242
     txt(d,(53,y+62),"문턱부터" if k=="f" else "창부터",31,TEAL,True)
     for i,n in enumerate(route):
-        xx=240+i*326;pic(im,n,"b",(xx,y,293,150)); band(d,xx,y+165,NAMES[n])
+        xx=240+i*326;pic(im,n,"b",(xx,y,288,162)); band(d,xx,y+176,NAMES[n])
 save(im,"order")
 im,d=board("두 조명에서 찾아볼 것","부조의 홈, 받침대 모서리, 뒤쪽 벽의 경계")
 for i,l in enumerate(LIGHT):
