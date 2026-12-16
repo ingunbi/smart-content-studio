@@ -1,7 +1,7 @@
 스마트 콘텐츠 제작실 · 제작 프로젝트
 김인권 / 아이스큐브랩
 
-이 파일은 Unreal Engine 5.8.4용입니다. SmartStudio.uproject를 열고 먼저 아래 가져오기를 한 번 실행해 지도와 배차의 문구를 갱신하세요. UE 5.9를 쓰면 v1.0.1의 SmartStudio-UE5.9-Source.zip을 별도 폴더에 풀어 사용하세요. Content/Studio/L_Studio 맵에서 Play하면 실행본과 같은 작품 목록이 열립니다. 숫자 1~4 또는 마우스로 선택하고, H로 작품 목록을 엽니다. 응용 제작실은 목록의 네 번째 선택지입니다. 왼쪽 자료판 아래의 확대 버튼은 정지 장면에서 쓸 수 있습니다. 결과를 보관하려면 작품을 떠나기 전에 화면을 캡처하세요.
+이 파일은 Unreal Engine 5.8.4용입니다. SmartStudio.uproject를 열고 먼저 아래 가져오기를 한 번 실행해 지도·사진·배차의 문구를 갱신하세요. UE 5.9를 쓰면 v1.0.2의 SmartStudio-UE5.9-Source.zip을 별도 폴더에 풀어 사용하세요. Content/Studio/L_Studio 맵에서 Play하면 실행본과 같은 작품 목록이 열립니다. 숫자 1~4 또는 마우스로 선택하고, H로 작품 목록을 엽니다. 응용 제작실은 목록의 네 번째 선택지입니다. 왼쪽 자료판 아래의 확대 버튼은 정지 장면에서 쓸 수 있습니다. 결과를 보관하려면 작품을 떠나기 전에 화면을 캡처하세요.
 
 Content/Studio 아래의 WBP_Studio는 자료판과 선택, 타이머, 소리를 담당합니다. BP_StudioController는 숫자 키와 위젯 소유를, BP_StudioMode는 플레이어 컨트롤러의 선택을 맡습니다. Works 아래 여섯 폴더의 project.py에는 작품별 장면과 입력 경로가 들어 있습니다. 그림과 소리 원본은 각 폴더의 assets에 있습니다. PNG와 WAV를 그대로 편집해도 됩니다. 선택 사항인 이미지 생성 스크립트를 실행할 때는 별도의 일반 Python 환경에 Pillow와 NumPy를 설치하세요. 글꼴에 따라 자리와 모양이 조금 달라질 수 있습니다.
 
@@ -10,6 +10,11 @@ py "C:/StudioCourse/SmartStudio/Tools/RebuildExhibits.py"
 편집기는 그림과 소리를 가져오고 카탈로그와 WBP_Studio 기본값을 저장합니다. Tools/catalog.json은 이 과정의 결과입니다. 이 파일만 고치면 다음 가져오기에서 덮어씁니다. 가져오기 전에 일반 Python 터미널에서 python Tools/CheckExhibits.py를 실행하면 목적지와 예제 경로를 검사할 수 있습니다. 기본 프로젝트의 검사 결과는 422개 장면, 23개 경로, 전환 273회입니다. 가져오기 완료 로그는 STUDIO imported 422 scenes and 273 media assets입니다.
 
 71쪽 전표를 추가하면 장면이 426개가 됩니다. 4번을 눌렀을 때 ledger가 먼저 열리는지 보세요. 271쪽 강우는 5분씩 네 칸을 0 이상의 정수로 채우고 합계 12 mm를 유지합니다.
+
+Play에서 물길 기록관 → 의뢰서 읽기 → 두 지점 보기 → 지도 펼치기를 눌러 “북안의 원(○)”으로 설명이 시작하는지 확인합니다. 150쪽 검인대 코드는 한 번만 추가하세요.
+165·182·185쪽 예제는 Works/light에서 각각 python encode_channel.py, python points.py, python crop.py로 실행합니다. 빛 세기나 잉크를 바꿀 때는 같은 위치에서 python make_assets.py로 그림을 다시 만드세요.
+배차 기본값을 검사한 뒤 230쪽 임시 검사 전체를 지우고 228쪽 반납 코드는 남기세요. 인수 시각을 바꿨다면 Works/dispatch에서 python art.py를 실행합니다.
+강우를 바꾸면 Works/garden에서 python make_media.py를 실행하세요. 266쪽 잔류수 실험을 연결했다면 python after_rain_lab.py도 실행합니다. 도판의 입력 기록은 생성기가 갱신합니다. 다시 검사한 뒤 에디터로 가져오세요.
 
 Windows 실행본을 갱신하려면 Save All, Windows 패키징, 새 출력 폴더 선택 순으로 진행합니다. 묶어서 전달할 때는 SmartStudio.exe와 Engine·SmartStudio 폴더를 함께 압축하세요. 글꼴 고지는 ThirdPartyNotices에 들어 있습니다.
 

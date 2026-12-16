@@ -117,3 +117,6 @@ def make(name,kind,args):
 
 if __name__=="__main__":
     for name,(kind,args) in ART.items():make(name,kind,args)
+    import runpy, project
+    helper = runpy.run_path(str(OUT.parents[2]/"Tools"/"PlateInputs.py"))
+    helper["record"](OUT, "dispatch", vars(project))

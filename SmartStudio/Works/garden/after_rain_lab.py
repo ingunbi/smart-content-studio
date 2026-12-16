@@ -81,3 +81,5 @@ if __name__ == "__main__":
     draw_plates(values, HERE/"assets")
     for k,r in values.items():
         print(k, r)
+    helper = runpy.run_path(str(HERE.parents[1]/"Tools"/"PlateInputs.py"))
+    helper["record"](HERE/"assets", "after_rain", values)

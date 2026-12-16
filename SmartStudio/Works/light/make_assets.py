@@ -101,3 +101,6 @@ def plates():
     footer(d,'도형 가장자리의 색이나 글자 테두리의 안티앨리어싱 픽셀은 이 측정에 쓰지 않는다.');render(im,'measure')
 if __name__=='__main__':
     OUT.mkdir(parents=True,exist_ok=True);edits();plates()
+    import runpy, project
+    helper = runpy.run_path(str(OUT.parents[2]/"Tools"/"PlateInputs.py"))
+    helper["record"](OUT, "light", vars(project))

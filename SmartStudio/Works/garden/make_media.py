@@ -129,3 +129,6 @@ for x,y in product(SURFACES,BASINS):
         for i,(label,v) in enumerate(labels):
             yy=210+i*77;t(d,502,yy,label,26);t(d,850,yy,f"{v} L",32,OVER if label=="넘침" else WATER,True);line(d,495,yy+51,1212)
         t(d,499,619,f"20분간 총유출  {total['out']} L",29,GREEN,True);save(im,"hand_"+k)
+import runpy, project
+helper = runpy.run_path(str(OUT.parents[2]/"Tools"/"PlateInputs.py"))
+helper["record"](OUT, "garden", vars(project))
