@@ -4,7 +4,7 @@
 
 ## 쪽수에 맞는 프로젝트 열기
 
-1. [WidgetLab-UE5.9.zip](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.5/WidgetLab-UE5.9.zip)의 압축을 모두 풉니다.
+1. [WidgetLab-UE5.9.zip](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.6/WidgetLab-UE5.9.zip)의 압축을 모두 풉니다.
 2. `WidgetLab` 안에서 아래 표의 폴더를 골라 `BookLab.uproject`를 Unreal Engine 5.9로 엽니다. 예를 들어 47쪽은 `WidgetLab/P047/BookLab.uproject`입니다.
 3. 열린 맵 이름을 확인하고 **Play**를 누릅니다. 다른 맵이 열렸다면 콘텐츠 브라우저의 **Content → Studio**에서 표에 적힌 맵을 더블클릭하세요.
 
@@ -17,7 +17,16 @@
 | 175쪽 · 두 빛 비교 | `P175` | `L_Exercise` | **B 보기 → A 보기**를 누릅니다. 중앙색이 A `#C7734B` → B `#C9B2CB` → A `#C7734B`로 바뀝니다. |
 | 224~225쪽 · 배차 시간 | `P225` | `L_Exercise` | **Play**를 누르면 `39 42 0 0 8`이 뜹니다. 아래의 다섯 핀 그림과 비교하세요. |
 
-처음부터 만들 때는 빈 프로젝트 `BookLab`을 쓰고 완성 예제는 복사해서 엽니다. 24쪽의 시작점은 21쪽까지 만든 프로젝트 또는 `P021` 사본입니다. 44쪽의 시작점은 24쪽 실습을 마친 프로젝트 또는 `P024` 사본입니다.
+19~21쪽과 24쪽의 두 프로젝트는 UE 5.9의 빈 블루프린트 프로젝트에서 차례로 만들어 저장했습니다. **각 사본을 열 때는 폴더 이름을 확인하세요.** 파일 이름은 모두 `BookLab.uproject`입니다.
+
+| 지금 하고 싶은 일 | 열 프로젝트 |
+| --- | --- |
+| 21쪽의 첫 클릭 확인 | `WidgetLab/P021/BookLab.uproject` |
+| 22~23쪽 인화 뒤집기와 제목 수정 | 별도 제작 파일의 `SmartStudio/SmartStudio.uproject` |
+| 24쪽을 직접 만들기 | 21쪽에 만든 프로젝트 또는 `P021`을 복사한 작업 폴더 |
+| 24쪽의 완성 결과 비교 | `WidgetLab/P024/BookLab.uproject` |
+| 25쪽의 Keys 확인 | 다시 `SmartStudio/SmartStudio.uproject` |
+| 44쪽부터 지도 넣기 | 24쪽을 끝낸 프로젝트 또는 `P024` 사본 |
 
 **45쪽에서 지도 위에 ‘봉투 앞면’이 보이면** 버튼이 가려지지 않는지만 확인하세요. 47쪽의 배열과 ShowRow를 연결해야 지도와 제목이 함께 바뀝니다. 85쪽은 `P047` 사본에서 시작합니다. `P086`에 있는 `L_Exercise`와 `WBP_RobotLab`은 이미 완성된 예제입니다.
 
@@ -27,9 +36,11 @@
 
 **Play를 멈춘 뒤** 완성 예제의 설정을 확인하세요. `P021`·`P024`·`P047`의 위젯은 **Content → Studio → WBP_Studio**에 있습니다.
 
-- **19~21쪽** · Canvas Panel 안에 Vertical Box를 놓습니다. 앵커는 중앙, Alignment는 `(0.5, 0.5)`, Position은 `(0, 0)`으로 두고 Size To Content를 켭니다. `TitleText`의 표시 문구는 ‘첫 판독’입니다. 컨트롤러 그래프의 빈 곳에서 Self를 검색하고 파란 핀을 Create Widget의 Owning Player에 연결하세요. Set Studio에 저장한 위젯은 Get Studio로 꺼냅니다. 화면이 비면 `BP_StudioController`에서 `Studio` 참조가 **Add to Viewport → Target**에 연결됐는지 보세요. 클릭 결과를 놓치면 Output Log에서 ‘버튼 연결 성공’을 찾으세요.
-- **24쪽** · Graph → My Blueprint에서 Variables 옆 +로 Titles(Text)와 Next1(Integer)을 만들고 형식을 각각 Array로 바꿉니다. Functions 옆 +로 ShowRow를 만들고 Inputs에 정수 Row를 추가합니다. 제목이 그대로라면 `ShowRow`의 흰 실행선을 따라가세요. **Branch의 True → Set CurrentRow → Set Text** 순입니다. In Range (Integer)는 0과 2를 모두 포함합니다. `Select1`에서는 `Next1[CurrentRow]`를 다음 행 번호로 넘깁니다.
-- **44~47쪽** · 지도에 버튼이 가려지면 Vertical Box에서 Size To Content를 끕니다. 앵커를 가로·세로로 늘리고 Alignment는 `(0, 0)`, 네 방향 여백은 각각 32로 둡니다. 제목·설명·버튼은 Auto, Scale Box만 Fill 1로 두고 Stretch는 Scale To Fit을 고릅니다. `MapImage`의 **Brush → Image**에 원도를 지정합니다. 두 장만 쓰므로 `ShowRow`의 Max는 1입니다.
+- **19쪽** · [맵과 모드 설정](Figures/MapsModes.png)에서 기본 게임 모드는 `BP_StudioMode`, 에디터 시작 맵과 게임 기본 맵은 모두 `L_Studio`입니다. 위젯을 만들기 전에는 검은 화면이 정상입니다.
+- **20쪽** · [디자이너 계층](Figures/WidgetTree.png)에서 Canvas Panel 안에 Vertical Box를 놓습니다. 앵커를 가운데에 두고 Alignment는 `(0.5, 0.5)`, Position은 `(0, 0)`으로 맞춥니다. Size To Content를 켜고 `TitleText`와 `StartButton`의 **변수 여부**를 켭니다. `StartLabel`은 버튼 안에 둡니다.
+- **21쪽** · [BP_StudioController 전체 연결](Figures/ControllerPins.png)에서 **Set Studio의 파란 출력 → Add to Viewport의 Target**을 확인하세요. Create Widget의 Owning Player와 Set Input Mode Game and UI의 Player Controller에는 각각 Self를 잇습니다. WBP_Studio의 디자이너에서 `StartButton`을 고르고 **클릭 시** 옆 +를 누릅니다. [On Clicked → Print String 설정](Figures/StartClick.png)을 따라 연결하고 컴파일한 뒤 저장하세요. [버튼 연결 성공 화면](Figures/ButtonSuccess.png)을 놓쳤다면 Output Log에서 같은 문구를 찾습니다.
+- **24쪽** · Graph의 My Blueprint → Variables 옆 +로 `CurrentRow`(Integer, 기본 0), `Titles`(Text), `Next1`(Integer)을 만듭니다. 뒤의 두 변수만 Array로 바꾸고 Compile을 누른 뒤 기본값에 세 칸씩 추가합니다. 아래에서 각 행의 제목과 다음 행 번호를 확인하세요.
+- **44~47쪽** · P047의 FrameCanvas는 Canvas Panel, ReadingColumn은 Vertical Box입니다. P024에서 쓰던 이름은 바꾸지 않아도 됩니다. 지도에 버튼이 가려지면 Vertical Box에서 Size To Content를 끕니다. 앵커를 가로·세로로 늘리고 Alignment는 (0, 0), 네 방향 여백은 각각 32로 둡니다. 제목·설명·버튼은 Auto, Scale Box만 Fill 1로 두고 Stretch는 Scale To Fit을 고릅니다. `MapImage`의 **Brush → Image**에 원도를 지정합니다. 두 장만 쓰므로 `ShowRow`의 Max는 1입니다.
 - **85~86쪽** · 지도와 로봇이 겹치면 `L_Exercise`에서만 **World Settings → GameMode Override → GameModeBase**를 지정합니다. 레벨 블루프린트의 **Create Widget → Class**는 `WBP_RobotLab`입니다.
 
 ### 두 빛을 바꾸는 위젯
@@ -54,11 +65,12 @@
 
 ## 여섯 작품을 열거나 원자료를 고칠 때
 
-[SmartStudio-UE5.9-Source.zip](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.5/SmartStudio-UE5.9-Source.zip)을 별도 폴더에 풀고 `SmartStudio/SmartStudio.uproject`를 엽니다. **Content → Studio → L_Studio → Play**에서 작품 목록을 확인하세요. `BookLab`에도 같은 이름의 맵이 있습니다. 목록이 보이지 않으면 프로젝트 이름을 확인하세요. `Works`를 고친 뒤에만 281쪽 검사와 277쪽 가져오기를 차례로 실행합니다.
+[SmartStudio-UE5.9-Source.zip](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.6/SmartStudio-UE5.9-Source.zip)을 별도 폴더에 풀고 `SmartStudio/SmartStudio.uproject`를 엽니다. **Content → Studio → L_Studio → Play**에서 작품 목록을 확인하세요. `BookLab`에도 같은 이름의 맵이 있습니다. 목록이 보이지 않으면 프로젝트 이름을 확인하세요. `Works`를 고친 뒤에만 281쪽 검사와 277쪽 가져오기를 차례로 실행합니다.
 
 | 쪽 | SmartStudio에서 확인할 내용 |
 | --- | --- |
-| 22~23쪽 | **물길 기록관 → 자료 서랍 열기 → P-07 사진 → P-07을 첫 근거로**를 누릅니다. 앞면 사진은 그대로이고 1번 버튼이 ‘인화 뒤집기’에서 ‘지도를 곁들임’으로 바뀝니다. 제목 수정은 `Works/archive/project.py`의 `desk`에서 합니다. |
+| 22쪽 | **물길 기록관 → 자료 서랍 열기 → P-07 사진 → 인화 뒤집기 → 자료 크게 보기**를 고릅니다. 숫자 1을 눌러도 뒷면이 그대로입니다. **자료 닫기** 후 다시 1을 눌러 앞면으로 돌아옵니다. |
+| 23쪽 | 앞면에서 4번 **P-07을 첫 근거로**를 누르면 1번이 ‘인화 뒤집기’에서 ‘지도를 곁들임’으로 바뀝니다. Play를 멈추고 `Works/archive/project.py`의 `desk`에서 제목에만 ‘(시험)’을 붙입니다. 277쪽대로 검사하고 가져온 뒤 제목과 1번의 목적지를 확인하세요. 표식을 지운 뒤에도 검사와 가져오기를 반복합니다. |
 | 45~48쪽 | **물길 기록관 → 자료 서랍 열기 → M-12 지도**에서 **자료 크게 보기 → 자료 닫기**를 누릅니다. 1번은 원도에서 ‘1984년 덧표 비교’, 사본에서 ‘원도 다시 보기’입니다. |
 | 83쪽·87쪽 | **운반 로봇 정비소 → 청색 시료 17**을 엽니다. 88~92쪽 순서로 빈 차 시험을 마치고 **17번 시료 적재**를 누릅니다. ‘시료 17 · 차체에 고정’에서 키보드 윗줄의 2·3·4는 화면을 바꾸지 않고 1을 누르면 운반이 시작됩니다. |
 | 175쪽 | 직접 고친 값을 계산할 때는 `SmartStudio/Works/light`에서 `python check_mix.py`를 실행합니다. 두 버튼으로 색을 비교할 때는 위 표의 `P175`를 엽니다. |
@@ -71,11 +83,17 @@
 
 ### 24쪽 · 화면에 제목 쓰기
 
-`ShowRow`에서 `Row`를 0~2로 검사합니다. 흰 선을 **Branch → True → Set CurrentRow → Set Text** 순서로 잇습니다. 마지막 선이 빠지면 번호가 바뀌어도 제목은 그대로 남습니다.
+| CurrentRow | Titles | Next1 |
+| --- | --- | --- |
+| 0 | [봉투 앞면](Figures/Row0.png) | 1 |
+| 1 | [봉투 뒷면](Figures/Row1.png) | 2 |
+| 2 | [표찰 초안](Figures/Row2.png) | 0 |
+
+Functions 옆 +로 `ShowRow`를 만들고 정수 입력 `Row`를 추가합니다. In Range (Integer)는 0과 2를 모두 포함합니다. 흰 실행선은 **ShowRow → Branch**, 이어서 **True → Set CurrentRow → Set Text** 순입니다. 마지막 선이 빠지면 행 번호가 바뀌어도 제목은 ‘첫 판독’에 머뭅니다.
 
 ![ShowRow의 In Range와 Branch부터 Set Text까지](Figures/ShowRow.png)
 
-`Select1`에서는 `Next1`의 Get에 `CurrentRow`를 Index로 넣습니다. Get의 출력을 **Show Row → Row**에 연결합니다. 왼쪽 My Blueprint에서 EventGraph를 다시 엽니다. 첫 화면은 **Event Construct → Show Row**에서 0으로 열고 **OnClicked → Select1**으로 연결하세요.
+`Select1`에서 `Next1`의 Get에 `CurrentRow`를 Index로 넣고 출력을 **Show Row → Row**에 잇습니다. EventGraph에서 **Event Construct → Show Row(0)**을 연결하세요. 21쪽의 Print String을 떼고 **On Clicked (StartButton) → Select1**을 잇습니다. 컴파일하고 저장한 뒤 Play에서 버튼을 세 번 누르세요. 세 번째에 ‘봉투 앞면’이 다시 뜹니다.
 
 ![Select1 시작과 Show Row를 잇는 흰 선, Next1과 CurrentRow를 받는 Get](Figures/Select1.png)
 

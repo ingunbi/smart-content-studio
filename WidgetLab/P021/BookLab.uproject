@@ -1,13 +1,16 @@
 {
   "FileVersion": 3,
   "EngineAssociation": "5.9",
-  "Category": "Education",
-  "Description": "Widget Lab P021",
+  "Category": "",
+  "Description": "",
   "Modules": [],
   "Plugins": [
     {
-      "Name": "AndroidFileServer",
-      "Enabled": false
+      "Name": "ModelingToolsEditorMode",
+      "Enabled": true,
+      "TargetAllowList": [
+        "Editor"
+      ]
     }
   ]
 }

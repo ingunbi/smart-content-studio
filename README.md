@@ -4,13 +4,13 @@
 
 ## 필요한 파일 하나부터 받기
 
-[수정 실습 자료 v1.0.5](https://github.com/ingunbi/smart-content-studio/releases/tag/v1.0.5) · [파일별 SHA-256](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.5/SHA256SUMS.txt) · [이전 자료 보관함](https://github.com/ingunbi/smart-content-studio/releases/tag/v1.0.0)
+[수정 실습 자료 v1.0.6](https://github.com/ingunbi/smart-content-studio/releases/tag/v1.0.6) · [파일별 SHA-256](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.6/SHA256SUMS.txt) · [이전 자료 보관함](https://github.com/ingunbi/smart-content-studio/releases/tag/v1.0.0)
 
 | 원하는 작업 | 내려받을 ZIP | 압축을 푼 뒤 열 파일 |
 | --- | --- | --- |
-| 에디터 없이 체험하기 | [Windows x64 실행본](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.5/SmartStudio-Windows-x64.zip) | `Windows/SmartStudio.exe` |
-| UE 5.9에서 여섯 작품 고치기 | [SmartStudio 5.9 제작 프로젝트](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.5/SmartStudio-UE5.9-Source.zip) | `SmartStudio/SmartStudio.uproject` · 바로 Play |
-| 직접 만든 버튼과 핀을 비교하기 | [WidgetLab 5.9 완성 예제](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.5/WidgetLab-UE5.9.zip) | `WidgetLab/P021/BookLab.uproject` |
+| 에디터 없이 체험하기 | [Windows x64 실행본](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.6/SmartStudio-Windows-x64.zip) | `Windows/SmartStudio.exe` |
+| UE 5.9에서 여섯 작품 고치기 | [SmartStudio 5.9 제작 프로젝트](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.6/SmartStudio-UE5.9-Source.zip) | `SmartStudio/SmartStudio.uproject` · 바로 Play |
+| 19~24쪽 첫 버튼과 세 행 전환, 지도·빛·배차 예제 | [WidgetLab 5.9 완성 예제](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.6/WidgetLab-UE5.9.zip) | `WidgetLab/P021/BookLab.uproject` 또는 `WidgetLab/P024/BookLab.uproject` |
 
 각 ZIP을 **서로 다른 폴더**에 풀고 실습할 폴더를 한 벌 더 복사하세요. 이 저장소의 `SmartStudio`와 `WidgetLab`은 모두 **Unreal Engine 5.9**용입니다. `Source code`에는 Windows 실행본이 없습니다.
 
@@ -20,7 +20,9 @@
 
 [쪽별 안내와 문제 해결](WidgetLab/README.md) · [핀 연결과 설정 확대 그림](WidgetLab/Figures)
 
-- **19~25쪽** · 처음부터 만들 때는 빈 프로젝트 `BookLab`을 만듭니다. 21쪽의 완성 예제 `P021`에서 Play → 판독 시작을 눌러 ‘버튼 연결 성공’을 확인하세요. 22~23쪽은 `SmartStudio`에서 진행하고 24쪽은 다시 직접 만든 `BookLab`이나 `P021`의 사본에서 이어 갑니다. 제목이 바뀌는 결과는 `P024`와 비교합니다.
+- **19~21쪽** · 처음부터 만들 때는 빈 프로젝트 `BookLab`을 만듭니다. 첫 버튼을 비교하려면 [P021](WidgetLab/P021)에서 `BookLab.uproject`를 열고 **Play → 판독 시작**을 누르세요. 왼쪽 위에 ‘버튼 연결 성공’이 뜹니다.
+- **22~23쪽** · `SmartStudio/SmartStudio.uproject`로 바꿔 물길 기록관을 엽니다. 맵 이름은 두 프로젝트 모두 `L_Studio`입니다. 창 제목으로 구별하세요.
+- **24쪽** · 직접 만든 `BookLab` 또는 `P021` 사본에서 이어 갑니다. [P024](WidgetLab/P024)는 완성본입니다. **판독 시작**을 세 번 누르면 봉투 앞면 → 봉투 뒷면 → 표찰 초안 → 봉투 앞면 순서로 돌아옵니다. 25쪽에서는 다시 `SmartStudio`를 엽니다.
 - **44~47쪽, 85~86쪽, 175쪽** · 각각 `P047`, `P086`, `P175`에서 지도 전환과 목적지 선택, 빛 혼합을 확인합니다. 책에서 `SmartStudio`를 쓰는 단계와 헷갈릴 때는 맵 이름보다 프로젝트 파일 이름을 보세요.
 - **224~225쪽** · 완성 예제 `P225`에서는 그대로 Play를 누릅니다. `P175`를 이어 쓴다면 새 빈 레벨 `L_Dispatch`에서만 **World Settings → GameMode Override → GameModeBase**로 바꾸고 저장합니다. 지도와 숫자가 겹치지 않는지 봅니다. 화면 왼쪽 위의 숫자를 놓치면 Output Log에서 `39 42 0 0 8`을 찾으세요. [레벨 블루프린트에서 다섯 핀 연결 보기](WidgetLab/Figures/EvaluateStop.png)
 - 에디터 없이 핀을 확인하려면 `WidgetLab/Figures`에서 PNG를 열어 확대하세요.
