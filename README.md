@@ -4,17 +4,19 @@
 
 ## 필요한 파일 하나부터 받기
 
-[수정 실습 자료 v1.0.6](https://github.com/ingunbi/smart-content-studio/releases/tag/v1.0.6) · [파일별 SHA-256](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.6/SHA256SUMS.txt) · [이전 자료 보관함](https://github.com/ingunbi/smart-content-studio/releases/tag/v1.0.0)
+[수정 실습 자료 v1.0.7](https://github.com/ingunbi/smart-content-studio/releases/tag/v1.0.7) · [파일별 SHA-256](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.7/SHA256SUMS.txt) · [이전 자료 보관함](https://github.com/ingunbi/smart-content-studio/releases/tag/v1.0.0)
 
 | 원하는 작업 | 내려받을 ZIP | 압축을 푼 뒤 열 파일 |
 | --- | --- | --- |
-| 에디터 없이 체험하기 | [Windows x64 실행본](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.6/SmartStudio-Windows-x64.zip) | `Windows/SmartStudio.exe` |
-| UE 5.9에서 여섯 작품 고치기 | [SmartStudio 5.9 제작 프로젝트](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.6/SmartStudio-UE5.9-Source.zip) | `SmartStudio/SmartStudio.uproject` · 바로 Play |
-| 19~24쪽 첫 버튼과 세 행 전환, 지도·빛·배차 예제 | [WidgetLab 5.9 완성 예제](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.6/WidgetLab-UE5.9.zip) | `WidgetLab/P021/BookLab.uproject` 또는 `WidgetLab/P024/BookLab.uproject` |
+| 에디터 없이 체험하기 | [Windows x64 실행본](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.7/SmartStudio-Windows-x64.zip) | `Windows/SmartStudio.exe` |
+| UE 5.9에서 여섯 작품 고치기 | [SmartStudio 5.9 제작 프로젝트](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.7/SmartStudio-UE5.9-Source.zip) | `SmartStudio/SmartStudio.uproject` · 바로 Play |
+| 첫 버튼·세 행·지도·빛·배차 실습 | [WidgetLab 5.9 쪽별 프로젝트](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.7/WidgetLab-UE5.9.zip) | `WidgetLab`에서 쪽수에 맞는 폴더를 고른 뒤 `BookLab.uproject` 열기 |
 
 각 ZIP을 **서로 다른 폴더**에 풀고 실습할 폴더를 한 벌 더 복사하세요. 이 저장소의 `SmartStudio`와 `WidgetLab`은 모두 **Unreal Engine 5.9**용입니다. `Source code`에는 Windows 실행본이 없습니다.
 
 **이어서 실습할 때** · 71쪽에서 만든 장면이나 110~111쪽의 작업표를 남기려면 같은 작업 사본을 계속 쓰세요. 새 ZIP에는 직접 추가한 장면이 없습니다. 112쪽에서 검사 수치가 다르면 어떤 실습을 마쳤는지부터 확인하세요.
+
+**이전 자료가 있다면** · 기존 작업은 다른 폴더에 보관하세요. 지도 실습은 위젯 ZIP을 새로 받습니다. 여섯 작품 제작 파일의 변경은 `Tools/CheckExhibits.py`와 `사용안내.txt`입니다. 직전 버전에서 작업했다면 새 제작 파일에서 이 두 파일만 작업 사본으로 옮기면 됩니다. Windows 실행본은 그대로 쓸 수 있습니다.
 
 ## 위젯과 배차 실습
 
@@ -23,7 +25,9 @@
 - **19~21쪽** · 처음부터 만들 때는 빈 프로젝트 `BookLab`을 만듭니다. 첫 버튼을 비교하려면 [P021](WidgetLab/P021)에서 `BookLab.uproject`를 열고 **Play → 판독 시작**을 누르세요. 왼쪽 위에 ‘버튼 연결 성공’이 뜹니다.
 - **22~23쪽** · `SmartStudio/SmartStudio.uproject`로 바꿔 물길 기록관을 엽니다. 맵 이름은 두 프로젝트 모두 `L_Studio`입니다. 창 제목으로 구별하세요.
 - **24쪽** · 직접 만든 `BookLab` 또는 `P021` 사본에서 이어 갑니다. [P024](WidgetLab/P024)는 완성본입니다. **판독 시작**을 세 번 누르면 봉투 앞면 → 봉투 뒷면 → 표찰 초안 → 봉투 앞면 순서로 돌아옵니다. 25쪽에서는 다시 `SmartStudio`를 엽니다.
-- **44~47쪽, 85~86쪽, 175쪽** · 각각 `P047`, `P086`, `P175`에서 지도 전환과 목적지 선택, 빛 혼합을 확인합니다. 책에서 `SmartStudio`를 쓰는 단계와 헷갈릴 때는 맵 이름보다 프로젝트 파일 이름을 보세요.
+- **44~45쪽** · `P024`를 복사해 지도를 넣습니다. [P045](WidgetLab/P045)는 제목만 바뀌는 중간본입니다. 45쪽 뒤의 확대와 46쪽은 **SmartStudio**로 옮겨 실습합니다.
+- **47쪽** · 앞에서 저장한 BookLab 또는 `P045` 사본으로 돌아갑니다. [P047](WidgetLab/P047)의 **지도 바꾸기**를 두 번 눌러 원도 → 사본 → 원도로 돌아오는지 비교하세요. [실제 핀 연결과 오류별 화면](WidgetLab/README.md#지도-바꾸기)
+- **85~86쪽, 175쪽** · `P086`은 목적지 선택, `P175`는 빛 혼합 예제입니다. 맵 이름이 같아도 상위 폴더가 다릅니다.
 - **224~225쪽** · 완성 예제 `P225`에서는 그대로 Play를 누릅니다. `P175`를 이어 쓴다면 새 빈 레벨 `L_Dispatch`에서만 **World Settings → GameMode Override → GameModeBase**로 바꾸고 저장합니다. 지도와 숫자가 겹치지 않는지 봅니다. 화면 왼쪽 위의 숫자를 놓치면 Output Log에서 `39 42 0 0 8`을 찾으세요. [레벨 블루프린트에서 다섯 핀 연결 보기](WidgetLab/Figures/EvaluateStop.png)
 - 에디터 없이 핀을 확인하려면 `WidgetLab/Figures`에서 PNG를 열어 확대하세요.
 
@@ -48,7 +52,7 @@ Windows x64 실행본의 압축을 모두 푼 뒤 `Windows/SmartStudio.exe`를 �
 
 1. UE 5.9에서 작업 사본의 `SmartStudio.uproject`를 엽니다. **Content → Studio → L_Studio → Play**에서 여섯 작품의 목록이 보이면 준비가 끝났습니다.
 2. 처음 열 때는 가져오기 과정을 건너뜁니다. [Works](SmartStudio/Works)의 `project.py`나 그림·음원을 **바꾼 뒤**에는 3~4번을 차례로 실행하세요. 3번은 오류를 찾는 검사이고 4번이 에디터에 반영하는 단계입니다.
-3. 일반 터미널에서 `SmartStudio.uproject`가 있는 폴더로 이동해 `python Tools/CheckExhibits.py`를 실행합니다. 기본 결과는 422개 장면, 23개 경로, 273회 전환입니다. 오류가 있으면 수정한 줄을 먼저 확인하세요.
+3. 일반 터미널에서 `SmartStudio.uproject`가 있는 폴더로 이동해 `python Tools/CheckExhibits.py`를 실행합니다. 기본 결과는 422개 장면, 23개 경로, 273회 전환입니다. 검사기는 물길 기록관의 원도 → 사본 → 원도와 인화 앞면 → 뒷면의 1번 목적지도 대조합니다. BookLab의 지도는 별도로 두 번 눌러 확인하세요. 오류가 있으면 수정한 줄을 먼저 확인하세요.
 4. 에디터의 Play를 멈추고 **Output Log → Cmd**에 아래 명령을 붙여 넣습니다. 따옴표 안의 경로를 실제 사본의 경로로 바꿉니다.
 
 ```text
@@ -64,7 +68,7 @@ py "C:/StudioCourse/SmartStudio/Tools/RebuildExhibits.py"
 | 25~29 | Keys를 확인한 뒤 Play를 다시 누릅니다. 1938년은 **물길 기록관**의 첫 질문에 나옵니다. 1번을 누르면 의뢰서로 넘어갑니다. |
 | 33~34, 54 | 원도의 원은 나루, 네모는 창고입니다. ‘돌턱?’ 표시는 1984년 사본에만 있습니다. 사본에서 1번 **원도 다시 보기**를 누릅니다. **사진과 포개기 → M-12와 P-07 채택 → 촬영 위치 미확정**을 고르면 촬영 시점과 장소를 모두 보류합니다. 원도의 4번은 첫 근거 M-12로 이어집니다. |
 | 40~41, 49 | 문답에서 **자료 크게 보기 → 자료 닫기 → 면담 카드 → 사진과 나란히**로 이동합니다. 근거 두 장을 이미 채택했다면 4번 **근거 교체**로 돌아가 지도부터 고릅니다. 다시 4번으로 돌아가 이번에는 사진부터 고릅니다. |
-| 44~47, 51 | `P024` 사본에서 지도 한 장을 먼저 넣으면 제목은 여전히 ‘봉투 앞면’입니다. 47쪽까지 연결해야 원도와 사본이 바뀝니다. 제공본에서 1번을 추적할 때는 `Select1`에 중단점을 둡니다. |
+| 44~47, 51 | BookLab의 `P045`에서는 제목만, `P047`에서는 제목과 그림이 함께 바뀝니다. SmartStudio에서 1번을 추적할 때는 `Select1`에 중단점을 둡니다. |
 | 52~56 | 사진이나 구술 교정지에서는 1번으로 돌아갑니다. 이미 문답이나 인화 뒷면을 열었다면 **2번 비교 → 3번 채택**을 누르세요. 지도 사본에서는 **원도 다시 보기 → 다른 서랍 → P-07 사진**을 누릅니다. |
 | 58, 69~70 | `check_route.py`는 `Works/archive`에 저장하고 그 폴더의 Windows 터미널에서 실행합니다. 기본 전표 그림을 쓰면 `make_assets.py`를 건너뜁니다. 실행하면 직접 고친 그림까지 다시 그립니다. |
 | 71~73 | 전표를 추가하면 426개 장면입니다. 4번이 `ledger_fix`로 잘못 이어지면 검사가 멈춥니다. `ledger`로 고친 뒤 가져오고 **새 기증품 L-04**에서 2 → 1, 1 → 1을 차례로 확인합니다. 게시 화면에서 2번으로 돌아왔다면 4 → 1 → 1로 다시 게시한 뒤 3번 **작품 목록**을 누릅니다. 목적지는 `@home`입니다. |

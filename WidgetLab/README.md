@@ -1,10 +1,10 @@
 # 위젯 실습 | Unreal Engine 5.9
 
-《게임엔진을 활용한 스마트 콘텐츠 제작 및 프로젝트 가이드》에서 직접 만드는 위젯 다섯 개와 배차 시간 계산 예제를 담았습니다. 처음이라면 **P021**에서 버튼 하나를 눌러 보세요. 각 폴더는 독립된 프로젝트라 원하는 쪽부터 시작해도 됩니다.
+《게임엔진을 활용한 스마트 콘텐츠 제작 및 프로젝트 가이드》의 UE 5.9 실습 프로젝트 일곱 개입니다. 처음에는 P021에서 버튼을 눌러 보세요. 지도 실습은 24쪽에서 만든 프로젝트를 복사해 시작합니다.
 
 ## 쪽수에 맞는 프로젝트 열기
 
-1. [WidgetLab-UE5.9.zip](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.6/WidgetLab-UE5.9.zip)의 압축을 모두 풉니다.
+1. [WidgetLab-UE5.9.zip](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.7/WidgetLab-UE5.9.zip)의 압축을 모두 풉니다.
 2. `WidgetLab` 안에서 아래 표의 폴더를 골라 `BookLab.uproject`를 Unreal Engine 5.9로 엽니다. 예를 들어 47쪽은 `WidgetLab/P047/BookLab.uproject`입니다.
 3. 열린 맵 이름을 확인하고 **Play**를 누릅니다. 다른 맵이 열렸다면 콘텐츠 브라우저의 **Content → Studio**에서 표에 적힌 맵을 더블클릭하세요.
 
@@ -12,7 +12,8 @@
 | --- | --- | --- | --- |
 | 19~21쪽 · 첫 클릭 | `P021` | `L_Studio` | **판독 시작**을 누르면 왼쪽 위에 ‘버튼 연결 성공’이 잠깐 뜹니다. |
 | 24쪽 · 제목 바꾸기 | `P024` | `L_Studio` | **판독 시작**을 세 번 누릅니다. 봉투 앞면 → 봉투 뒷면 → 표찰 초안 → 봉투 앞면 순으로 바뀝니다. |
-| 44~47쪽 · 지도 비교 | `P047` | `L_Studio` | **지도 바꾸기**를 두 번 누릅니다. 원도 → 사본 → 원도로 돌아오고 버튼 글은 그대로입니다. |
+| 44~45쪽 · 지도 배치 | `P045` | `L_Studio` | **지도 바꾸기**를 한 번 누르면 ‘봉투 앞면’이 ‘봉투 뒷면’으로 바뀝니다. 지도는 원도입니다. |
+| 47쪽 · 지도 전환 | `P047` | `L_Studio` | **지도 바꾸기**를 두 번 누릅니다. 원도 → 사본 → 원도 순으로 제목과 그림이 함께 바뀝니다. |
 | 85~86쪽 · 목적지 선택 | `P086` | `L_Exercise` | **동측 E**를 누르면 ‘현재 E 지정 거절’이 뜹니다. **작업표 다시 열기 → 서측 W**를 누르면 ‘W 기록 완료’가 뜹니다. |
 | 175쪽 · 두 빛 비교 | `P175` | `L_Exercise` | **B 보기 → A 보기**를 누릅니다. 중앙색이 A `#C7734B` → B `#C9B2CB` → A `#C7734B`로 바뀝니다. |
 | 224~225쪽 · 배차 시간 | `P225` | `L_Exercise` | **Play**를 누르면 `39 42 0 0 8`이 뜹니다. 아래의 다섯 핀 그림과 비교하세요. |
@@ -27,20 +28,24 @@
 | 24쪽의 완성 결과 비교 | `WidgetLab/P024/BookLab.uproject` |
 | 25쪽의 Keys 확인 | 다시 `SmartStudio/SmartStudio.uproject` |
 | 44쪽부터 지도 넣기 | 24쪽을 끝낸 프로젝트 또는 `P024` 사본 |
+| 45쪽 배치 결과 확인 | `WidgetLab/P045/BookLab.uproject` |
+| 45쪽 확대 시험과 46쪽 배열 | `SmartStudio/SmartStudio.uproject` |
+| 47쪽 직접 연결하기 | 45쪽에서 저장한 사본 또는 `P045`를 복사한 작업 폴더 |
+| 47쪽 전환 결과 비교 | `WidgetLab/P047/BookLab.uproject` |
 
-**45쪽에서 지도 위에 ‘봉투 앞면’이 보이면** 버튼이 가려지지 않는지만 확인하세요. 47쪽의 배열과 ShowRow를 연결해야 지도와 제목이 함께 바뀝니다. 85쪽은 `P047` 사본에서 시작합니다. `P086`에 있는 `L_Exercise`와 `WBP_RobotLab`은 이미 완성된 예제입니다.
+85쪽은 `P047` 사본에서 시작합니다. `P086`은 별도 완성 예제로 `L_Exercise`와 `WBP_RobotLab`이 이미 들어 있습니다.
 
 **224쪽에서 P175를 이어 쓸 때**는 빈 레벨을 만들고 `L_Dispatch`로 저장합니다. 이 레벨에서 **Window → World Settings → GameMode Override**를 `GameModeBase`로 지정하고 저장하세요. Play에서 지도와 숫자가 겹치면 지금 열린 레벨과 이 설정을 확인합니다. 기존 `L_Exercise`의 빛 위젯은 그대로 둡니다. 완성 예제 `P225`는 위 표대로 바로 실행하세요.
 
 ## 직접 만든 위젯과 비교하기
 
-**Play를 멈춘 뒤** 완성 예제의 설정을 확인하세요. `P021`·`P024`·`P047`의 위젯은 **Content → Studio → WBP_Studio**에 있습니다.
+**Play를 멈춘 뒤** 예제의 설정을 확인하세요. `P021`·`P024`·`P045`·`P047`의 위젯은 **Content → Studio → WBP_Studio**에 있습니다.
 
 - **19쪽** · [맵과 모드 설정](Figures/MapsModes.png)에서 기본 게임 모드는 `BP_StudioMode`, 에디터 시작 맵과 게임 기본 맵은 모두 `L_Studio`입니다. 위젯을 만들기 전에는 검은 화면이 정상입니다.
 - **20쪽** · [디자이너 계층](Figures/WidgetTree.png)에서 Canvas Panel 안에 Vertical Box를 놓습니다. 앵커를 가운데에 두고 Alignment는 `(0.5, 0.5)`, Position은 `(0, 0)`으로 맞춥니다. Size To Content를 켜고 `TitleText`와 `StartButton`의 **변수 여부**를 켭니다. `StartLabel`은 버튼 안에 둡니다.
 - **21쪽** · [BP_StudioController 전체 연결](Figures/ControllerPins.png)에서 **Set Studio의 파란 출력 → Add to Viewport의 Target**을 확인하세요. Create Widget의 Owning Player와 Set Input Mode Game and UI의 Player Controller에는 각각 Self를 잇습니다. WBP_Studio의 디자이너에서 `StartButton`을 고르고 **클릭 시** 옆 +를 누릅니다. [On Clicked → Print String 설정](Figures/StartClick.png)을 따라 연결하고 컴파일한 뒤 저장하세요. [버튼 연결 성공 화면](Figures/ButtonSuccess.png)을 놓쳤다면 Output Log에서 같은 문구를 찾습니다.
 - **24쪽** · Graph의 My Blueprint → Variables 옆 +로 `CurrentRow`(Integer, 기본 0), `Titles`(Text), `Next1`(Integer)을 만듭니다. 뒤의 두 변수만 Array로 바꾸고 Compile을 누른 뒤 기본값에 세 칸씩 추가합니다. 아래에서 각 행의 제목과 다음 행 번호를 확인하세요.
-- **44~47쪽** · P047의 FrameCanvas는 Canvas Panel, ReadingColumn은 Vertical Box입니다. P024에서 쓰던 이름은 바꾸지 않아도 됩니다. 지도에 버튼이 가려지면 Vertical Box에서 Size To Content를 끕니다. 앵커를 가로·세로로 늘리고 Alignment는 (0, 0), 네 방향 여백은 각각 32로 둡니다. 제목·설명·버튼은 Auto, Scale Box만 Fill 1로 두고 Stretch는 Scale To Fit을 고릅니다. `MapImage`의 **Brush → Image**에 원도를 지정합니다. 두 장만 쓰므로 `ShowRow`의 Max는 1입니다.
+- **44~47쪽** · [지도 바꾸기](#지도-바꾸기)에서 설정과 실행 화면을 비교하세요.
 - **85~86쪽** · 지도와 로봇이 겹치면 `L_Exercise`에서만 **World Settings → GameMode Override → GameModeBase**를 지정합니다. 레벨 블루프린트의 **Create Widget → Class**는 `WBP_RobotLab`입니다.
 
 ### 두 빛을 바꾸는 위젯
@@ -65,7 +70,7 @@
 
 ## 여섯 작품을 열거나 원자료를 고칠 때
 
-[SmartStudio-UE5.9-Source.zip](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.6/SmartStudio-UE5.9-Source.zip)을 별도 폴더에 풀고 `SmartStudio/SmartStudio.uproject`를 엽니다. **Content → Studio → L_Studio → Play**에서 작품 목록을 확인하세요. `BookLab`에도 같은 이름의 맵이 있습니다. 목록이 보이지 않으면 프로젝트 이름을 확인하세요. `Works`를 고친 뒤에만 281쪽 검사와 277쪽 가져오기를 차례로 실행합니다.
+[SmartStudio-UE5.9-Source.zip](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.7/SmartStudio-UE5.9-Source.zip)을 별도 폴더에 풀고 `SmartStudio/SmartStudio.uproject`를 엽니다. **Content → Studio → L_Studio → Play**에서 작품 목록을 확인하세요. `BookLab`에도 같은 이름의 맵이 있습니다. 목록이 보이지 않으면 프로젝트 이름을 확인하세요. `Works`를 고친 뒤에만 281쪽 검사와 277쪽 가져오기를 차례로 실행합니다.
 
 | 쪽 | SmartStudio에서 확인할 내용 |
 | --- | --- |
@@ -97,11 +102,42 @@ Functions 옆 +로 `ShowRow`를 만들고 정수 입력 `Row`를 추가합니다
 
 ![Select1 시작과 Show Row를 잇는 흰 선, Next1과 CurrentRow를 받는 Get](Figures/Select1.png)
 
-### 45쪽 · 지도를 지정하는 곳
+### 지도 바꾸기
 
-`P047`에서 **WBP_Studio → 디자이너 → 계층 → MapImage**를 선택합니다. 오른쪽 디테일에서 **외형 → 브러시 → 이미지**를 펼치면 `archive-map`이 보입니다. 지도와 빛 혼합 그림에 쓰인 원본 PNG는 해당 프로젝트의 `SourceArt` 폴더에 있습니다.
+**44쪽 · 세로 상자 배치**
 
-![MapImage를 고른 상태에서 오른쪽 브러시 안에 보이는 지도와 파일명](Figures/Brush.png)
+`P024`를 복사합니다. WBP_Studio의 [계층](Figures/MapHierarchy.png)에서 VerticalBox를 고릅니다. [캔버스 패널 슬롯](Figures/MapAnchorValues.png)에서 콘텐츠 크기에 맞춤을 끄고 [앵커의 맨 아래 오른쪽](Figures/MapAnchors.png)을 선택합니다. 정렬은 X와 Y 모두 0, 네 방향 여백은 각각 32로 둡니다.
+
+TitleText → BodyText → ScaleBox → StartButton 순으로 둡니다. [ScaleBox의 세로 상자 슬롯](Figures/MapScale.png)만 채우기(Fill) 1이고 나머지는 Auto입니다. BodyText를 ‘원도와 사본을 비교하자’, StartButton 안의 StartLabel을 ‘지도 바꾸기’로 고칩니다.
+
+**45쪽 · 첫 지도**
+
+`P045/SourceArt` 또는 `P047/SourceArt`에서 archive-map.png와 archive-copy.png를 선택해 [콘텐츠 → Studio로 임포트](Figures/MapFiles.png)합니다. [SmartStudio의 원본](https://github.com/ingunbi/smart-content-studio/tree/v1.0.7/SmartStudio/Works/archive/assets)과 같은 파일입니다. ScaleBox의 Stretch를 Scale To Fit으로 설정하고 그 안에 Image를 하나 넣습니다. 이름을 MapImage로 바꾸고 변수 여부를 켭니다. **외형 → 브러시 → 이미지**에서 [archive-map](Figures/Brush.png)을 고릅니다. Compile하고 저장한 뒤 Play에서 한 번 누르세요. [제목만 봉투 뒷면으로 바뀌고 지도는 원도인 화면](Figures/MapIntermediate.png)이 정상입니다.
+
+**45쪽 후반과 46쪽 · SmartStudio로 이동**
+
+Play를 멈추고 저장합니다. 별도 제작 ZIP의 `SmartStudio/SmartStudio.uproject`를 여세요. 두 프로젝트 모두 맵이 L_Studio이고 위젯이 WBP_Studio입니다. 창 제목을 먼저 확인합니다. **물길 기록관 → 자료 서랍 열기 → M-12 지도 → 자료 크게 보기 → 자료 닫기**로 원도에 돌아옵니다.
+
+`SmartStudio/Works/archive/project.py`에서 `"photo": page(`를 찾고 다음 줄을 읽습니다. 첫 쌍은 `("인화 뒤집기","reverse")`입니다. Play를 멈춘 뒤 Class Defaults에서 [Keys](Figures/StudioKeys.png)와 [Next1](Figures/StudioNext.png)을 펼칩니다. 새 제작 사본에서 지도는 6 → 7 → 6, 사진은 [8행 앞면](Figures/StudioPhoto.png) → [9행 뒷면](Figures/StudioReverse.png)입니다. 장면을 추가했다면 Keys에서 키를 먼저 찾으세요. `python Tools/CheckExhibits.py`는 이 세 연결을 검사합니다.
+
+**47쪽 · BookLab으로 돌아오기**
+
+1. 45쪽에 저장한 프로젝트나 `P045`의 사본을 엽니다. Titles와 Next1에서 끝 칸을 지웁니다. **Next1의 1번 칸도 2에서 0으로 바꿉니다.** Plates를 Texture2D 오브젝트 참조 배열로 만들고 Compile한 뒤 두 칸을 추가합니다. [배열 세 개와 기본값](Figures/MapArrays.png)
+
+   | 행 | Titles | Plates | Next1 |
+   | --- | --- | --- | --- |
+   | 0 | 원도 | archive-map | 1 |
+   | 1 | 사본 | archive-copy | 0 |
+
+2. ShowRow의 In Range (Integer)에서 Max를 1로 바꾸고 양쪽 Inclusive를 유지합니다. 기존 Titles의 Get은 그대로 둡니다. MapImage를 Get으로 꺼내 파란 핀에서 Set Brush from Texture를 찾습니다. Target은 MapImage입니다.
+3. Set Text의 흰 출력 핀을 새 노드의 흰 입력에 잇습니다. Plates에서 새 Get (a copy)을 꺼내 Index에 CurrentRow를, 결과를 Texture 핀에 잇습니다. [연결 확대](Figures/MapBrush.png) · [ShowRow 전체](Figures/MapShowRow.png)
+4. Compile하고 저장합니다. [원도](Figures/MapOriginal.png)에서 한 번 누르면 [‘돌턱?’이 표시된 사본](Figures/MapCopy.png), 두 번 누르면 원도입니다. 그림 안의 ‘복사본’과 위젯 제목 ‘사본’은 같은 상태입니다.
+
+| 보이는 증상 | 비교할 곳 |
+| --- | --- |
+| [제목은 사본, 지도는 원도](Figures/MapNoWire.png) | Set Text 다음 흰 선, MapImage → Target, Plates의 Get → Texture를 확인합니다. |
+| [두 번 눌러도 사본](Figures/MapStuck.png) | Next1이 [1, 2]이면 2행은 범위 검사에서 멈춥니다. 두 칸을 [1, 0]으로 바꿉니다. |
+| 세로 창에서 지도 위아래가 비어 있음 | 16:9를 유지하는 정상 여백입니다. 지도가 늘어나면 Scale To Fit을, 단추가 가려지면 VerticalBox의 자동 크기와 ScaleBox의 Fill을 확인합니다. |
 
 ### 175쪽 · 중앙색을 계산으로 확인하기
 

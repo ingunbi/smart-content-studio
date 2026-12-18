@@ -19,6 +19,12 @@ def check_exercises(key, module):
             if actual != destination:
                 raise ValueError(f'{key}/{scene}의 {slot}번 목적지는 {destination}입니다. 현재 값 {actual}')
 
+    if key == 'archive':
+        # Follow button 1 on both maps and on the front of the photo (pp. 45–48).
+        buttons('map', 'map_sheet')
+        buttons('map_sheet', 'map')
+        buttons('photo', 'reverse')
+
     if key == 'robot' and 'c_hold' in nodes:
         # The printed route returns to dispatch without reopening the receipt.
         buttons('c_denied', 'c_check')
