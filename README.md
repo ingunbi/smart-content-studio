@@ -4,19 +4,19 @@
 
 ## 필요한 파일 하나부터 받기
 
-[수정 실습 자료 v1.0.7](https://github.com/ingunbi/smart-content-studio/releases/tag/v1.0.7) · [파일별 SHA-256](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.7/SHA256SUMS.txt) · [이전 자료 보관함](https://github.com/ingunbi/smart-content-studio/releases/tag/v1.0.0)
+[수정 실습 자료 v1.0.8](https://github.com/ingunbi/smart-content-studio/releases/tag/v1.0.8) · [파일별 SHA-256](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.8/SHA256SUMS.txt) · [이전 자료 보관함](https://github.com/ingunbi/smart-content-studio/releases/tag/v1.0.0)
 
 | 원하는 작업 | 내려받을 ZIP | 압축을 푼 뒤 열 파일 |
 | --- | --- | --- |
-| 에디터 없이 체험하기 | [Windows x64 실행본](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.7/SmartStudio-Windows-x64.zip) | `Windows/SmartStudio.exe` |
-| UE 5.9에서 여섯 작품 고치기 | [SmartStudio 5.9 제작 프로젝트](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.7/SmartStudio-UE5.9-Source.zip) | `SmartStudio/SmartStudio.uproject` · 바로 Play |
-| 첫 버튼·세 행·지도·빛·배차 실습 | [WidgetLab 5.9 쪽별 프로젝트](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.7/WidgetLab-UE5.9.zip) | `WidgetLab`에서 쪽수에 맞는 폴더를 고른 뒤 `BookLab.uproject` 열기 |
+| 에디터 없이 체험하기 | [Windows x64 실행본](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.8/SmartStudio-Windows-x64.zip) | `Windows/SmartStudio.exe` |
+| UE 5.9에서 여섯 작품 고치기 | [SmartStudio 5.9 제작 프로젝트](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.8/SmartStudio-UE5.9-Source.zip) | `SmartStudio/SmartStudio.uproject` · 바로 Play |
+| 첫 버튼·세 행·지도·로봇·빛·배차 실습 | [WidgetLab 5.9 쪽별 프로젝트](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.8/WidgetLab-UE5.9.zip) | `WidgetLab`에서 쪽수에 맞는 폴더를 고른 뒤 `BookLab.uproject` 열기 |
 
 각 ZIP을 **서로 다른 폴더**에 풀고 실습할 폴더를 한 벌 더 복사하세요. 이 저장소의 `SmartStudio`와 `WidgetLab`은 모두 **Unreal Engine 5.9**용입니다. `Source code`에는 Windows 실행본이 없습니다.
 
 **이어서 실습할 때** · 71쪽에서 만든 장면이나 110~111쪽의 작업표를 남기려면 같은 작업 사본을 계속 쓰세요. 새 ZIP에는 직접 추가한 장면이 없습니다. 112쪽에서 검사 수치가 다르면 어떤 실습을 마쳤는지부터 확인하세요.
 
-**이전 자료가 있다면** · 기존 작업은 다른 폴더에 보관하세요. 지도 실습은 위젯 ZIP을 새로 받습니다. 여섯 작품 제작 파일의 변경은 `Tools/CheckExhibits.py`와 `사용안내.txt`입니다. 직전 버전에서 작업했다면 새 제작 파일에서 이 두 파일만 작업 사본으로 옮기면 됩니다. Windows 실행본은 그대로 쓸 수 있습니다.
+**이전 자료가 있다면** · 작업하던 폴더는 그대로 두고 새 ZIP은 별도 폴더에 풉니다. 새 Windows 실행본과 제작 프로젝트의 첫 그림에서 UE 5.9를 확인하세요. 위젯 실습은 새 P086과 P175를 사용하세요. 본편에서 이미 전표나 일감을 추가했다면 작업 사본에 새 `SmartStudio/Tools/CheckExhibits.py`를 복사해 검사할 수 있습니다.
 
 ## 위젯과 배차 실습
 
@@ -27,7 +27,9 @@
 - **24쪽** · 직접 만든 `BookLab` 또는 `P021` 사본에서 이어 갑니다. [P024](WidgetLab/P024)는 완성본입니다. **판독 시작**을 세 번 누르면 봉투 앞면 → 봉투 뒷면 → 표찰 초안 → 봉투 앞면 순서로 돌아옵니다. 25쪽에서는 다시 `SmartStudio`를 엽니다.
 - **44~45쪽** · `P024`를 복사해 지도를 넣습니다. [P045](WidgetLab/P045)는 제목만 바뀌는 중간본입니다. 45쪽 뒤의 확대와 46쪽은 **SmartStudio**로 옮겨 실습합니다.
 - **47쪽** · 앞에서 저장한 BookLab 또는 `P045` 사본으로 돌아갑니다. [P047](WidgetLab/P047)의 **지도 바꾸기**를 두 번 눌러 원도 → 사본 → 원도로 돌아오는지 비교하세요. [실제 핀 연결과 오류별 화면](WidgetLab/README.md#지도-바꾸기)
-- **85~86쪽, 175쪽** · `P086`은 목적지 선택, `P175`는 빛 혼합 예제입니다. 맵 이름이 같아도 상위 폴더가 다릅니다.
+- **84쪽** · SmartStudio의 작품 목록에서 **2 → 1 → 1 → 1 → 1**을 누르면 ‘작업표의 빈칸’이 열립니다. ‘동측 E 지정’을 거절한 뒤 ‘꼬리표 다시 읽기 → 서측 W 지정’으로 기록하면 첫 버튼이 ‘빈 차 출발’로 바뀝니다.
+- **85~86쪽** · [직접 만든 로봇 위젯](WidgetLab/P086)에서 **동측 E → 작업표 다시 열기 → 서측 W → 작업표 다시 열기**를 눌러 보세요. 두 번 모두 선택지가 돌아옵니다. [계층과 포커스, 실제 그래프와 실행 화면](WidgetLab/README.md#로봇-목적지-선택)
+- **175쪽** · [P175](WidgetLab/P175)에서 빛을 비교합니다. 위젯의 클래스 디폴트에서 포커스 가능 여부를 켜세요.
 - **224~225쪽** · 완성 예제 `P225`에서는 그대로 Play를 누릅니다. `P175`를 이어 쓴다면 새 빈 레벨 `L_Dispatch`에서만 **World Settings → GameMode Override → GameModeBase**로 바꾸고 저장합니다. 지도와 숫자가 겹치지 않는지 봅니다. 화면 왼쪽 위의 숫자를 놓치면 Output Log에서 `39 42 0 0 8`을 찾으세요. [레벨 블루프린트에서 다섯 핀 연결 보기](WidgetLab/Figures/EvaluateStop.png)
 - 에디터 없이 핀을 확인하려면 `WidgetLab/Figures`에서 PNG를 열어 확대하세요.
 
@@ -95,6 +97,8 @@ py "C:/StudioCourse/SmartStudio/Tools/RebuildExhibits.py"
 | 288~289 | 기본 상영 후 **2번 다시 편집**으로 돌아가 **창부터 · 주변광 유지 · 소리와 함께**로 맞춥니다. 4번으로 상영한 뒤 1번을 누르면 큐시트가 열립니다. |
 
 ### 검사에서 멈췄을 때
+
+로봇 실습은 `Works/robot/project.py`의 작업표, 거절, 기록, 적재 화면을 검사합니다. 버튼 글자와 목적지 키를 한 쌍으로 확인하세요. 버튼 수나 순서가 다르면 84~87쪽의 [실습 안내](WidgetLab/README.md#로봇-목적지-선택)에 있는 표와 대조합니다. 이 검사는 본편의 원자료를 확인합니다. 별도 위젯은 P086에서 직접 눌러 확인하세요.
 
 `SmartStudio` 폴더에서 `python Tools/CheckExhibits.py`를 실행합니다. 오류가 나면 마지막 줄의 장면 이름과 버튼 번호를 찾으세요.
 

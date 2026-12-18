@@ -25,6 +25,28 @@ def check_exercises(key, module):
         buttons('map_sheet', 'map')
         buttons('photo', 'reverse')
 
+    if key == 'robot':
+        # pp. 84–87 check the SmartStudio routes before starting the independent exercise.
+        # Missing actions become empty labels and Next = -1 in the remaining slots.
+        expected_actions = {
+            'a_manifest': [('서측 W 지정', 'a_fixed'), ('동측 E 지정', 'a_wrong')],
+            'a_wrong': [('꼬리표 다시 읽기', 'a_manifest')],
+            'a_fixed': [('빈 차 출발', 'a_test_mid'), ('먼저 시료 적재', 'a_load_denied')],
+            'a_loaded': [('서측 접수대로 운반', 'a_carry')],
+        }
+        for scene, expected in expected_actions.items():
+            actions = nodes.get(scene, {}).get('actions', [])
+            if len(actions) != len(expected):
+                raise ValueError(f'robot/{scene}의 버튼은 {len(expected)}개입니다. '
+                                 f'현재 {len(actions)}개입니다. 나머지 칸은 비워 두세요.')
+            for slot, (label, target) in enumerate(expected, 1):
+                text, dest = actions[slot-1]
+                if dest != target:
+                    # Match the intentional wiring error shown on p. 103.
+                    raise ValueError(f'robot/{scene}, input {slot}: {dest} instead of {target}')
+                if text != label:
+                    raise ValueError(f'robot/{scene}의 {slot}번 버튼 글자는 ‘{label}’입니다. 현재 값은 ‘{text}’입니다.')
+
     if key == 'robot' and 'c_hold' in nodes:
         # The printed route returns to dispatch without reopening the receipt.
         buttons('c_denied', 'c_check')

@@ -6,6 +6,9 @@ Unreal Engine 5.9로 SmartStudio.uproject를 엽니다. 처음에는 가져오�
 45~46쪽 실습에서 검사기는 물길 기록관 1번의 목적지 세 곳을 확인합니다. map → map_sheet → map, photo → reverse 순서입니다. 오류가 나면 Works/archive/project.py에서 해당 장면의 첫 번째 쌍 오른쪽 키를 확인하세요.
 47쪽 BookLab은 별도 프로젝트입니다. 지도 바꾸기를 두 번 눌러 제목과 그림이 모두 원도로 돌아오는지 확인합니다.
 
+84~87쪽에서 작품 목록부터 2 → 1 → 1 → 1 → 1을 눌러 ‘작업표의 빈칸’을 엽니다. 동측 E를 거절한 뒤 꼬리표를 다시 읽고 서측 W를 지정하면 첫 버튼이 ‘빈 차 출발’로 바뀝니다. 검사기는 Works/robot/project.py의 a_manifest, a_wrong, a_fixed, a_loaded에서 버튼 글자와 순서, 개수, 목적지 키를 확인합니다.
+85~86쪽의 세 화면 연습은 별도 WidgetLab/P086에 있습니다. 직접 만들 때는 P047 사본을 쓰세요. 로봇 위젯과 빛 위젯은 클래스 디폴트에서 포커스 가능 여부를 켭니다.
+
 Content/Studio 아래의 WBP_Studio는 자료판과 선택, 타이머, 소리를 담당합니다. BP_StudioController는 숫자 키와 위젯 소유를, BP_StudioMode는 플레이어 컨트롤러의 선택을 맡습니다. Works 아래 여섯 폴더의 project.py에는 작품별 장면과 입력 경로가 들어 있습니다. 그림과 소리 원본은 각 폴더의 assets에 있습니다. PNG와 WAV를 그대로 편집해도 됩니다. 선택 사항인 이미지 생성 스크립트를 실행할 때는 별도의 일반 Python 환경에 Pillow와 NumPy를 설치하세요. 글꼴에 따라 자리와 모양이 조금 달라질 수 있습니다.
 
 Works의 그림이나 데이터를 바꾼 뒤 에디터에서 플레이를 끝내고 Output Log의 Cmd 입력칸에서 아래 예의 경로를 자기 위치로 고쳐 실행하세요.

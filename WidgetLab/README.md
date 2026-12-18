@@ -4,7 +4,7 @@
 
 ## 쪽수에 맞는 프로젝트 열기
 
-1. [WidgetLab-UE5.9.zip](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.7/WidgetLab-UE5.9.zip)의 압축을 모두 풉니다.
+1. [WidgetLab-UE5.9.zip](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.8/WidgetLab-UE5.9.zip)의 압축을 모두 풉니다.
 2. `WidgetLab` 안에서 아래 표의 폴더를 골라 `BookLab.uproject`를 Unreal Engine 5.9로 엽니다. 예를 들어 47쪽은 `WidgetLab/P047/BookLab.uproject`입니다.
 3. 열린 맵 이름을 확인하고 **Play**를 누릅니다. 다른 맵이 열렸다면 콘텐츠 브라우저의 **Content → Studio**에서 표에 적힌 맵을 더블클릭하세요.
 
@@ -46,7 +46,53 @@
 - **21쪽** · [BP_StudioController 전체 연결](Figures/ControllerPins.png)에서 **Set Studio의 파란 출력 → Add to Viewport의 Target**을 확인하세요. Create Widget의 Owning Player와 Set Input Mode Game and UI의 Player Controller에는 각각 Self를 잇습니다. WBP_Studio의 디자이너에서 `StartButton`을 고르고 **클릭 시** 옆 +를 누릅니다. [On Clicked → Print String 설정](Figures/StartClick.png)을 따라 연결하고 컴파일한 뒤 저장하세요. [버튼 연결 성공 화면](Figures/ButtonSuccess.png)을 놓쳤다면 Output Log에서 같은 문구를 찾습니다.
 - **24쪽** · Graph의 My Blueprint → Variables 옆 +로 `CurrentRow`(Integer, 기본 0), `Titles`(Text), `Next1`(Integer)을 만듭니다. 뒤의 두 변수만 Array로 바꾸고 Compile을 누른 뒤 기본값에 세 칸씩 추가합니다. 아래에서 각 행의 제목과 다음 행 번호를 확인하세요.
 - **44~47쪽** · [지도 바꾸기](#지도-바꾸기)에서 설정과 실행 화면을 비교하세요.
-- **85~86쪽** · 지도와 로봇이 겹치면 `L_Exercise`에서만 **World Settings → GameMode Override → GameModeBase**를 지정합니다. 레벨 블루프린트의 **Create Widget → Class**는 `WBP_RobotLab`입니다.
+- **85~86쪽** · [로봇 목적지 선택](#로봇-목적지-선택)에서 세 행과 두 번의 복귀를 확인하세요.
+
+### 로봇 목적지 선택
+
+**직접 만들 때**는 P047 사본을 열고 새 빈 레벨을 `Content/Studio/L_Exercise`로 저장합니다. **완성본**은 P047에서 만든 지도와 새 레벨을 함께 담은 [P086](P086)입니다. P086을 열면 바로 L_Exercise로 시작합니다. 사본이 L_Studio로 열리면 L_Exercise를 더블클릭하세요. 지도까지 겹쳐 보이면 이 레벨의 **World Settings → GameMode Override**만 **GameModeBase**로 바꿉니다.
+
+디자이너의 계층은 다음과 같습니다. 처음에는 제목과 버튼 자리에 ‘텍스트 블록’이 보여도 됩니다. 실행할 때 ShowTestRow가 내용을 채웁니다.
+
+```text
+Vertical Box
+├─ Title
+├─ Body
+├─ Choice1
+│  └─ Label1
+└─ Choice2
+   └─ Label2
+```
+
+1. **User Widget**을 부모로 `WBP_RobotLab`을 만듭니다. Vertical Box의 바로 아래에 Title과 Body(Text Block), Choice1과 Choice2(Button)를 넣습니다. Label1과 Label2(Text Block)는 각 버튼 안에 하나씩 둡니다. 여섯 요소는 Is Variable을 켜고 슬롯 패딩을 12로 맞춥니다. 글자 크기는 네 곳 모두 36으로 맞추고 버튼 글자는 짙게 합니다. Body에는 ‘17번 꼬리표의 목적지는 서측 W다’를 입력합니다.
+2. **ShowTestRow**의 정수 입력 Row에서 두 선을 끌어 정수 변수 ‘현재행’과 Switch on Int의 Selection에 잇습니다. ‘핀 추가’로 0, 1, 2를 만듭니다. 각 실행선의 Set Text에서 Title과 Label1을 바꿉니다. 0번만 Label2에 ‘동측 E’도 씁니다. 세 줄 끝에 Set Visibility를 하나씩 두고 Target은 모두 Choice2로 지정합니다. [함수 연결 전체](Figures/RobotSwitch.png)
+3. 이벤트 그래프의 Event Construct에서 ShowTestRow(0)을 부릅니다. 각 버튼의 **OnClicked → Branch**에서 Get 현재행의 정수 핀을 끌어 `==`를 찾고 다른 입력은 0으로 둡니다. 비교 결과를 Condition에 잇습니다. Choice1이 참이면 1, 거짓이면 0을 넣어 함수를 호출합니다. Choice2는 참일 때만 2를 넣어 호출합니다. [두 버튼과 비교 노드](Figures/RobotClick.png)
+4. **그래프 → 클래스 디폴트 → 상호작용 → 포커스 가능 여부**를 켜고 컴파일한 뒤 저장합니다. 'Non-Focusable widget'이 보이면 WBP_RobotLab 자체의 설정인지 확인하세요.
+5. L_Exercise의 **블루프린트 → 레벨 블루프린트 열기**에서 BeginPlay → Create Widget → Add to Viewport → Set Show Mouse Cursor(켜기) → Set Input Mode UI Only 순으로 잇습니다. Class는 WBP_RobotLab입니다. [레벨 배선 전체](Figures/RobotLevel.png)
+
+| 출발 핀 | 연결할 핀 |
+| --- | --- |
+| Create Widget의 Return Value | Add to Viewport의 Target, UI Only의 In Widget to Focus |
+| Get Player Controller(0)의 Return Value | Owning Player, 커서 표시의 Target, UI Only의 Player Controller |
+
+컴파일하고 저장한 뒤 Play를 누릅니다. **동측 E → 작업표 다시 열기 → 서측 W → 작업표 다시 열기** 순서로 누르면 0 → 2 → 0 → 1 → 0입니다. 첫 버튼의 글자가 바뀔 뿐 새 버튼을 만들 필요는 없습니다. 돌아온 뒤 동측 E가 사라졌다면 0번 끝의 Visible을 확인하세요.
+
+| 행 | 제목 | 첫 버튼 | Choice2 |
+| --- | --- | --- | --- |
+| [0](Figures/RobotSelect.png) | 목적지 선택 | 서측 W | Visible |
+| [1](Figures/RobotWest.png) | W 기록 완료 | 작업표 다시 열기 | Collapsed |
+| [2](Figures/RobotEast.png) | 현재 E 지정 거절 | 작업표 다시 열기 | Collapsed |
+
+**본편으로 돌아가기** · SmartStudio의 L_Studio에서 작품 목록부터 **2 → 1 → 1 → 1 → 1**을 누르면 ‘작업표의 빈칸’입니다. 기본 자료의 장면 번호는 아래와 같습니다. 71쪽에서 기록관 전표를 추가했다면 번호가 네 칸씩 늘어나므로 키로 찾습니다.
+
+| 행과 키 | 첫 버튼 → 목적지 | 둘째 버튼 → 목적지 |
+| --- | --- | --- |
+| 39 · a_manifest | 서측 W 지정 → 41 | 동측 E 지정 → 40 |
+| 40 · a_wrong | 꼬리표 다시 읽기 → 39 | 없음 |
+| 41 · a_fixed | 빈 차 출발 → 43 | 먼저 시료 적재 → 42 |
+| 46 · a_loaded | 서측 접수대로 운반 → 47 | 없음 |
+
+원자료는 `SmartStudio/Works/robot/project.py`에 있습니다. SmartStudio 폴더에서 `python Tools/CheckExhibits.py`를 실행하면 위 네 장면의 버튼 개수·순서·글자·도착 키를 검사합니다. 87쪽에서 시료를 적재한 직후에는 숫자 2·3·4를 눌러도 그대로이고 1을 눌러야 출발합니다.
 
 ### 두 빛을 바꾸는 위젯
 
@@ -65,12 +111,12 @@
 [실제 DisplayBoard 함수 확대](Figures/DisplayBoard.png)
 
 5. EventGraph에서 **Event Construct → Display Board**를 잇습니다. **B 보기**의 OnClicked에서 `bShowB`를 참으로, **A 보기**에서는 거짓으로 설정합니다. 두 실행선은 각각 Display Board 호출로 끝납니다. [버튼과 함수 연결 확대](Figures/LightButtons.png)
-6. Compile과 Save를 누릅니다. `L_Exercise`의 레벨 블루프린트에서 **Create Widget → Class**를 `WBP_LightLab`으로 바꿉니다. GameModeBase를 유지하고 다시 Compile과 Save를 누르세요. Play에서 **B 보기 → A 보기**를 누르면 A → B → A 순서로 글과 그림이 함께 바뀝니다.
+6. WBP_LightLab의 **클래스 디폴트 → 포커스 가능 여부**를 켜고 Compile과 Save를 누릅니다. `L_Exercise`의 레벨 블루프린트에서 **Create Widget → Class**를 `WBP_LightLab`으로 바꿉니다. GameModeBase를 유지하고 다시 Compile과 Save를 누르세요. Play에서 **B 보기 → A 보기**를 누르면 A → B → A 순서로 글과 그림이 함께 바뀝니다.
 
 
 ## 여섯 작품을 열거나 원자료를 고칠 때
 
-[SmartStudio-UE5.9-Source.zip](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.7/SmartStudio-UE5.9-Source.zip)을 별도 폴더에 풀고 `SmartStudio/SmartStudio.uproject`를 엽니다. **Content → Studio → L_Studio → Play**에서 작품 목록을 확인하세요. `BookLab`에도 같은 이름의 맵이 있습니다. 목록이 보이지 않으면 프로젝트 이름을 확인하세요. `Works`를 고친 뒤에만 281쪽 검사와 277쪽 가져오기를 차례로 실행합니다.
+[SmartStudio-UE5.9-Source.zip](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.8/SmartStudio-UE5.9-Source.zip)을 별도 폴더에 풀고 `SmartStudio/SmartStudio.uproject`를 엽니다. **Content → Studio → L_Studio → Play**에서 작품 목록을 확인하세요. `BookLab`에도 같은 이름의 맵이 있습니다. 목록이 보이지 않으면 프로젝트 이름을 확인하세요. `Works`를 고친 뒤에만 281쪽 검사와 277쪽 가져오기를 차례로 실행합니다.
 
 | 쪽 | SmartStudio에서 확인할 내용 |
 | --- | --- |
@@ -112,7 +158,7 @@ TitleText → BodyText → ScaleBox → StartButton 순으로 둡니다. [ScaleB
 
 **45쪽 · 첫 지도**
 
-`P045/SourceArt` 또는 `P047/SourceArt`에서 archive-map.png와 archive-copy.png를 선택해 [콘텐츠 → Studio로 임포트](Figures/MapFiles.png)합니다. [SmartStudio의 원본](https://github.com/ingunbi/smart-content-studio/tree/v1.0.7/SmartStudio/Works/archive/assets)과 같은 파일입니다. ScaleBox의 Stretch를 Scale To Fit으로 설정하고 그 안에 Image를 하나 넣습니다. 이름을 MapImage로 바꾸고 변수 여부를 켭니다. **외형 → 브러시 → 이미지**에서 [archive-map](Figures/Brush.png)을 고릅니다. Compile하고 저장한 뒤 Play에서 한 번 누르세요. [제목만 봉투 뒷면으로 바뀌고 지도는 원도인 화면](Figures/MapIntermediate.png)이 정상입니다.
+`P045/SourceArt` 또는 `P047/SourceArt`에서 archive-map.png와 archive-copy.png를 선택해 [콘텐츠 → Studio로 임포트](Figures/MapFiles.png)합니다. [SmartStudio의 원본](https://github.com/ingunbi/smart-content-studio/tree/v1.0.8/SmartStudio/Works/archive/assets)과 같은 파일입니다. ScaleBox의 Stretch를 Scale To Fit으로 설정하고 그 안에 Image를 하나 넣습니다. 이름을 MapImage로 바꾸고 변수 여부를 켭니다. **외형 → 브러시 → 이미지**에서 [archive-map](Figures/Brush.png)을 고릅니다. Compile하고 저장한 뒤 Play에서 한 번 누르세요. [제목만 봉투 뒷면으로 바뀌고 지도는 원도인 화면](Figures/MapIntermediate.png)이 정상입니다.
 
 **45쪽 후반과 46쪽 · SmartStudio로 이동**
 
