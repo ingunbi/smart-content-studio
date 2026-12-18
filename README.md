@@ -1,18 +1,37 @@
 # 스마트 콘텐츠 제작실
 
-김인권 지음 · 아이스큐브랩 발행 《게임엔진을 활용한 스마트 콘텐츠 제작 및 프로젝트 가이드》의 실습 자료입니다. 처음이라면 Windows 실행본을 열고 **물길 기록관 → 의뢰서 읽기 → 두 지점 보기 → 지도 펼치기**를 누르세요. 지도에서 ‘버들굽 나루’ 옆의 원을 찾으면 첫 실습을 시작할 수 있습니다.
+김인권 지음 · 아이스큐브랩 발행 《게임엔진을 활용한 스마트 콘텐츠 제작 및 프로젝트 가이드》의 실습 자료입니다. 먼저 [LiveStudio Windows 실행본](https://github.com/ingunbi/smart-content-studio/releases/download/v1.1.0/LiveStudio-Windows-x64.zip)을 모두 풀고 **Windows/LiveStudio.exe**를 여세요. 2번에서 정비가 끝난 로봇을 직접 몰거나 3번에서 전시장을 걸으며 12초 상영을 만들 수 있습니다.
+
+[![여섯 작품의 첫 화면](LiveStudio/Examples/Live0.png)](LiveStudio/README.md)
+
+## 작품을 직접 움직여 보기
+
+첫 화면에서 작품을 클릭하거나 숫자를 누르세요. **H**는 목록으로, **R**은 처음으로 돌아갑니다. [작품별 첫 성공과 재도전, 블루프린트 실험 순서](LiveStudio/README.md)
+
+| 키와 쪽수 | 실습 화면 | 먼저 해 볼 일 |
+| --- | --- | --- |
+| 1 · 64쪽 | [물길 기록관](LiveStudio/Examples/Live1.png) | 인화를 두 원에 각각 옮겨 놓고 O로 증언을 읽습니다. |
+| 2 · 106쪽 | [운반 로봇 정비소](LiveStudio/Examples/Live2.png) | W로 서측을 지정하고 A와 D로 빈 차를 왕복시킨 뒤 F로 싣습니다. |
+| 3 · 152쪽 | [야간 개관 연출실](LiveStudio/Examples/Live3.png) | WASD로 걷고 F로 구도를 저장한 뒤 Space로 상영합니다. |
+| 4 · 177쪽 | [빛 혼합 공방](LiveStudio/Examples/Live4.png) | A로 보관하고 푸른빛을 끌어 B로 바뀐 색을 비교합니다. |
+| 5 · 213쪽 | [이동 전시 배차실](LiveStudio/Examples/Live5.png) | 지도에 D → P → S를 그린 뒤 Space로 차를 보냅니다. |
+| 6 · 239쪽 | [빗물 정원 설계대](LiveStudio/Examples/Live6.png) | 끌어서 심거나 지운 뒤 Space로 비를 내립니다. |
+
+**본문의 번호와 선택지를 그대로 따라갈 때**는 아래 SmartStudio를 엽니다. **물길 기록관 → 의뢰서 읽기 → 두 지점 보기 → 지도 펼치기** 순서로 첫 지도를 찾습니다. 두 실행본은 각각 다른 폴더에 풉니다.
 
 ## 필요한 파일 하나부터 받기
 
-[수정 실습 자료 v1.0.8](https://github.com/ingunbi/smart-content-studio/releases/tag/v1.0.8) · [파일별 SHA-256](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.8/SHA256SUMS.txt) · [이전 자료 보관함](https://github.com/ingunbi/smart-content-studio/releases/tag/v1.0.0)
+[수정 실습 자료 v1.1.0](https://github.com/ingunbi/smart-content-studio/releases/tag/v1.1.0) · [파일별 SHA-256](https://github.com/ingunbi/smart-content-studio/releases/download/v1.1.0/SHA256SUMS.txt) · [이전 자료 보관함](https://github.com/ingunbi/smart-content-studio/releases/tag/v1.0.0)
 
 | 원하는 작업 | 내려받을 ZIP | 압축을 푼 뒤 열 파일 |
 | --- | --- | --- |
-| 에디터 없이 체험하기 | [Windows x64 실행본](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.8/SmartStudio-Windows-x64.zip) | `Windows/SmartStudio.exe` |
-| UE 5.9에서 여섯 작품 고치기 | [SmartStudio 5.9 제작 프로젝트](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.8/SmartStudio-UE5.9-Source.zip) | `SmartStudio/SmartStudio.uproject` · 바로 Play |
-| 첫 버튼·세 행·지도·로봇·빛·배차 실습 | [WidgetLab 5.9 쪽별 프로젝트](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.8/WidgetLab-UE5.9.zip) | `WidgetLab`에서 쪽수에 맞는 폴더를 고른 뒤 `BookLab.uproject` 열기 |
+| 여섯 작품 직접 조작하기 | [LiveStudio Windows 실행본](https://github.com/ingunbi/smart-content-studio/releases/download/v1.1.0/LiveStudio-Windows-x64.zip) | `Windows/LiveStudio.exe` |
+| 조작형 게임의 블루프린트와 C++ 편집 | [LiveStudio UE 5.9 소스](https://github.com/ingunbi/smart-content-studio/releases/download/v1.1.0/LiveStudio-UE5.9-Source.zip) | [빌드 방법](LiveStudio/README.md) · `LiveStudio/LiveStudio.uproject` |
+| 본문 선택지 따라가기 | [Windows x64 실행본](https://github.com/ingunbi/smart-content-studio/releases/download/v1.1.0/SmartStudio-Windows-x64.zip) | `Windows/SmartStudio.exe` |
+| UE 5.9에서 여섯 작품 고치기 | [SmartStudio 5.9 제작 프로젝트](https://github.com/ingunbi/smart-content-studio/releases/download/v1.1.0/SmartStudio-UE5.9-Source.zip) | `SmartStudio/SmartStudio.uproject` · 바로 Play |
+| 첫 버튼·세 행·지도·로봇·빛·배차 실습 | [WidgetLab 5.9 쪽별 프로젝트](https://github.com/ingunbi/smart-content-studio/releases/download/v1.1.0/WidgetLab-UE5.9.zip) | `WidgetLab`에서 쪽수에 맞는 폴더를 고른 뒤 `BookLab.uproject` 열기 |
 
-각 ZIP을 **서로 다른 폴더**에 풀고 실습할 폴더를 한 벌 더 복사하세요. 이 저장소의 `SmartStudio`와 `WidgetLab`은 모두 **Unreal Engine 5.9**용입니다. `Source code`에는 Windows 실행본이 없습니다.
+각 ZIP을 **서로 다른 폴더**에 풀고 실습할 폴더를 한 벌 더 복사하세요. 이 저장소의 세 프로젝트는 모두 **Unreal Engine 5.9**용입니다. `Source code`에는 Windows 실행본이 없습니다.
 
 **이어서 실습할 때** · 71쪽에서 만든 장면이나 110~111쪽의 작업표를 남기려면 같은 작업 사본을 계속 쓰세요. 새 ZIP에는 직접 추가한 장면이 없습니다. 112쪽에서 검사 수치가 다르면 어떤 실습을 마쳤는지부터 확인하세요.
 
@@ -44,13 +63,13 @@
 | 이동 전시 배차실 | 적재와 방문 순서를 바꿔 관람 인원과 복귀 시각을 비교합니다. | [배차실](SmartStudio/Works/dispatch) |
 | 빗물 정원 설계대 | 포장·정원·강우를 정하고 유출량, 비용과 남는 면적을 비교합니다. | [정원](SmartStudio/Works/garden) |
 
-## 직접 체험하기
+## SmartStudio에서 본문 선택지 따라가기
 
 Windows x64 실행본의 압축을 모두 푼 뒤 `Windows/SmartStudio.exe`를 엽니다. 첫 화면의 1~3번에서 기본 작품을, 4번 **응용 제작실**에서 나머지 작품을 고릅니다. 마우스 또는 숫자 1~4로 선택하고 H로 작품 목록에 돌아옵니다. 결과물을 남기려면 작품을 떠나기 전에 화면을 캡처하세요.
 
 실행할 때 Visual C++ 런타임이 필요하다는 안내가 뜨면 [Microsoft 공식 다운로드 안내](https://learn.microsoft.com/ko-kr/cpp/windows/latest-supported-vc-redist?view=msvc-170)에서 최신 지원 버전의 **X64** 패키지를 설치한 후 다시 실행합니다. Windows ZIP에는 설치 파일이 없습니다.
 
-## 제작 프로젝트 열기
+## SmartStudio 제작 프로젝트 열기
 
 1. UE 5.9에서 작업 사본의 `SmartStudio.uproject`를 엽니다. **Content → Studio → L_Studio → Play**에서 여섯 작품의 목록이 보이면 준비가 끝났습니다.
 2. 처음 열 때는 가져오기 과정을 건너뜁니다. [Works](SmartStudio/Works)의 `project.py`나 그림·음원을 **바꾼 뒤**에는 3~4번을 차례로 실행하세요. 3번은 오류를 찾는 검사이고 4번이 에디터에 반영하는 단계입니다.

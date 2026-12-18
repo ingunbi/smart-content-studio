@@ -4,7 +4,7 @@
 
 ## 쪽수에 맞는 프로젝트 열기
 
-1. [WidgetLab-UE5.9.zip](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.8/WidgetLab-UE5.9.zip)의 압축을 모두 풉니다.
+1. [WidgetLab-UE5.9.zip](https://github.com/ingunbi/smart-content-studio/releases/download/v1.1.0/WidgetLab-UE5.9.zip)의 압축을 모두 풉니다.
 2. `WidgetLab` 안에서 아래 표의 폴더를 골라 `BookLab.uproject`를 Unreal Engine 5.9로 엽니다. 예를 들어 47쪽은 `WidgetLab/P047/BookLab.uproject`입니다.
 3. 열린 맵 이름을 확인하고 **Play**를 누릅니다. 다른 맵이 열렸다면 콘텐츠 브라우저의 **Content → Studio**에서 표에 적힌 맵을 더블클릭하세요.
 
@@ -116,7 +116,7 @@ Vertical Box
 
 ## 여섯 작품을 열거나 원자료를 고칠 때
 
-[SmartStudio-UE5.9-Source.zip](https://github.com/ingunbi/smart-content-studio/releases/download/v1.0.8/SmartStudio-UE5.9-Source.zip)을 별도 폴더에 풀고 `SmartStudio/SmartStudio.uproject`를 엽니다. **Content → Studio → L_Studio → Play**에서 작품 목록을 확인하세요. `BookLab`에도 같은 이름의 맵이 있습니다. 목록이 보이지 않으면 프로젝트 이름을 확인하세요. `Works`를 고친 뒤에만 281쪽 검사와 277쪽 가져오기를 차례로 실행합니다.
+[SmartStudio-UE5.9-Source.zip](https://github.com/ingunbi/smart-content-studio/releases/download/v1.1.0/SmartStudio-UE5.9-Source.zip)을 별도 폴더에 풀고 `SmartStudio/SmartStudio.uproject`를 엽니다. **Content → Studio → L_Studio → Play**에서 작품 목록을 확인하세요. `BookLab`에도 같은 이름의 맵이 있습니다. 목록이 보이지 않으면 프로젝트 이름을 확인하세요. `Works`를 고친 뒤에만 281쪽 검사와 277쪽 가져오기를 차례로 실행합니다.
 
 | 쪽 | SmartStudio에서 확인할 내용 |
 | --- | --- |
@@ -158,7 +158,7 @@ TitleText → BodyText → ScaleBox → StartButton 순으로 둡니다. [ScaleB
 
 **45쪽 · 첫 지도**
 
-`P045/SourceArt` 또는 `P047/SourceArt`에서 archive-map.png와 archive-copy.png를 선택해 [콘텐츠 → Studio로 임포트](Figures/MapFiles.png)합니다. [SmartStudio의 원본](https://github.com/ingunbi/smart-content-studio/tree/v1.0.8/SmartStudio/Works/archive/assets)과 같은 파일입니다. ScaleBox의 Stretch를 Scale To Fit으로 설정하고 그 안에 Image를 하나 넣습니다. 이름을 MapImage로 바꾸고 변수 여부를 켭니다. **외형 → 브러시 → 이미지**에서 [archive-map](Figures/Brush.png)을 고릅니다. Compile하고 저장한 뒤 Play에서 한 번 누르세요. [제목만 봉투 뒷면으로 바뀌고 지도는 원도인 화면](Figures/MapIntermediate.png)이 정상입니다.
+`P045/SourceArt` 또는 `P047/SourceArt`에서 archive-map.png와 archive-copy.png를 선택해 [콘텐츠 → Studio로 임포트](Figures/MapFiles.png)합니다. [SmartStudio의 원본](https://github.com/ingunbi/smart-content-studio/tree/v1.1.0/SmartStudio/Works/archive/assets)과 같은 파일입니다. ScaleBox의 Stretch를 Scale To Fit으로 설정하고 그 안에 Image를 하나 넣습니다. 이름을 MapImage로 바꾸고 변수 여부를 켭니다. **외형 → 브러시 → 이미지**에서 [archive-map](Figures/Brush.png)을 고릅니다. Compile하고 저장한 뒤 Play에서 한 번 누르세요. [제목만 봉투 뒷면으로 바뀌고 지도는 원도인 화면](Figures/MapIntermediate.png)이 정상입니다.
 
 **45쪽 후반과 46쪽 · SmartStudio로 이동**
 

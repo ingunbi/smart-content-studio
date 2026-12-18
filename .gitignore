@@ -8,3 +8,9 @@ WidgetLab/**/Binaries/
 WidgetLab/**/DerivedDataCache/
 WidgetLab/**/Intermediate/
 WidgetLab/**/Saved/
+LiveStudio/Binaries/
+LiveStudio/Intermediate/
+LiveStudio/DerivedDataCache/
+LiveStudio/Saved/
+LiveStudio/.vs/
+LiveStudio/*.sln*
