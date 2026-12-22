@@ -14,3 +14,9 @@ LiveStudio/DerivedDataCache/
 LiveStudio/Saved/
 LiveStudio/.vs/
 LiveStudio/*.sln*
+YeoulArcade11/**/Binaries/
+YeoulArcade11/**/DerivedDataCache/
+YeoulArcade11/**/Intermediate/
+YeoulArcade11/**/Saved/
+YeoulArcade11/**/.vs/
+YeoulArcade11/**/*.sln*

@@ -1,10 +1,24 @@
 # 스마트 콘텐츠 제작실
 
-김인권 지음 · 아이스큐브랩 발행 《게임엔진을 활용한 스마트 콘텐츠 제작 및 프로젝트 가이드》의 실습 자료입니다. 먼저 [LiveStudio Windows 실행본](https://github.com/ingunbi/smart-content-studio/releases/download/v1.1.0/LiveStudio-Windows-x64.zip)을 모두 풀고 **Windows/LiveStudio.exe**를 여세요. 2번에서 정비가 끝난 로봇을 직접 몰거나 3번에서 전시장을 걸으며 12초 상영을 만들 수 있습니다.
+김인권 지음 · 아이스큐브랩 발행 《게임엔진을 활용한 스마트 콘텐츠 제작 및 프로젝트 가이드》의 실습 자료입니다. **책 18쪽에서 시작하면 [SmartStudio 실행본](https://github.com/ingunbi/smart-content-studio/releases/download/v1.2.0/SmartStudio-Windows-x64.zip) 하나만** 받으세요. 새 폴더에 압축을 모두 풀고 `Windows/SmartStudio.exe`를 여세요.
+
+| 원하는 실습 | 어디서 시작할까요? |
+| --- | --- |
+| 책의 선택지와 위젯을 그대로 따라가기 | **SmartStudio**에서 물길 기록관을 엽니다. 빈 프로젝트부터 만든 위젯은 [WidgetLab](WidgetLab/)에서 쪽수별로 비교합니다. |
+| 완성된 작품 직접 움직이기 | 아래 [LiveStudio](LiveStudio/README.md)에서 로봇을 몰거나 전시장에 들어가 12초 상영을 만듭니다. |
+| 여섯 게임의 규칙 바꾸기 | **[여울 아케이드 11 심화 제작 가이드](docs/arcade11/README.md)**에서 게임을 고릅니다. [편집용 ZIP](https://github.com/ingunbi/smart-content-studio/releases/download/v1.2.0/YeoulArcade11-UE5.9.zip)에는 규칙을 바꿀 수 있는 게임과 블루프린트만으로 만든 연습 예제가 함께 있습니다. |
+
+## 여울 아케이드 11 · 선택 실습
+
+책 64·106·152·177·213·239쪽에서 이어집니다. [Windows 체험판](https://github.com/ingunbi/smart-content-studio/releases/download/v1.2.0/YeoulArcade11-Windows.zip)에서는 여섯 게임을 플레이할 수 있습니다. 게임 규칙을 바꾸려면 **편집용 ZIP**의 `LiveStudio/LiveStudio.uproject`를 엽니다. 기존 LiveStudio와 이름이 같으므로 별도 폴더에 압축을 푸세요.
+
+[01 인양 범위](docs/arcade11/01.md) · [02 로봇 돌진](docs/arcade11/02.md) · [03 여우 촬영](docs/arcade11/03.md) · [04 거울 연결](docs/arcade11/04.md) · [05 주문 보너스](docs/arcade11/05.md) · [06 둑과 물길](docs/arcade11/06.md)
+
+[![여섯 게임의 블루프린트 입력 위치](docs/arcade11/images/board.png)](docs/arcade11/README.md)
+
+## LiveStudio · 책 속 작품을 직접 움직여 보기
 
 [![여섯 작품의 첫 화면](LiveStudio/Examples/Live0.png)](LiveStudio/README.md)
-
-## 작품을 직접 움직여 보기
 
 첫 화면에서 작품을 클릭하거나 숫자를 누르세요. **H**는 목록으로, **R**은 처음으로 돌아갑니다. [작품별 첫 성공과 재도전, 블루프린트 실험 순서](LiveStudio/README.md)
 
@@ -21,17 +35,19 @@
 
 ## 필요한 파일 하나부터 받기
 
-[수정 실습 자료 v1.1.0](https://github.com/ingunbi/smart-content-studio/releases/tag/v1.1.0) · [파일별 SHA-256](https://github.com/ingunbi/smart-content-studio/releases/download/v1.1.0/SHA256SUMS.txt) · [이전 자료 보관함](https://github.com/ingunbi/smart-content-studio/releases/tag/v1.0.0)
+[수정 실습 자료 v1.2.0](https://github.com/ingunbi/smart-content-studio/releases/tag/v1.2.0) · [파일별 SHA-256](https://github.com/ingunbi/smart-content-studio/releases/download/v1.2.0/SHA256SUMS.txt) · [이전 자료 보관함](https://github.com/ingunbi/smart-content-studio/releases/tag/v1.1.0)
 
 | 원하는 작업 | 내려받을 ZIP | 압축을 푼 뒤 열 파일 |
 | --- | --- | --- |
-| 여섯 작품 직접 조작하기 | [LiveStudio Windows 실행본](https://github.com/ingunbi/smart-content-studio/releases/download/v1.1.0/LiveStudio-Windows-x64.zip) | `Windows/LiveStudio.exe` |
-| 조작형 게임의 블루프린트와 C++ 편집 | [LiveStudio UE 5.9 소스](https://github.com/ingunbi/smart-content-studio/releases/download/v1.1.0/LiveStudio-UE5.9-Source.zip) | [빌드 방법](LiveStudio/README.md) · `LiveStudio/LiveStudio.uproject` |
-| 본문 선택지 따라가기 | [Windows x64 실행본](https://github.com/ingunbi/smart-content-studio/releases/download/v1.1.0/SmartStudio-Windows-x64.zip) | `Windows/SmartStudio.exe` |
-| UE 5.9에서 여섯 작품 고치기 | [SmartStudio 5.9 제작 프로젝트](https://github.com/ingunbi/smart-content-studio/releases/download/v1.1.0/SmartStudio-UE5.9-Source.zip) | `SmartStudio/SmartStudio.uproject` · 바로 Play |
-| 첫 버튼·세 행·지도·로봇·빛·배차 실습 | [WidgetLab 5.9 쪽별 프로젝트](https://github.com/ingunbi/smart-content-studio/releases/download/v1.1.0/WidgetLab-UE5.9.zip) | `WidgetLab`에서 쪽수에 맞는 폴더를 고른 뒤 `BookLab.uproject` 열기 |
+| 여섯 작품 직접 조작하기 | [LiveStudio Windows 실행본](https://github.com/ingunbi/smart-content-studio/releases/download/v1.2.0/LiveStudio-Windows-x64.zip) | `Windows/LiveStudio.exe` |
+| 조작형 게임의 블루프린트와 C++ 편집 | [LiveStudio UE 5.9 소스](https://github.com/ingunbi/smart-content-studio/releases/download/v1.2.0/LiveStudio-UE5.9-Source.zip) | [빌드 방법](LiveStudio/README.md) · `LiveStudio/LiveStudio.uproject` |
+| 본문 선택지 따라가기 | [Windows x64 실행본](https://github.com/ingunbi/smart-content-studio/releases/download/v1.2.0/SmartStudio-Windows-x64.zip) | `Windows/SmartStudio.exe` |
+| UE 5.9에서 여섯 작품 고치기 | [SmartStudio 5.9 제작 프로젝트](https://github.com/ingunbi/smart-content-studio/releases/download/v1.2.0/SmartStudio-UE5.9-Source.zip) | `SmartStudio/SmartStudio.uproject` · 바로 Play |
+| 첫 버튼·세 행·지도·로봇·빛·배차 실습 | [WidgetLab 5.9 쪽별 프로젝트](https://github.com/ingunbi/smart-content-studio/releases/download/v1.2.0/WidgetLab-UE5.9.zip) | `WidgetLab`에서 쪽수에 맞는 폴더를 고른 뒤 `BookLab.uproject` 열기 |
+| 여울 아케이드 11 플레이 | [여섯 게임 Windows 실행본](https://github.com/ingunbi/smart-content-studio/releases/download/v1.2.0/YeoulArcade11-Windows.zip) | `Windows/LiveStudio.exe` |
+| 여울 아케이드 11 규칙 바꾸기 | [UE 5.9 편집용 ZIP](https://github.com/ingunbi/smart-content-studio/releases/download/v1.2.0/YeoulArcade11-UE5.9.zip) | `LiveStudio/LiveStudio.uproject` 또는 `PracticeLab/PracticeLab.uproject` |
 
-각 ZIP을 **서로 다른 폴더**에 풀고 실습할 폴더를 한 벌 더 복사하세요. 이 저장소의 세 프로젝트는 모두 **Unreal Engine 5.9**용입니다. `Source code`에는 Windows 실행본이 없습니다.
+각 ZIP을 **서로 다른 폴더**에 풀고 실습할 폴더를 한 벌 더 복사하세요. 이 저장소의 프로젝트는 모두 **Unreal Engine 5.9**용입니다. `Source code`에는 Windows 실행본이 없습니다.
 
 **이어서 실습할 때** · 71쪽에서 만든 장면이나 110~111쪽의 작업표를 남기려면 같은 작업 사본을 계속 쓰세요. 새 ZIP에는 직접 추가한 장면이 없습니다. 112쪽에서 검사 수치가 다르면 어떤 실습을 마쳤는지부터 확인하세요.
 
