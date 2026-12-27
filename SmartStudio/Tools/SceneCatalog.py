@@ -1,8 +1,74 @@
 """Compile authored screen names to a single, validated catalog. Standard Python only."""
 import runpy
+from itertools import product
 from pathlib import Path
 MAIN=('archive','robot','show')
 APPLIED=('light','dispatch','garden')
+
+def check_handoff(dispatch):
+    """The optional p. 228 exercise changes text, not travel or routes."""
+    nodes = dispatch['PROJECT']['nodes']
+    if 'HANDOFF_DUE' not in dispatch:
+        if any('재대여 약속' in row['body'] for row in nodes.values()):
+            raise ValueError('dispatch · 228쪽의 HANDOFF_DUE를 설정한 다음 결과 문장을 만드세요.')
+        return
+    due = dispatch['HANDOFF_DUE']
+    for args in product(('P', 'M'), (0, 1), (0, 1)):
+        key = 'result_' + dispatch['code'](*args)
+        trip = dispatch['calculate'](*args)
+        finish = trip['finish']
+        if finish > due:
+            expected = f'재대여 약속보다 {finish-due}분 늦게 반납한다.'
+        elif finish < due:
+            expected = f'재대여 약속까지 {due-finish}분 여유가 있다.'
+        else:
+            expected = '재대여 약속 시각에 정확히 맞춰 반납한다.'
+        body = nodes.get(key, {}).get('body', '')
+        clock = dispatch['clock']
+        if clock(finish) not in body or expected not in body:
+            raise ValueError(f'dispatch/{key} · 복귀 {clock(finish)}, 약속 {clock(due)}. '
+                             f'결과에 “{expected}”가 있어야 합니다. '
+                             '228쪽의 remaining = HANDOFF_DUE - finish와 반납 문구를 확인하세요.')
+
+
+def check_after_rain(garden):
+    """Verify both branches from the same 20-minute record (pp. 266–267)."""
+    nodes = garden['PROJECT']['nodes']
+    entry = nodes['hand_pcf']['actions']
+    if not (any(k.startswith('lab_') for k in nodes) or
+            any(label == '잔류수 실험' or dest.startswith('lab_') for label, dest in entry)):
+        return
+
+    def route(key, *targets):
+        actual = [dest for _, dest in nodes.get(key, {}).get('actions', [])]
+        for slot, target in enumerate(targets, 1):
+            saved = actual[slot-1] if slot <= len(actual) else '(없음)'
+            if saved != target:
+                raise ValueError(f'garden/{key} · {slot}번 목적지를 {target}로 지정하세요. '
+                                 f'현재 값 {saved}. 266쪽과 after_rain_lab.py를 확인하세요.')
+        if len(actual) > len(targets):
+            raise ValueError(f'garden/{key} · 266쪽의 버튼 {len(targets)}개만 남기세요.')
+
+    route('hand_pcf', 'sim_pcf1', 'edit_pc', '@home', 'lab_after')
+    route('lab_after', 'lab_hold', 'lab_draw', 'hand_pcf')
+    lab = runpy.run_path(str(Path(garden['__file__']).with_name('after_rain_lab.py')))
+    total = garden['sums'](garden['compute']('p', 'c', garden['STORMS']['f'][1]))
+    for branch in ('hold', 'draw'):
+        key = 'lab_' + branch
+        route(key, 'lab_after', 'hand_pcf', '@home')
+        # Recalculate independently. Changes to the rain or request are valid.
+        requested = 0 if branch == 'hold' else lab['OPTIONS']['draw'][0]
+        draw = min(total['after'], requested)
+        remaining = total['after'] - draw
+        released = min(garden['RELEASE'], remaining)
+        result = nodes[key]
+        image = 'garden_' + key + '.png'
+        expected = (f'청소통 인계 {draw} L', f'추가 방류 {released} L',
+                    f'끝 저장 {remaining-released} L', f'총유출 {total["out"]+released} L')
+        if result.get('visual') != image or not all(s in result['body'] for s in expected):
+            raise ValueError(f'garden/{key} · 그림은 {image}, 결과는 {", ".join(expected)}입니다. '
+                             '266~267쪽의 두 결과와 after_rain_lab.py를 확인하세요.')
+
 
 def gather(source):
     source=Path(source)
@@ -10,6 +76,8 @@ def gather(source):
     data = [module['PROJECT'] for module in modules.values()]
     plates = runpy.run_path(str(Path(__file__).with_name('PlateInputs.py')))
     plates['verify'](source, modules)
+    check_handoff(modules['dispatch'])
+    check_after_rain(modules['garden'])
     assert tuple(p['id'] for p in data)==MAIN+APPLIED
     # The optional L-04 exercise adds a branch that the original journeys do not traverse.
     archive = data[0]['nodes']

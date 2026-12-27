@@ -1,11 +1,81 @@
-"""Check every authored journey before importing the project. Uses standard Python."""
+"""Check each journey and screen before import. Custom light plates use Pillow."""
 from collections import deque
+from hashlib import sha256
 from math import isclose
 from pathlib import Path
 import runpy
 import json
 import re
 from SceneCatalog import APPLIED, MAIN, gather
+
+
+def light_samples(module):
+    """The center alone cannot distinguish 000 from 010. Also sample blue."""
+    nodes = module['PROJECT']['nodes']
+
+    def picture(scene, name):
+        current = nodes.get(scene, {}).get('visual')
+        if current != name:
+            raise ValueError(f'light/{scene} · 연결할 그림은 {name}입니다. 현재 값 {current}')
+        return name
+
+    for number in range(8):
+        recipe = f'{number:03b}'
+        center = module['center'](recipe)
+        blue = module['mix'](recipe, False, True)
+        edit = picture('edit_'+recipe, f'light-edit-{recipe}.png')
+        picture('hold_'+recipe, edit)
+        yield edit, {(443, 383): center, (699, 383): blue}
+        for form in ('invite', 'sign'):
+            for ink in ('white', 'navy'):
+                color = module['INKS'][ink]
+                scene = f'proof_{recipe}_{form}_{ink}'
+                proof = picture(scene, f'light-{form}-{recipe}-{ink}.png')
+                passed = module['ratio'](center, color) >= 4.5
+                picture(('published_' if passed else 'revise_') + scene, proof)
+                # Use the solid rule or arrow, away from anti-aliased type.
+                mark = (500, 550) if form == 'invite' else (500, 498)
+                yield proof, {(59, 447): center, (690, 320): center,
+                              (690, 395): color, (513, 301): blue, mark: color}
+
+
+def original_digest(directory, samples):
+    """Bind all 40 original PNGs to their filenames, coordinates and RGB values."""
+    fingerprint = sha256()
+    for name, points in samples:
+        fingerprint.update(name.encode('ascii'))
+        for (x, y), rgb in points.items():
+            fingerprint.update(x.to_bytes(2, 'big') + y.to_bytes(2, 'big') + bytes(rgb))
+        fingerprint.update(sha256((directory/name).read_bytes()).digest())
+    return fingerprint.hexdigest()
+
+
+def check_light_images(directory, module):
+    samples = list(light_samples(module))
+    try:
+        from PIL import Image
+    except ImportError:
+        # An untouched download can be verified even on a clean Python install.
+        if original_digest(directory, samples) == '79510f673561b1e7b1398506f3cce7a8c315f29e62dce28bbac2b2d78535da3a':
+            return
+        raise ValueError('빛 도판이나 배합이 원본과 다릅니다. 일반 터미널에서 '
+                         'python -m pip install Pillow 실행 후 다시 검사하세요. '
+                         '에디터 안에는 설치할 필요가 없습니다.') from None
+    for name, points in samples:
+        try:
+            with Image.open(directory/name) as original:
+                if original.size != (1280, 720):
+                    raise ValueError(f'{name} · 원본 크기 1280×720을 확인하세요.')
+                image = original.convert('RGB')
+        except OSError as exc:
+            raise ValueError(f'{name} · 그림을 읽지 못했습니다. Works/light에서 '
+                             'python make_assets.py로 그림을 다시 만드세요.') from exc
+        for point, expected in points.items():
+            actual = image.getpixel(point)
+            if actual != tuple(expected):
+                raise ValueError(f'{name} · {point}의 RGB는 {expected}여야 합니다. 현재 {actual}. '
+                                 '182·193쪽을 참고해 Works/light에서 python make_assets.py로 '
+                                 '그림을 다시 만들고 검사하세요.')
 
 
 def check_exercises(key, module):
@@ -148,6 +218,8 @@ def check(source):
     for key in (*MAIN, *APPLIED):
         module = runpy.run_path(str(source/key/'project.py'))
         check_exercises(key, module)
+        if key == 'light':
+            check_light_images(source/key/'assets', module)
         work = module['PROJECT']
         for n, route in enumerate(module['WALKTHROUGHS'], 1):
             scene = work['start']
