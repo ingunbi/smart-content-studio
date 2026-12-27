@@ -1,6 +1,7 @@
 """Compile authored screen names to a single, validated catalog. Standard Python only."""
 import runpy
 from itertools import product
+from math import isfinite
 from pathlib import Path
 MAIN=('archive','robot','show')
 APPLIED=('light','dispatch','garden')
@@ -98,7 +99,9 @@ def gather(source):
         if actual != expected:
             raise ValueError(f'{work}/{origin}의 {slot}번 목적지는 {expected}입니다. 현재 값 {actual}')
 
+    # The two maps use the same caption in different button slots (p. 51).
     check_button('archive', archive, 'map', 4, 'pick_m')
+    check_button('archive', archive, 'map_sheet', 3, 'pick_m')
     robot = data[1]['nodes']
     jobs = [i for i, (label, dest) in enumerate(robot['dispatch']['actions'], 1)
             if dest == 'c_hold' or label == '31번 수령 점검']
@@ -144,7 +147,8 @@ def gather(source):
     for r in rows:
         targets=[t for _,t in r['actions']]
         if r.get('auto'):
-            if r['auto'][0]<=0:raise ValueError(r['key'])
+            if not isfinite(r['auto'][0]) or r['auto'][0] <= 0:
+                raise ValueError(f"{r['key']} · 자동 전환 시간은 0보다 큰 유한한 초 단위 값으로 적으세요.")
             targets.append(r['auto'][1])
         for t in targets:
             if t not in keys:raise ValueError(r['key']+' → '+t)

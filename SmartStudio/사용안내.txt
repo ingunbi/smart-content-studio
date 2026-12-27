@@ -1,10 +1,10 @@
-스마트 콘텐츠 제작실 · Unreal Engine 5.9 · v1.2.1
+스마트 콘텐츠 제작실 · Unreal Engine 5.9 · v1.2.2
 김인권 지음 · 아이스큐브랩
 《게임엔진을 활용한 스마트 콘텐츠 제작 및 프로젝트 가이드》
 
 먼저 열 파일 고르기  |  18~24·297쪽
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-https://github.com/ingunbi/smart-content-studio/releases/tag/v1.2.1
+https://github.com/ingunbi/smart-content-studio/releases/tag/v1.2.2
 Assets에서 필요한 ZIP을 받아 각각 다른 폴더에 모두 풉니다.
 
   책의 버튼을 눌러 볼 때     SmartStudio-Windows-x64.zip → Windows/SmartStudio.exe
@@ -20,14 +20,17 @@ SmartStudio 폴더 전체를 복사하고 사본을 엽니다. Content → Studi
 BookLab과 SmartStudio에 모두 L_Studio가 있습니다. 창 제목의 프로젝트 이름을 먼저 확인하세요.
 직접 만들 때는 19쪽에서 빈 BookLab으로 시작합니다. 완성 예제를 비교할 때만 쪽별 프로젝트를 엽니다.
 코드 예시에서 파일 맨 끝에 붙이는 줄은 첫 칸부터 쓰세요. 기존 반복문 안에 넣지 않습니다.
-WidgetLab/README.md에는 만드는 순서가, WidgetLab/Figures에는 확대해 볼 노드 그림이 있습니다.
+WidgetLab/README.md에는 만드는 순서와 쪽별 실행 화면 링크가 있습니다. WidgetLab/Figures에서 그림을 보세요.
 
   19~21쪽  P021에서 ‘판독 시작’을 누릅니다. ‘버튼 연결 성공’을 놓치면 Output Log에서 찾으세요.
+           직접 만들 때는 회색 버튼 위의 StartLabel 글자를 짙게 지정합니다.
   22~23쪽  SmartStudio에서 물길 기록관의 인화를 확대합니다. 자료를 닫아야 1번으로 이동할 수 있습니다.
   24쪽     다시 BookLab에서 P021 사본을 고칩니다. 제목 배열에는 봉투 앞면, 봉투 뒷면, 표찰 초안을,
            Next1에는 1, 2, 0을 순서대로 넣습니다. Event Construct → ShowRow(0), StartButton의
            OnClicked → Select1을 잇습니다. P024처럼 세 번 눌러 봉투 앞면이 다시 뜨면 됩니다.
-           25쪽부터는 SmartStudio로 돌아갑니다.
+  25쪽     BookLab을 저장하고 닫습니다. 제작 사본의 SmartStudio.uproject를 열고 Content → Studio에서
+           Media 폴더와 WBP_Studio를 찾습니다. WBP_Studio의 Class Defaults에서 Plates와 Cues를 펼칩니다.
+           P024에는 이 폴더와 두 배열이 없습니다.
 
 
 고친 내용을 확인하는 순서  |  72·112·189~190·277·281쪽
@@ -41,7 +44,7 @@ python -m pip install Pillow numpy
 Works 아래 각 작품의 project.py에 장면과 버튼이, assets에 PNG와 WAV가 있습니다.
 그림을 만드는 명령은 해당 작품 폴더에서 실행합니다. 직접 편집한 그림은 먼저 따로 보관하세요.
 생성기를 다시 실행하면 덧그린 내용이 사라질 수 있습니다. assets 아래의 입력 기록은 손으로 고치지 않습니다.
-각 작품 폴더에서 두 단계 위로 올라가면 SmartStudio.uproject가 보입니다. 그 위치에서 실행하세요.
+각 작품 폴더에서 cd ../..로 두 단계 위로 올라가면 SmartStudio.uproject가 보입니다. 그 위치에서 실행하세요.
 
 python Tools/CheckExhibits.py
 
@@ -80,13 +83,19 @@ SmartStudio의 WBP_Studio가 자료판·선택·타이머·소리를 맡습니�
 
 44~48쪽  SmartStudio에서는 의뢰서 읽기 → 두 지점 보기 → 지도 펼치기로 갑니다. ‘북안의 원(○)’을 찾으세요.
           검사기는 Works/archive/project.py의 1번 목적지 map → map_sheet → map, photo → reverse를 봅니다.
-          별도 BookLab의 P045에서는 제목만 바뀝니다. P047에서는 Play를 누르고 지도 한가운데를 클릭합니다.
+          BookLab의 P045에서는 제목만 바뀝니다. 47쪽은 이 사본에서 Titles와 Next1의 끝 칸을 지우고
+          Next1의 1번 칸도 2에서 0으로 바꿉니다. [1, 0]을 확인하고 ShowRow의 Max를 1로 맞춥니다.
+          Plates에는 원도, 사본 순으로 넣습니다. 48쪽은 P047에서 Play를 누르고 지도 한가운데를 클릭합니다.
           키보드 윗줄 숫자 1을 두 번 누르면 제목과 그림이 원도 → 사본 → 원도로 돌아옵니다.
           ‘지도 바꾸기’ 버튼도 두 번 눌러 비교합니다. 연결 그림은 WidgetLab/Figures/MapKey.png입니다.
           직접 만들 때는 BP_StudioController의 숫자 1 이벤트에서 Pressed → Select1, Get Studio → Target을
           잇습니다. WBP_Studio의 StartButton OnClicked도 같은 Select1을 호출합니다. Compile 후 Save를 누르세요.
 
-51쪽     원도 M-12의 4번 목적지를 pick_p로 바꾸면 검사와 가져오기가 멈춥니다. pick_m으로 돌려놓고 재검사하세요.
+51쪽     SmartStudio/Works/archive/project.py에서 ‘M-12를 첫 근거로’가 두 번 나옵니다.
+          원도 map의 4번만 pick_m에서 pick_p로 바꾸고 검사하세요. archive/map 오류를 본 뒤 복원합니다.
+          사본 map_sheet의 3번도 pick_m이어야 합니다. v1.2.2의 통합 검사는 두 곳을 모두 확인합니다.
+58~59쪽  Works/archive의 check_route.py와 직접 쓴 코드를 비교합니다. python check_route.py를 실행해
+          오류 없이 입력을 기다리는 상태로 돌아오면 네 경로를 통과한 것입니다.
 70~73쪽  기본 전표 그림을 쓰면 make_assets.py는 건너뜁니다. 71쪽 코드는 한 번만 추가하세요.
           기본 사본에 전표만 더하면 장면은 426개입니다. 기록관 입구의 4번이 ledger를 열어야 합니다.
           ‘새 기증품 L-04’에서 2 → 1, 1 → 1을 확인합니다. 게시한 뒤 3번 목적지는 @home입니다.
@@ -94,6 +103,9 @@ SmartStudio의 WBP_Studio가 자료판·선택·타이머·소리를 맡습니�
 
 2  운반 로봇 정비소  |  작품 목록 2번
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+78쪽     작품 목록에서 2 → 2 → 1 → 2로 황색 시료 24의 복귀표를 덮어씁니다. 그림은 ‘전방 입력 검사 전’입니다.
+          여기서 1 전방 입력 읽기를 누르면 ‘작업표 정상 · 감지 ON’에서 ON과 55 cm를 함께 볼 수 있습니다.
+
 84·87쪽  작품 목록부터 2 → 1 → 1 → 1 → 1로 ‘작업표의 빈칸’을 엽니다.
           2 동측 E 지정 → 1 꼬리표 다시 읽기 → 1 서측 W 지정을 누르면 ‘빈 차 출발’이 나타납니다.
           시료 17을 적재한 뒤에는 2·3·4를 눌러도 화면이 그대로이고 1번으로 운반합니다.
@@ -101,11 +113,21 @@ SmartStudio의 WBP_Studio가 자료판·선택·타이머·소리를 맡습니�
 85~86쪽  직접 만든다면 BookLab의 P047 사본을 씁니다. 연습 레벨 L_Exercise에서 World Settings → GameMode Override를
           GameModeBase로 지정해 기존 지도가 겹쳐 뜨는 일을 막습니다. 로봇 위젯의 클래스 디폴트에서
           포커스 가능 여부를 켭니다. Title·Body·Choice1·Choice2·Label1·Label2에서 Is Variable을 켭니다.
+          Body에는 ‘17번 꼬리표의 목적지는 서측 W다’를 씁니다. L_Exercise의 레벨 블루프린트에서
+          Create Widget의 Class는 WBP_RobotLab으로 지정합니다. 아래 두 출력 핀을 나눠 잇습니다.
+
+          Create Widget의 Return Value → Add to Viewport의 Target, Set Input Mode UI Only의 In Widget to Focus
+          Get Player Controller(0)의 Return Value → Create Widget의 Owning Player, Set Show Mouse Cursor의
+          Target, Set Input Mode UI Only의 Player Controller
+
+          WidgetLab/Figures/RobotLevel.png와 비교한 뒤 컴파일하고 저장합니다.
           완성 예제 P086의 L_Exercise에서는 바로 Play를 누릅니다. 동측 E → 작업표 다시 열기 → 서측 W →
           작업표 다시 열기 순서로 거절, 복귀, 기록, 복귀를 확인합니다.
 
 88~91쪽  SmartStudio로 돌아갑니다. 청색 시료 17의 1번은 ‘점검선에서 구동 시험’입니다.
-          3 운행 다시 요청을 누른 뒤에는 1번 이름이 ‘구동 시험’입니다. 1 → 1 → 1로 작업표를 엽니다.
+          작품 목록에서 2 → 1 → 3 운행 다시 요청 → 1 구동 시험을 누르면 a_drive에 도착합니다.
+          1 감지구역 확인 → 1 작업표와 꼬리표 대조를 차례로 누르면 ‘작업표의 빈칸’이 열립니다.
+          81쪽의 a_drive에서 a_manifest로 바로 가는 길은 잘못된 분기를 가정한 예입니다.
 
 103~104쪽  검사기는 a_manifest, a_wrong, a_fixed, a_loaded에서 버튼 글자와 순서, 개수, 목적지 키를 살핍니다.
            그림은 해당 행의 제목과 함께 Play에서 대조하세요. 행 번호가 달라지면 Keys에서 robot/a_manifest를 찾습니다.
@@ -129,13 +151,16 @@ cd Works/show
 python sample.py
 
 144~145쪽  첫 컷 하나만 시험하려면 직접 만든 WAV나 사용 허락을 받은 WAV를 Works/show/assets에
-           sample4.wav로 저장합니다. Works/show/project.py의 맨 끝에 다음 한 줄만 추가하세요.
+           sample4.wav로 저장합니다. 1.25초보다 짧은 소리를 골라 길이와 채널 수, 첫 강세와 끝부분을 기록합니다.
+           Works/show/project.py의 맨 끝에 다음 한 줄만 추가하세요.
 
 nodes["p_rbl_00"]["sound"] = "sample4.wav"
 
            검사하고 가져옵니다. 편집대에서 1 컷 순서 → 2 창부터, 2 조명 → 2 주변광 유지,
            3 자막 시점 → 2 1.25초 뒤를 고르고 4번으로 상영합니다. 첫 컷에서 새 소리가 한 번만 나야 합니다.
-           p_rbl_01은 자막이 뜨는 행입니다. 여기에 음원을 또 넣지 않습니다. 다른 조합에서 창 소리는 그대로입니다.
+           작품 목록부터는 3 → 1 → 1 → 2 → 2 → 2 → 3 → 2 → 4 순입니다.
+           0초에 청색 창과 새 소리, 1.25초에 같은 창 위에 자막만 나타납니다. p_rbl_01도 첫 컷입니다.
+           이 행에는 소리를 넣지 않습니다. 4초가 되면 둘째 컷인 부조로 바뀌며 돌 두드리는 소리가 납니다.
            돌아갈 때는 추가한 한 줄을 지우고 검사한 뒤 다시 가져옵니다.
 
 149~151쪽  관람권 그림 세 장을 준비합니다. Works/show에서 python make_ticket.py를 실행하면
@@ -146,10 +171,25 @@ nodes["p_rbl_00"]["sound"] = "sample4.wav"
 
 4  빛 혼합 공방  |  작품 목록 4 → 1
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-165·182·185쪽  Works/light에서 python encode_channel.py, python points.py, python crop.py를 각각 실행합니다.
-175쪽      BookLab의 P086 사본에서 bShowB(Boolean)와 DisplayBoard 함수를 만들고 포커스 가능 여부를 켭니다.
-           WidgetLab/Figures의 DisplayBoard.png와 LightButtons.png를 보세요. 완성 예제 P175의 L_Exercise에서는
-           B 보기 → A 보기로 중앙색이 #C7734B → #C9B2CB → #C7734B로 바뀝니다.
+165·170쪽  Works/light에서 python encode_channel.py, python light_field.py를 차례로 실행합니다.
+173쪽      ‘A로 보관·비교’를 누르면 도판은 그대로이고 제목과 버튼이 B에서 바꿀 항목을 고르는 문구로 바뀝니다.
+175쪽      WidgetLab/P086 사본에서 WBP_LightLab을 만듭니다. P175/SourceArt에서 light-edit-110.png와
+           light-edit-111.png를 가져옵니다. Letter, RGB, LightDiagram의 Is Variable을 켭니다.
+           DisplayBoard에서 bShowB가 거짓이면 A와 #C7734B, 참이면 B와 #C9B2CB를 표시합니다.
+           WBP_LightLab의 클래스 디폴트에서 포커스 가능 여부를 켜고 컴파일한 뒤 저장합니다.
+           L_Exercise의 레벨 블루프린트를 엽니다. Create Widget의 Class를 WBP_RobotLab에서
+           WBP_LightLab으로 바꿉니다. WidgetLab/Figures/LightLevel.png와 비교하고 컴파일해 저장하세요.
+           로봇이 계속 보이면 이 Class부터 확인하세요.
+           Play에서 B 보기 → A 보기를 눌러 A → B → A를 확인합니다. 완성 예제는 P175입니다.
+
+182~185쪽  일반 터미널에서 SmartStudio.uproject가 보이는 폴더를 열고 아래 순서로 실행합니다.
+
+cd Works/light
+python points.py
+python crop.py
+
+           기본값에서 세 지점은 모두 (201, 178, 203)입니다. crop.py는 같은 폴더에
+           night-entry-111-navy.png를 저장합니다. 크기는 560×464픽셀입니다.
 
 188~192쪽  188쪽 실습값 (.35, .70)을 유지하면 111 남색 안내판의 대비비가 6.94:1입니다.
            192쪽의 8.17:1을 보려면 Works/light/project.py에서 두 값을 모두 기본값으로 돌립니다.
@@ -162,20 +202,27 @@ INKS = {"white": (255, 255, 255), "navy": (21, 35, 46)}
            ③ 공방에서 1 혼합 시작 → 1 호박빛 세기 전환 → 2 푸른빛 세기 전환으로 110을 만듭니다.
               4 A로 보관·비교 → 3 겹침 위치만 변경 → 2 B로 야간 안내판 → 1 글씨색 전환 → 2 이 판 게시 요청.
 
-193쪽      검사기는 편집판 8장과 교정쇄 32장의 색 견본, 파일과 버튼 연결을 확인합니다.
+193쪽      SmartStudio에서 cd Works/light로 이동하고 python check193.py를 실행합니다.
+           오류 없이 입력을 기다리는 상태로 돌아오면 교정쇄 32장의 띠와 잉크 검사를 통과한 것입니다.
+           cd ../..로 돌아가 python Tools/CheckExhibits.py를 실행하면 편집판 8장과 교정쇄 32장의
+           색 견본, 파일과 버튼 연결을 함께 확인합니다.
            직접 덧그린 문구와 실제 글자 크기는 Play에서 읽어 보세요. 오류가 나면 편집판 이외에
            assets/light-sign-111-navy.png의 (59, 447)도 확인합니다. 기본색은 (201, 178, 203)입니다.
 
 
 5  이동 전시 배차실  |  작품 목록 4 → 2
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+199쪽      늦게 도착한 방문지에는 ‘이번 회차 연결 0명’이 뜹니다. 최종표의 연결 열에는 지연 시간이 뜹니다.
+           기본 운행에서 광장의 +45분은 단체 시작보다 45분 늦었다는 뜻입니다.
 205~211쪽  이름이나 이동 시간을 바꿨다면 Works/dispatch/project.py의 VENUES에서 P의 이름을 ‘인쇄소’로,
            TRAVEL에서 ("D","P")의 값을 12로 복구합니다. Works/dispatch에서 python art.py를 다시 실행하고
            검사한 뒤 가져옵니다. 인쇄소 우선, 서가 설치 3분의 결과는 24명, 10:37입니다.
            D에서 P까지 13분인 채로 운행하면 16명, 10:38이 나옵니다. 230쪽에서 P 오류가 나면 먼저 보세요.
 
-214쪽      광장 우선 최종표에서 1번을 누르면 광장 조건이 유지됩니다. 3 배차실 처음 → 1 배차표 작성 →
-           3 서가 1분 조건 전환으로 인쇄소 우선, 서가 설치 4분을 고릅니다. 4 출발 확정 뒤에는 16명, 10:38입니다.
+214쪽      광장 우선 최종표에서 곧바로 3 배차실 처음 → 1 배차표 작성 → 3 서가 1분 조건 전환을 누릅니다.
+           인쇄소 우선, 서가 설치 4분을 확인하고 4 출발 확정 뒤 1을 다섯 번 누릅니다. 결과는 16명, 10:38입니다.
+           이미 최종표에서 1을 눌렀다면 편집표에서 1 → 1 → 3 → 4로 바꿉니다. 광장 우선을 유지한 채
+           서가만 4분으로 바꾸면 24명, 10:27입니다.
 
 223~226쪽  BookLab의 P175 사본에서 새 빈 레벨 L_Dispatch를 만들면 GameMode Override를 GameModeBase로 지정합니다.
            완성 예제 P225에서는 L_Exercise를 엽니다. EvaluateStop의 출력과 Format Text의 다섯 핀을 연결합니다.
@@ -185,15 +232,27 @@ INKS = {"white": (255, 255, 255), "navy": (21, 35, 46)}
 
            39, 20, 3, 42, 8을 차례로 입력하면 Play 또는 Output Log에 39 42 0 0 8이 뜹니다.
 
+226쪽      Works/dispatch/art.py의 make 함수에서 ‘설치 후 다음 구간 진행’이 있는 한 줄을 아래 줄로
+           바꿉니다. 원래 줄의 들여쓰기를 유지하세요.
+
+            caption=f"인수 대기 {e['wait']}분  /  설치 {e['ready']-e['start']}분  /  회차까지 {spec['group'] - e['ready']:+d}분"
+
+           Works/dispatch에서 python art.py를 실행하고 검사한 뒤 가져옵니다. 기본 운행의 방문지마다
+           +4분, +0분, -45분이 차례로 보입니다. 원래 줄로 복원한 뒤에도 같은 순서로 실행합니다.
+
 228~230쪽  SmartStudio의 반납 실습은 remaining = HANDOFF_DUE - finish로 계산합니다. 86으로 시험한 뒤에는
            HANDOFF_DUE를 90으로 복원합니다. 10:30 기준으로 10:26 복귀는 4분 여유, 10:37 복귀는 7분 지연입니다.
+           작품 목록부터 4 → 2 → 1 배차표 작성 → 4 출발 확정 뒤 1을 다섯 번 누릅니다. 24명, 10:37입니다.
+           그 결과에서 1 → 1 → 2 모형＋소리 → 4 출발 확정 뒤 1을 다섯 번 누릅니다. 24명, 10:26입니다.
            기본값에서 230쪽 검산을 마치면 임시 for부터 마지막 두 assert까지 지웁니다. 228쪽 반납 코드는 남깁니다.
            검사기는 반납 문구를 추가한 사본에서 여덟 운행의 결과 문장도 검사합니다.
+232쪽      인수 시작은 도착 시각과 VENUES의 receive 중 늦은 값입니다. 광장은 26분부터 인수합니다.
            광장 인수 시각을 바꿨다면 26분으로 되돌린 뒤 art.py, 검사, 가져오기를 반복합니다.
 
 
 6  빗물 정원 설계대  |  작품 목록 4 → 3
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+242쪽      격자 한 칸은 1 m²입니다. 침투 한도는 포장 전체에서 5분 동안 스며들 수 있는 양입니다.
 249쪽      STORMS의 네 칸에는 0 이상의 정수만 쓰고 합계 12 mm를 지킵니다. 0.5 mm 한 칸만 따로 시험하려면
            Works/garden에서 아래 명령을 실행하세요. 공급 50 L가 전부 침투해 끝 저장량은 0 L입니다.
 
@@ -204,7 +263,17 @@ python -c "from project import compute; print(compute('p','c',(0.5,)))"
            3초씩 네 칸이 지나면 20분 결과가 뜹니다. 1 두 비 비교 → 2 앞집중 비 재생으로 다시 봅니다.
            도중에 ‘시험 중단’을 누르고 3 강우 시험으로 가면 다음 시간표를 고를 때까지 기다려야 합니다.
 
-264~267쪽  Works/garden/after_rain_lab.py의 OPTIONS에서 청소통 요청량을 260으로 복원하세요.
+253·258쪽  Works/garden에서 python inspect_run.py를 실행해 여덟 조합을 표와 대조합니다.
+           pcf는 투수 포장·중앙 정원·앞집중 비입니다. 넘침 460 L, 유출 640 L, 끝 저장 290 L입니다.
+261쪽      이 조합의 0~5분에는 공급 700 L, 침투 90 L, 제어 방류 0 L, 넘침 210 L, 끝 저장 400 L입니다.
+
+263쪽      dry_step의 정의는 after_rain_lab.py에 둡니다. 검사 다섯 줄은 별도 파일 check_dry.py에 있습니다.
+           Works/garden에서 python check_dry.py를 실행합니다. 오류 없이 입력을 기다리면 네 검사 모두 통과입니다.
+265쪽      after_rain_lab.py의 OPTIONS에서 요청량을 260 → 230 → 229 → 231로 바꿉니다. 매번 저장한 뒤
+           python after_rain_lab.py를 실행합니다. 같은 assets/garden_lab_draw.png를 매번 덮어씁니다.
+           229 직후에는 draw_229.png, 231 직후에는 draw_231.png로 각각 사본을 남기세요.
+           229에서는 60 L를 내보내고 1 L가 남습니다. 231에서는 59 L를 내보내고 남는 물이 없습니다.
+266~267쪽  Works/garden/after_rain_lab.py의 OPTIONS에서 청소통 요청량을 260으로 복원하세요.
            Works/garden에서 python after_rain_lab.py를 실행하고 project.py에 266쪽 코드를 한 번만 추가합니다.
            검사하고 가져온 뒤 251쪽과 같은 시험을 마칩니다. 4 설계 인계 → 4 잔류수 실험을 고릅니다.
            기본 사본에는 두 번째 4번이 없습니다. 확장 사본에서는 hand_pcf의 4번이 lab_after를 열어야 합니다.
@@ -215,6 +284,12 @@ python -c "from project import compute; print(compute('p','c',(0.5,)))"
            저장 유지             230 L              700 L
            청소통 인계             0 L              670 L
 
+269~270쪽  정원 입구에서 1 → 3 → 1로 고른 비를 시험하고 결과에서 4 설계 인계를 누릅니다.
+           다시 정원 입구에서 2 → 1 → 1 → 2 → 2 → 2 → 3 → 2로 앞집중 비를 고릅니다.
+           왼쪽 물기둥은 칸 끝 저장량입니다. 첫 두 칸 모두 400 L지만 오른쪽 제어 방류는 0 → 60 L로 바뀝니다.
+           둘째 칸에서 1 시험 중단 후 3 → 2로 다시 시험합니다. 결과에서 1 두 비 비교 → 1 고른 비 재생을
+           누르고 끝나면 4 설계 인계를 누릅니다. 끝 저장 400 L, 총유출 440 L, 넘침 260 L입니다.
+
 271쪽      앞집중 비를 6·4·2·0으로 바꾸면 20분 끝에 340 L가 남습니다. 확장 사본에서는 25분 끝에
            청소통 요청량 230 L일 때 50 L, 260 L일 때 20 L가 남습니다. 두 경우 누적 총유출은 650 L입니다.
            기본 실습으로 돌아갈 때는 7·4·1·0과 요청량 260을 복원하세요. 비를 바꾸거나 복원할 때마다
@@ -224,3 +299,8 @@ python -c "from project import compute; print(compute('p','c',(0.5,)))"
 
 274쪽      SmartStudio의 BP_StudioController에서 시험으로 켠 Held1 기본값을 끄고 Compile 후 Save를 누릅니다.
            새로 Play를 눌러 첫 입력으로 작품이 열리는지 확인하세요.
+
+276쪽      SmartStudio-Windows-x64.zip에는 Visual C++ 재배포 패키지 설치 파일이 없습니다.
+           수업 전에 사용할 PC에서 Windows/SmartStudio.exe를 여세요. Visual C++ 런타임이 필요하다는
+           안내가 뜨면 Microsoft 공식 안내에서 X64 패키지를 설치한 뒤 다시 실행합니다.
+           https://learn.microsoft.com/ko-kr/cpp/windows/latest-supported-vc-redist?view=msvc-170
