@@ -1,5 +1,13 @@
 # 스마트 콘텐츠 제작실
 
+## 빈 프로젝트부터 세 작품 만들기 · UE 5.9
+
+기록관을 빈 프로젝트에서 시작한다면 [세 작품 실습 ZIP](https://github.com/ingunbi/smart-content-studio/raw/main/Practice/ThreeWorks-UE59.zip)을 전부 푼 뒤 **Art**를 엽니다. 그림과 소리, 완성 단계별 비교 프로젝트를 한 파일에 담았습니다.
+
+추가 실습은 [빛 혼합 공방 · 이동 전시 배차실 · 빗물 정원 설계대](Practice/README.md)에서 별책과 예제를 함께 받으세요. 세 작품만 만들 때는 받지 않아도 됩니다.
+
+## 작품 목록에서 여섯 전시를 체험할 때 · v1.2.2
+
 김인권 지음 · 아이스큐브랩 발행 《게임엔진을 활용한 스마트 콘텐츠 제작 및 프로젝트 가이드》의 실습 자료입니다. **책 18쪽에서 시작하면 [SmartStudio 실행본](https://github.com/ingunbi/smart-content-studio/releases/download/v1.2.2/SmartStudio-Windows-x64.zip) 하나만** 받으세요. 새 폴더에 압축을 모두 풀고 `Windows/SmartStudio.exe`를 여세요.
 
 ## 본문 실습 자료 · Unreal Engine 5.9
