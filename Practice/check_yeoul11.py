@@ -251,7 +251,8 @@ def inspect(path):
     check_outer(path)
     data = check_zip(path)
     projects = BOOK[path.name]
-    roots = set(projects) | ({"Graphs", "Art"} if path.name == CORE else set())
+    require("ThirdPartyNotices/NanumGothic-OFL.txt" in data, "서체 안내 파일이 없습니다.")
+    roots = set(projects) | {"ThirdPartyNotices"} | ({"Graphs", "Art"} if path.name == CORE else set())
     for name in data:
         if name == "먼저_읽기.txt":
             continue
