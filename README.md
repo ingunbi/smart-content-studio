@@ -1,5 +1,20 @@
 # 스마트 콘텐츠 제작실
 
+## 여울 아케이드 11 · 언리얼 엔진 5.9 블루프린트
+
+| 실습 | 받을 파일 |
+| --- | --- |
+| 본문 12쪽과 297쪽에서 시작하는 세 작품 | [Yeoul11-Core-UE59.zip](https://github.com/ingunbi/smart-content-studio/raw/main/Practice/Yeoul11-Core-UE59.zip) |
+| 세 작품을 더 고쳐 보는 심화 과정 | [Yeoul11-Advanced-UE59.zip](https://github.com/ingunbi/smart-content-studio/raw/main/Practice/Yeoul11-Advanced-UE59.zip) |
+
+압축을 모두 풀고 **먼저_읽기.txt**를 엽니다. 여섯 작품은 각각 독립된 5.9 프로젝트입니다. C++ 컴파일을 요구하지 않습니다. 첫 실습에서는 Art/00의 그림 세 장만 가져옵니다. 연습 프로젝트는 예제와 다른 폴더에 만드세요.
+
+[안개섬 인양대 · 번개 배송 로봇 · 야생동물 탐험대 시작하기](Practice/README.md)
+
+[쌍둥이 광선](docs/yeoul11-bp/04/README.md) · [그림을 찾아줘!](docs/yeoul11-bp/05/README.md) · [범람하는 마을](docs/yeoul11-bp/06/README.md)
+
+---
+
 ## 물길 기록관 · 야간 개관 연출실 · 인터랙티브 쇼룸
 
 **[Studio-Lab-UE59.zip 내려받기](https://github.com/ingunbi/smart-content-studio/raw/main/Practice/Studio-Lab-UE59.zip)** · [폴더와 실행 순서](Practice/README.md)

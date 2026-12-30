@@ -1,4 +1,40 @@
-# 블루프린트로 만드는 세 전시 · UE 5.9
+# 실습 자료
+
+## 여울 아케이드 11 · 언리얼 엔진 5.9 블루프린트
+
+| 실습 | 받을 파일 |
+| --- | --- |
+| 본문 12쪽과 297쪽에서 시작하는 세 작품 | [Yeoul11-Core-UE59.zip](https://github.com/ingunbi/smart-content-studio/raw/main/Practice/Yeoul11-Core-UE59.zip) |
+| 세 작품을 더 고쳐 보는 심화 과정 | [Yeoul11-Advanced-UE59.zip](https://github.com/ingunbi/smart-content-studio/raw/main/Practice/Yeoul11-Advanced-UE59.zip) |
+
+압축을 모두 풀고 **먼저_읽기.txt**를 엽니다. 여섯 작품은 각각 독립된 5.9 프로젝트입니다. C++ 컴파일을 요구하지 않습니다. 첫 실습에서는 Art/00의 그림 세 장만 가져옵니다. 연습 프로젝트는 예제와 다른 폴더에 만드세요.
+
+### 빈 프로젝트에서 시작하기
+
+같은 이름의 프로젝트를 구별하기 위해 압축을 푸는 곳은 `D:/Files`, 직접 만드는 곳은 `D:/Lab`으로 나눕니다. 다른 드라이브를 사용해도 됩니다. 편집기에서 직접 조립한 뒤 막힌 부분이 있을 때만 완성본의 해당 이벤트를 펼쳐 비교하세요.
+
+| 쪽 | 작품과 폴더 | 내 프로젝트에서 쓸 자료 |
+| --- | --- | --- |
+| 13~47 | 첫 항해 · FogHarbor에서 G00/L_Pier 열기 | Art/00의 PNG 세 장과 Graphs/00 |
+| 48~106 | 안개섬 인양대 · FogHarbor | Art/01의 그림과 효과음, 연결표.html, Graphs/01 |
+| 107~184 | 번개 배송 로봇 · BoltRun | Art/02의 WAV와 BoltRun_연결표.html |
+| 185~267 | 야생동물 탐험대 · FoxTrail | Art/03의 조립과_핀배선.html과 G03/Art |
+
+### 심화 실습
+
+Advanced 파일을 풀고 원하는 작품 폴더에서 .uproject를 엽니다. 플레이 메뉴에서 새 에디터 창을 고릅니다. 에디터에서 돌아올 때는 Esc를 누릅니다. 가이드의 그림까지 보려면 Guide 폴더 전체를 유지하세요.
+
+- [04 쌍둥이 광선](../docs/yeoul11-bp/04/README.md)에서 연동 거울과 분기 보석을 만져 봅니다. 재현할 수 있는 세 방의 경로를 미리 정의했습니다.
+- [05 그림을 찾아줘!](../docs/yeoul11-bp/05/README.md)에서 손님의 주문 순서와 연속 점수를 바꿔 봅니다.
+- [06 범람하는 마을](../docs/yeoul11-bp/06/README.md)에서 물길과 둑의 높이를 바꿉니다.
+
+### 내려받은 파일을 검사하려면
+
+[검사기](https://github.com/ingunbi/smart-content-studio/raw/main/Practice/check_yeoul11.py)와 [체크섬 목록](https://github.com/ingunbi/smart-content-studio/raw/main/Practice/Yeoul11-SHA256SUMS.txt)을 ZIP 옆에 두고 Python 3에서 `python check_yeoul11.py`를 실행하세요. 선택 사항입니다. 파일 구성과 버전, 해시를 확인하며 게임을 대신 플레이하지 않습니다.
+
+---
+
+## 블루프린트로 만드는 세 전시 · UE 5.9
 
 ## 스피커를 만드는 책의 12쪽과 297쪽
 
