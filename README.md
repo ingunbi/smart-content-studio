@@ -1,8 +1,14 @@
 # 스마트 콘텐츠 제작실
 
-## 빈 프로젝트부터 세 작품 만들기 · UE 5.9
+## 물길 기록관 · 야간 개관 연출실 · 인터랙티브 쇼룸
 
-기록관을 빈 프로젝트에서 시작한다면 [세 작품 실습 ZIP](https://github.com/ingunbi/smart-content-studio/raw/main/Practice/ThreeWorks-UE59.zip)을 전부 푼 뒤 **Art**를 엽니다. 그림과 소리, 완성 단계별 비교 프로젝트를 한 파일에 담았습니다.
+**[Studio-Lab-UE59.zip 내려받기](https://github.com/ingunbi/smart-content-studio/raw/main/Practice/Studio-Lab-UE59.zip)** · [폴더와 실행 순서](Practice/README.md)
+
+언리얼 엔진 5.9에서 스피커를 만드는 책이라면 이 파일 하나를 받으세요. 12쪽의 지도 두 장과 효과음 세 개, 첫 버튼 연습, 비교용 프로젝트 세 개가 들어 있습니다. 압축을 풀고 **Art/Stage**와 **Room**이 보이는지 먼저 확인하세요.
+
+## 물길 기록관 · 운반 로봇 정비소 · 야간 개관 연출실
+
+두 번째 작품이 **운반 로봇 정비소**라면 [ThreeWorks-UE59.zip](https://github.com/ingunbi/smart-content-studio/raw/main/Practice/ThreeWorks-UE59.zip)을 전부 푼 뒤 **Art**를 엽니다. 지도 이름이 같아도 붉은 원의 자리가 다릅니다. 쇼룸 책의 70쪽에는 위의 Studio-Lab 자료를 쓰세요.
 
 추가 실습은 [빛 혼합 공방 · 이동 전시 배차실 · 빗물 정원 설계대](Practice/README.md)에서 별책과 예제를 함께 받으세요. 세 작품만 만들 때는 받지 않아도 됩니다.
 

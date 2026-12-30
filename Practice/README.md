@@ -1,4 +1,28 @@
-# 언리얼 엔진 5.9에서 만드는 세 작품
+# 블루프린트로 만드는 세 전시 · UE 5.9
+
+## 스피커를 만드는 책의 12쪽과 297쪽
+
+**[Studio-Lab-UE59.zip 내려받기](https://github.com/ingunbi/smart-content-studio/raw/main/Practice/Studio-Lab-UE59.zip)**
+
+파일 탐색기에서 모두 압축 풀기를 선택하세요. 먼저_읽기.txt 옆에 Art, Map, Stage, Room이 보이면 맞습니다. D:/Files에 풀고 D:/Lab에 작업합니다. 필요한 경우 두 경로 모두 C 드라이브로 바꿔도 됩니다.
+
+| 책 | 직접 만들 때 준비할 것 | 비교할 프로젝트 |
+| --- | --- | --- |
+| 13~35쪽 · 첫 버튼 | Map/Click 폴더를 Lab/Try 아래에 복사합니다. | Map/Click/BookLab.uproject |
+| 36~90쪽 · 물길 기록관 | Art/Map의 PNG 두 장을 가져옵니다. 사본의 원은 창고 오른쪽에 있습니다. | Map/BookLab/BookLab.uproject |
+| 91~155쪽 · 야간 개관 연출실 | Art/Stage의 door, relief, window 순으로 WAV를 넣습니다. | Stage/ShowLab/ShowLab.uproject |
+| 156~275쪽 · 인터랙티브 쇼룸 | 기본 도형으로 조립합니다. 재생 후 화면을 클릭하고 W 세 번, E 한 번을 누릅니다. | Room/RoomLab/RoomLab.uproject |
+
+세 작품은 각각 새 프로젝트에서 만듭니다. 비교할 때는 작업을 저장하고 에디터를 닫으세요. 처음부터 따라 만든 파일은 별도 폴더에 보관합니다. 258쪽의 각도 변경과 269쪽의 배열 검사는 262쪽의 사본에서 진행하세요. 294쪽의 보폭 실험은 원래 쇼룸을 다시 복사해 시작합니다.
+
+- 70쪽에서 사본의 붉은 원 중심은 (960, 324)입니다. 원이 그림 가운데 있으면 ZIP 이름을 확인하세요.
+- 134쪽에서 Clips는 배열이고 PlayingSound는 단일 오디오 컴포넌트입니다.
+- 269쪽에서 Component Class를 바꾸기 전에 Return Value에서 나온 두 선과 Array Element에서 나온 한 선을 끊습니다. 바꾸고 나서 Array, Target Array, Object 순으로 잇습니다.
+- 선택 사항으로 [파일 검사기](https://github.com/ingunbi/smart-content-studio/raw/main/Practice/check_studio_lab.py)를 ZIP 옆에 저장해 Python 3.9 이상에서 `python check_studio_lab.py`를 실행할 수 있습니다. 압축을 풀지 않고 파일 구성, 누락과 손상, 프로젝트 설정, 그림과 효과음의 일치를 확인합니다. 별도 설치 없이 실습하려면 ZIP만 받으세요.
+
+## 운반 로봇 정비소를 만드는 책의 실습 자료
+
+지도 이름이 같아도 붉은 원의 위치가 다릅니다. 운반 로봇이 두 번째 작품인 경우에만 아래 자료를 쓰세요.
 
 김인권 지음 · 아이스큐브랩 발행 《게임엔진을 활용한 스마트 콘텐츠 제작 및 프로젝트 가이드》 실습 자료
 
