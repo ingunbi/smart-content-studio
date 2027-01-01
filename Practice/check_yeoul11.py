@@ -167,8 +167,16 @@ def check_link(data, name, url):
     if url.startswith(("https://", "http://", "#")):
         return
     dest = unquote(url.split("#", 1)[0])
-    valid_path(dest)
-    need(data, str(PurePosixPath(name).parent / dest))
+    # HTML can refer back to Graphs from Art/01. Never accept ".." in ZIP entry names.
+    parts = list(PurePosixPath(name).parent.parts)
+    for item in dest.split("/"):
+        if item == "..":
+            require(parts, f"실습 폴더 밖을 가리킵니다. {name}")
+            parts.pop()
+        else:
+            valid_path(item)
+            parts.append(item)
+    need(data, "/".join(parts))
 
 
 def check_html(data, name):
@@ -186,7 +194,7 @@ def check_html(data, name):
 def check_sources(data, project):
     for source, target, minimum in SOURCES.get(project, ()):
         root = f"{project}/Content/{target}"
-        originals = {n for n in data if n.startswith(source + "/") and
+        originals = {n for n in data if str(PurePosixPath(n).parent) == source and
                      n.endswith((".wav", ".png", ".uasset"))}
         converted = {n for n in data if n.startswith(root + "/") and n.endswith(".uasset")}
         require(len(originals) >= minimum, f"원본 파일이 부족합니다. {source}")
@@ -200,6 +208,41 @@ def check_sources(data, project):
             else:
                 kind = b"SoundWave" if name.endswith(".wav") else b"Texture2D"
                 require(kind in data[target_name], f"원본과 에셋 종류가 다릅니다. {name}")
+
+
+def check_starters(data):
+    """Verify the two editable environments independently of the finished projects."""
+    steps = "Graphs/단계별_실습.html"
+    check_html(data, steps)
+    for label, project, subdir, number, meshes in (
+            ("02", "BoltRun", "Paint", 23, 727), ("03", "FoxTrail", "Art", 22, 28)):
+        group, level, logic = LEVELS[project]
+        root = f"Art/{label}/{group}/"
+        final = f"{project}/Content/{group}/"
+        parts = {n[len(final):] for n in data if n.startswith(final + subdir + "/")
+                 and n.endswith(".uasset")}
+        require(len(parts) == number, f"{project}의 {subdir} 부품 수를 확인하세요.")
+        name = root + level + ".umap"
+        need(data, name, *(root + n for n in sorted(parts)))
+        expected = {name} | {root + n for n in parts}
+        actual = {n for n in data if n.startswith("Art/" + label + "/")
+                  and n.endswith((".umap", ".uasset"))}
+        require(actual == expected, f"준비 레벨의 에셋 목록을 확인하세요. {root}")
+        raw = data[name]
+        require(f"/Game/{group}/{level}".encode() in raw, f"준비 레벨의 내부 경로가 다릅니다. {name}")
+        require(not any(b.encode() in raw for b in logic.split()),
+                f"준비 레벨에 완성 블루프린트가 연결되어 있습니다. {name}")
+        require(raw.count(b"PersistentLevel.StaticMeshActor_") == meshes,
+                f"준비 레벨의 도형 수를 확인하세요. {name}")
+        for part in parts:
+            internal = f"/Game/{group}/{part[:-7]}".encode()
+            require(internal in data[root + part], f"부품의 내부 경로가 다릅니다. {root}{part}")
+        if label == "02":
+            require(b"DeliveryCamera" in raw and b"CameraActor" in raw and b"ForwardShadingPriority" in raw,
+                    f"준비 레벨에서 배송 카메라를 찾을 수 없습니다. {name}")
+        else:
+            require(b"Cube" in raw and b"Grade" in raw and b"SM_Pawprints" in raw,
+                    f"숲의 충돌 상자와 배경을 확인하세요. {name}")
 
 
 def check_project(data, name, advanced):
@@ -273,6 +316,10 @@ def inspect(path):
         require(f"{project}/{project}.uproject" in first, f"먼저_읽기.txt에 {project} 경로가 없습니다.")
         check_project(data, project, path.name == ADV)
     if path.name == CORE:
+        check_starters(data)
+        need(data, "Art/02/Scenes/FirstImpact.png", "Art/03/Scenes/Shutter.png",
+             "Art/03/Scenes/Watch.png", "Art/02/Scenes/FirstSteeringInput.png",
+             "Graphs/Steps/02-stage128.jpg")
         need(data, "FogHarbor/Content/G00/L_Pier.umap", "FogHarbor/Content/G00/BP_Pier.uasset",
              "FogHarbor/Content/G00/GM_Pier.uasset", "BoltRun/Content/G02/Paint/MI_Track.uasset",
              "BoltRun/Content/G02/Paint/MI_Mint.uasset", "Art/00/T00_Boat.png",
